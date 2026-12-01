@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-01T11:47:05+09:00",
+  "generated_at": "2026-12-02T04:59:47+09:00",
   "KOSPI200_FUTURES": {
     "status": "CONNECTED_SECONDARY",
     "instrument": "KOSPI200 연결선물 (NAVER FUT)",
-    "close": 834.9,
-    "previous_close": 808.1999999999999,
-    "change": 26.7,
-    "change_pct": 3.3,
+    "close": 820.5,
+    "previous_close": 808.2,
+    "change": 12.3,
+    "change_pct": 1.52,
     "as_of": "2026-12-01",
     "investor_flow_100m_krw": {
-      "individual": 976.0,
-      "foreign": 1283.0,
-      "institution": -2327.0
+      "individual": 4005.0,
+      "foreign": 411.0,
+      "institution": -4491.0
     },
     "flow_as_of": "20261201",
     "history": [
@@ -131,9 +131,9 @@
       },
       {
         "date": "2026-12-01",
-        "close": 834.9,
-        "change": 26.7,
-        "change_pct": 3.3
+        "close": 820.5,
+        "change": 12.3,
+        "change_pct": 1.52
       }
     ],
     "open_interest": null,
@@ -141,9 +141,9 @@
     "source_kind": "secondary",
     "source_url": "https://m.stock.naver.com/api/index/FUT/price",
     "note": "무료 공개 보조 데이터입니다. KRX 공식 데이터가 연결되면 공식값을 우선합니다.",
-    "spot_kpi200": 834.95,
-    "basis": -0.05,
-    "basis_pct": -0.006,
+    "spot_kpi200": 820.56,
+    "basis": -0.06,
+    "basis_pct": -0.007,
     "official_status": "USER_ACTION_REQUIRED",
     "official_reason": "KRX_AUTH_KEY required for authoritative KOSPI200 futures feed"
   },
@@ -160,15 +160,15 @@
       {
         "factor": "basis",
         "state": "NEAR_FLAT_BASIS",
-        "value": -0.006,
+        "value": -0.007,
         "unit": "percent",
         "explanation": "선물과 현물 가격 차이가 작은 구간입니다."
       },
       {
         "factor": "us_tech_context",
         "state": "OBSERVED_CONTEXT",
-        "nasdaq100_futures_change_pct": 3.5527054413289822,
-        "sox_change_pct": 12.250793533755369,
+        "nasdaq100_futures_change_pct": 5.580406317947146,
+        "sox_change_pct": 3.514875287467229,
         "explanation": "Nasdaq100 선물은 현재 선행시장, SOX는 최근 미국 현물 세션의 반도체 환경을 보여주는 보조 관측치입니다. 서로 다른 시점의 지표를 같은 실시간 신호처럼 합치지 않습니다."
       }
     ],
