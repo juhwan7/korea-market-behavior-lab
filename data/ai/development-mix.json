@@ -1,18 +1,12 @@
 {
-  "status": "ESTIMATED",
+  "status": "UNKNOWN",
   "method": "commit_path_classification",
   "window_hours": 24,
   "target_product_min_pct": 70,
-  "product_pct": 100.0,
-  "maintenance_pct": 0.0,
-  "labeled_commit_count": 1,
+  "product_pct": null,
+  "maintenance_pct": null,
+  "labeled_commit_count": 0,
   "unclassified_commit_count": 0,
   "warning": false,
-  "recent": [
-    {
-      "sha": "c32921d13540083fac22cad9ae9a35ca527c4f5b",
-      "subject": "product: refresh market intelligence",
-      "class": "product"
-    }
-  ]
+  "recent": []
 }
