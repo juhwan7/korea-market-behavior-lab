@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T03:10:55+09:00",
+  "generated_at": "2026-12-04T18:39:50+09:00",
   "status": "PARTIAL",
   "product_features": {
     "domestic_indices": true,
@@ -7,12 +7,12 @@
     "breadth": false,
     "kospi200_futures": "CONNECTED_SECONDARY",
     "global_futures": true,
-    "bok_official": "FAILED",
+    "bok_official": "CONNECTED_PRIMARY",
     "dart_disclosures": "USER_ACTION_REQUIRED",
     "dart_disclosure_count": 0,
-    "news": 143,
+    "news": 202,
     "news_collection": "PARTIAL",
-    "news_latest_at": "2026-12-03T15:34:00Z",
+    "news_latest_at": "2026-12-04T09:29:59Z",
     "market_strength": "ESTIMATED",
     "turnover": "ESTIMATED",
     "turnover_stock_count": 2571,
@@ -21,16 +21,11 @@
     "size_participation": true,
     "smart_money": "SHADOW",
     "smart_money_estimated_items": 13,
-    "smart_money_backtest_samples": 197,
+    "smart_money_backtest_samples": 198,
     "relative_strength_items": 14
   },
   "errors": [
     "naver-main-summary:invalid JSON from https://finance.naver.com/main/mainSummary.naver: Expecting value: line 1 column 1 (char 0)",
-    "treasury:HTTP Error 404: Not Found",
-    "official-news:bok-press:request failed: https://www.bok.or.kr/portal/bbs/B0000552/news.rss?menuNo=200690: The read operation timed out",
-    "official-news:bok-monetary-policy:request failed: https://www.bok.or.kr/portal/bbs/P0000559/news.rss?menuNo=200690: The read operation timed out",
-    "official-news:bok-economic-statistics:request failed: https://www.bok.or.kr/portal/bbs/B0000501/news.rss?menuNo=201264: The read operation timed out",
-    "official-news:bok-financial-market-daily:request failed: https://www.bok.or.kr/portal/bbs/B0000348/news.rss?menuNo=201109: The read operation timed out",
     "official-news:fsc-press:request failed: https://www.fsc.go.kr/about/fsc_bbs_rss/?fid=0111: HTTP Error 503: Service Unavailable",
     "official-news:fsc-explanation:request failed: https://www.fsc.go.kr/about/fsc_bbs_rss/?fid=0112: HTTP Error 503: Service Unavailable"
   ]

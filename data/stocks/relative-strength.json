@@ -1,53 +1,6 @@
 {
-  "generated_at": "2026-12-04T03:10:55+09:00",
+  "generated_at": "2026-12-04T18:39:50+09:00",
   "items": [
-    {
-      "code": "456010",
-      "name": "아이씨티케이",
-      "benchmark": "KOSDAQ",
-      "source_id": "naver-finance-public",
-      "source_kind": "secondary",
-      "evidence_state": "ESTIMATED",
-      "as_of": "2026-12-03",
-      "aligned_days": 80,
-      "overall_state": "STRONGER",
-      "weighted_excess_return_pct": 85.12,
-      "windows": {
-        "1": {
-          "start_date": "2026-12-02",
-          "end_date": "2026-12-03",
-          "stock_return_pct": 33.58,
-          "benchmark_return_pct": 3.27,
-          "excess_return_pct": 30.31,
-          "state": "STRONGER"
-        },
-        "3": {
-          "start_date": "2026-11-30",
-          "end_date": "2026-12-03",
-          "stock_return_pct": 55.17,
-          "benchmark_return_pct": 2.66,
-          "excess_return_pct": 52.51,
-          "state": "STRONGER"
-        },
-        "5": {
-          "start_date": "2026-11-26",
-          "end_date": "2026-12-03",
-          "stock_return_pct": 114.67,
-          "benchmark_return_pct": 15.31,
-          "excess_return_pct": 99.35,
-          "state": "STRONGER"
-        },
-        "20": {
-          "start_date": "2026-11-05",
-          "end_date": "2026-12-03",
-          "stock_return_pct": 126.7,
-          "benchmark_return_pct": 11.46,
-          "excess_return_pct": 115.24,
-          "state": "STRONGER"
-        }
-      },
-      "method_note": "같은 거래일의 종목·벤치마크 종가 수익률을 1·3·5·20거래일로 비교한 기술적 상대강도입니다. 미래 수익률 확률을 의미하지 않습니다."
-    },
     {
       "code": "356680",
       "name": "엑스게이트",
@@ -55,41 +8,88 @@
       "source_id": "naver-finance-public",
       "source_kind": "secondary",
       "evidence_state": "ESTIMATED",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "aligned_days": 80,
       "overall_state": "STRONGER",
-      "weighted_excess_return_pct": 67.3,
+      "weighted_excess_return_pct": 109.06,
       "windows": {
         "1": {
-          "start_date": "2026-12-02",
-          "end_date": "2026-12-03",
-          "stock_return_pct": 29.25,
-          "benchmark_return_pct": 3.27,
-          "excess_return_pct": 25.98,
+          "start_date": "2026-12-03",
+          "end_date": "2026-12-04",
+          "stock_return_pct": 23.21,
+          "benchmark_return_pct": -5.92,
+          "excess_return_pct": 29.13,
           "state": "STRONGER"
         },
         "3": {
-          "start_date": "2026-11-30",
-          "end_date": "2026-12-03",
-          "stock_return_pct": 39.35,
-          "benchmark_return_pct": 2.66,
-          "excess_return_pct": 36.69,
+          "start_date": "2026-12-01",
+          "end_date": "2026-12-04",
+          "stock_return_pct": 62.09,
+          "benchmark_return_pct": -2.78,
+          "excess_return_pct": 64.86,
           "state": "STRONGER"
         },
         "5": {
-          "start_date": "2026-11-26",
-          "end_date": "2026-12-03",
-          "stock_return_pct": 88.69,
-          "benchmark_return_pct": 15.31,
-          "excess_return_pct": 73.37,
+          "start_date": "2026-11-27",
+          "end_date": "2026-12-04",
+          "stock_return_pct": 122.88,
+          "benchmark_return_pct": 0.34,
+          "excess_return_pct": 122.54,
           "state": "STRONGER"
         },
         "20": {
-          "start_date": "2026-11-05",
-          "end_date": "2026-12-03",
-          "stock_return_pct": 108.8,
-          "benchmark_return_pct": 11.46,
-          "excess_return_pct": 97.35,
+          "start_date": "2026-11-06",
+          "end_date": "2026-12-04",
+          "stock_return_pct": 167.2,
+          "benchmark_return_pct": 10.42,
+          "excess_return_pct": 156.78,
+          "state": "STRONGER"
+        }
+      },
+      "method_note": "같은 거래일의 종목·벤치마크 종가 수익률을 1·3·5·20거래일로 비교한 기술적 상대강도입니다. 미래 수익률 확률을 의미하지 않습니다."
+    },
+    {
+      "code": "456010",
+      "name": "아이씨티케이",
+      "benchmark": "KOSDAQ",
+      "source_id": "naver-finance-public",
+      "source_kind": "secondary",
+      "evidence_state": "ESTIMATED",
+      "as_of": "2026-12-04",
+      "aligned_days": 80,
+      "overall_state": "STRONGER",
+      "weighted_excess_return_pct": 69.44,
+      "windows": {
+        "1": {
+          "start_date": "2026-12-03",
+          "end_date": "2026-12-04",
+          "stock_return_pct": -6.39,
+          "benchmark_return_pct": -5.92,
+          "excess_return_pct": -0.47,
+          "state": "SIMILAR"
+        },
+        "3": {
+          "start_date": "2026-12-01",
+          "end_date": "2026-12-04",
+          "stock_return_pct": 18.45,
+          "benchmark_return_pct": -2.78,
+          "excess_return_pct": 21.23,
+          "state": "STRONGER"
+        },
+        "5": {
+          "start_date": "2026-11-27",
+          "end_date": "2026-12-04",
+          "stock_return_pct": 88.58,
+          "benchmark_return_pct": 0.34,
+          "excess_return_pct": 88.25,
+          "state": "STRONGER"
+        },
+        "20": {
+          "start_date": "2026-11-06",
+          "end_date": "2026-12-04",
+          "stock_return_pct": 121.71,
+          "benchmark_return_pct": 10.42,
+          "excess_return_pct": 111.29,
           "state": "STRONGER"
         }
       },
@@ -102,33 +102,33 @@
       "source_id": "naver-finance-public",
       "source_kind": "secondary",
       "evidence_state": "ESTIMATED",
-      "as_of": "2026-12-03",
-      "aligned_days": 12,
+      "as_of": "2026-12-04",
+      "aligned_days": 13,
       "overall_state": "STRONGER",
-      "weighted_excess_return_pct": 43.07,
+      "weighted_excess_return_pct": 12.79,
       "windows": {
         "1": {
-          "start_date": "2026-12-02",
-          "end_date": "2026-12-03",
-          "stock_return_pct": 31.29,
-          "benchmark_return_pct": 3.27,
-          "excess_return_pct": 28.02,
-          "state": "STRONGER"
+          "start_date": "2026-12-03",
+          "end_date": "2026-12-04",
+          "stock_return_pct": -10.87,
+          "benchmark_return_pct": -5.92,
+          "excess_return_pct": -4.96,
+          "state": "WEAKER"
         },
         "3": {
-          "start_date": "2026-11-30",
-          "end_date": "2026-12-03",
-          "stock_return_pct": 39.14,
-          "benchmark_return_pct": 2.66,
-          "excess_return_pct": 36.48,
+          "start_date": "2026-12-01",
+          "end_date": "2026-12-04",
+          "stock_return_pct": 6.9,
+          "benchmark_return_pct": -2.78,
+          "excess_return_pct": 9.68,
           "state": "STRONGER"
         },
         "5": {
-          "start_date": "2026-11-26",
-          "end_date": "2026-12-03",
-          "stock_return_pct": 70.84,
-          "benchmark_return_pct": 15.31,
-          "excess_return_pct": 55.53,
+          "start_date": "2026-11-27",
+          "end_date": "2026-12-04",
+          "stock_return_pct": 24.34,
+          "benchmark_return_pct": 0.34,
+          "excess_return_pct": 24.0,
           "state": "STRONGER"
         },
         "20": {
@@ -147,41 +147,41 @@
       "source_id": "naver-finance-public",
       "source_kind": "secondary",
       "evidence_state": "ESTIMATED",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "aligned_days": 80,
       "overall_state": "STRONGER",
-      "weighted_excess_return_pct": 26.75,
+      "weighted_excess_return_pct": 11.66,
       "windows": {
         "1": {
-          "start_date": "2026-12-02",
-          "end_date": "2026-12-03",
-          "stock_return_pct": 6.45,
-          "benchmark_return_pct": 3.27,
-          "excess_return_pct": 3.18,
-          "state": "STRONGER"
+          "start_date": "2026-12-03",
+          "end_date": "2026-12-04",
+          "stock_return_pct": -14.31,
+          "benchmark_return_pct": -5.92,
+          "excess_return_pct": -8.39,
+          "state": "WEAKER"
         },
         "3": {
-          "start_date": "2026-11-30",
-          "end_date": "2026-12-03",
-          "stock_return_pct": 2.95,
-          "benchmark_return_pct": 2.66,
-          "excess_return_pct": 0.29,
-          "state": "SIMILAR"
+          "start_date": "2026-12-01",
+          "end_date": "2026-12-04",
+          "stock_return_pct": -13.58,
+          "benchmark_return_pct": -2.78,
+          "excess_return_pct": -10.8,
+          "state": "WEAKER"
         },
         "5": {
-          "start_date": "2026-11-26",
-          "end_date": "2026-12-03",
-          "stock_return_pct": 23.49,
-          "benchmark_return_pct": 15.31,
-          "excess_return_pct": 8.18,
-          "state": "STRONGER"
+          "start_date": "2026-11-27",
+          "end_date": "2026-12-04",
+          "stock_return_pct": -4.32,
+          "benchmark_return_pct": 0.34,
+          "excess_return_pct": -4.66,
+          "state": "WEAKER"
         },
         "20": {
-          "start_date": "2026-11-05",
-          "end_date": "2026-12-03",
-          "stock_return_pct": 78.38,
-          "benchmark_return_pct": 11.46,
-          "excess_return_pct": 66.92,
+          "start_date": "2026-11-06",
+          "end_date": "2026-12-04",
+          "stock_return_pct": 56.62,
+          "benchmark_return_pct": 10.42,
+          "excess_return_pct": 46.2,
           "state": "STRONGER"
         }
       },
@@ -194,41 +194,41 @@
       "source_id": "naver-finance-public",
       "source_kind": "secondary",
       "evidence_state": "ESTIMATED",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "aligned_days": 80,
       "overall_state": "STRONGER",
-      "weighted_excess_return_pct": 12.46,
+      "weighted_excess_return_pct": 5.35,
       "windows": {
         "1": {
-          "start_date": "2026-12-02",
-          "end_date": "2026-12-03",
-          "stock_return_pct": 10.32,
-          "benchmark_return_pct": 3.17,
-          "excess_return_pct": 7.15,
-          "state": "STRONGER"
+          "start_date": "2026-12-03",
+          "end_date": "2026-12-04",
+          "stock_return_pct": -8.79,
+          "benchmark_return_pct": -5.01,
+          "excess_return_pct": -3.78,
+          "state": "WEAKER"
         },
         "3": {
-          "start_date": "2026-11-30",
-          "end_date": "2026-12-03",
-          "stock_return_pct": 16.96,
-          "benchmark_return_pct": 5.69,
-          "excess_return_pct": 11.27,
+          "start_date": "2026-12-01",
+          "end_date": "2026-12-04",
+          "stock_return_pct": 1.77,
+          "benchmark_return_pct": -0.81,
+          "excess_return_pct": 2.59,
           "state": "STRONGER"
         },
         "5": {
-          "start_date": "2026-11-26",
-          "end_date": "2026-12-03",
-          "stock_return_pct": 36.18,
-          "benchmark_return_pct": 17.13,
-          "excess_return_pct": 19.05,
+          "start_date": "2026-11-27",
+          "end_date": "2026-12-04",
+          "stock_return_pct": 18.47,
+          "benchmark_return_pct": 6.63,
+          "excess_return_pct": 11.84,
           "state": "STRONGER"
         },
         "20": {
-          "start_date": "2026-11-05",
-          "end_date": "2026-12-03",
-          "stock_return_pct": 12.53,
-          "benchmark_return_pct": 2.5,
-          "excess_return_pct": 10.03,
+          "start_date": "2026-11-06",
+          "end_date": "2026-12-04",
+          "stock_return_pct": 9.06,
+          "benchmark_return_pct": 3.59,
+          "excess_return_pct": 5.47,
           "state": "STRONGER"
         }
       },
@@ -241,88 +241,41 @@
       "source_id": "naver-finance-public",
       "source_kind": "secondary",
       "evidence_state": "ESTIMATED",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "aligned_days": 80,
       "overall_state": "STRONGER",
-      "weighted_excess_return_pct": 6.53,
+      "weighted_excess_return_pct": 3.08,
       "windows": {
         "1": {
-          "start_date": "2026-12-02",
-          "end_date": "2026-12-03",
-          "stock_return_pct": 4.53,
-          "benchmark_return_pct": 3.17,
-          "excess_return_pct": 1.36,
+          "start_date": "2026-12-03",
+          "end_date": "2026-12-04",
+          "stock_return_pct": -6.67,
+          "benchmark_return_pct": -5.01,
+          "excess_return_pct": -1.66,
           "state": "SIMILAR"
         },
         "3": {
-          "start_date": "2026-11-30",
-          "end_date": "2026-12-03",
-          "stock_return_pct": 9.77,
-          "benchmark_return_pct": 5.69,
-          "excess_return_pct": 4.08,
-          "state": "STRONGER"
-        },
-        "5": {
-          "start_date": "2026-11-26",
-          "end_date": "2026-12-03",
-          "stock_return_pct": 31.59,
-          "benchmark_return_pct": 17.13,
-          "excess_return_pct": 14.46,
-          "state": "STRONGER"
-        },
-        "20": {
-          "start_date": "2026-11-05",
-          "end_date": "2026-12-03",
-          "stock_return_pct": 6.22,
-          "benchmark_return_pct": 2.5,
-          "excess_return_pct": 3.72,
-          "state": "STRONGER"
-        }
-      },
-      "method_note": "같은 거래일의 종목·벤치마크 종가 수익률을 1·3·5·20거래일로 비교한 기술적 상대강도입니다. 미래 수익률 확률을 의미하지 않습니다."
-    },
-    {
-      "code": "036930",
-      "name": "주성엔지니어링",
-      "benchmark": "KOSDAQ",
-      "source_id": "naver-finance-public",
-      "source_kind": "secondary",
-      "evidence_state": "ESTIMATED",
-      "as_of": "2026-12-03",
-      "aligned_days": 80,
-      "overall_state": "STRONGER",
-      "weighted_excess_return_pct": 4.44,
-      "windows": {
-        "1": {
-          "start_date": "2026-12-02",
-          "end_date": "2026-12-03",
-          "stock_return_pct": 5.96,
-          "benchmark_return_pct": 3.27,
-          "excess_return_pct": 2.69,
-          "state": "STRONGER"
-        },
-        "3": {
-          "start_date": "2026-11-30",
-          "end_date": "2026-12-03",
-          "stock_return_pct": 2.34,
-          "benchmark_return_pct": 2.66,
-          "excess_return_pct": -0.32,
+          "start_date": "2026-12-01",
+          "end_date": "2026-12-04",
+          "stock_return_pct": -1.85,
+          "benchmark_return_pct": -0.81,
+          "excess_return_pct": -1.03,
           "state": "SIMILAR"
         },
         "5": {
-          "start_date": "2026-11-26",
-          "end_date": "2026-12-03",
-          "stock_return_pct": 23.32,
-          "benchmark_return_pct": 15.31,
-          "excess_return_pct": 8.01,
+          "start_date": "2026-11-27",
+          "end_date": "2026-12-04",
+          "stock_return_pct": 16.01,
+          "benchmark_return_pct": 6.63,
+          "excess_return_pct": 9.38,
           "state": "STRONGER"
         },
         "20": {
-          "start_date": "2026-11-05",
-          "end_date": "2026-12-03",
-          "stock_return_pct": 16.59,
-          "benchmark_return_pct": 11.46,
-          "excess_return_pct": 5.13,
+          "start_date": "2026-11-06",
+          "end_date": "2026-12-04",
+          "stock_return_pct": 5.98,
+          "benchmark_return_pct": 3.59,
+          "excess_return_pct": 2.39,
           "state": "STRONGER"
         }
       },
@@ -335,136 +288,89 @@
       "source_id": "naver-finance-public",
       "source_kind": "secondary",
       "evidence_state": "ESTIMATED",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "aligned_days": 80,
       "overall_state": "STRONGER",
-      "weighted_excess_return_pct": 4.21,
+      "weighted_excess_return_pct": 2.64,
       "windows": {
         "1": {
-          "start_date": "2026-12-02",
-          "end_date": "2026-12-03",
-          "stock_return_pct": 5.3,
-          "benchmark_return_pct": 3.17,
-          "excess_return_pct": 2.13,
-          "state": "STRONGER"
+          "start_date": "2026-12-03",
+          "end_date": "2026-12-04",
+          "stock_return_pct": -5.63,
+          "benchmark_return_pct": -5.01,
+          "excess_return_pct": -0.62,
+          "state": "SIMILAR"
         },
         "3": {
-          "start_date": "2026-11-30",
-          "end_date": "2026-12-03",
-          "stock_return_pct": 6.65,
-          "benchmark_return_pct": 5.69,
-          "excess_return_pct": 0.96,
+          "start_date": "2026-12-01",
+          "end_date": "2026-12-04",
+          "stock_return_pct": -2.26,
+          "benchmark_return_pct": -0.81,
+          "excess_return_pct": -1.44,
           "state": "SIMILAR"
         },
         "5": {
-          "start_date": "2026-11-26",
-          "end_date": "2026-12-03",
-          "stock_return_pct": 26.26,
-          "benchmark_return_pct": 17.13,
-          "excess_return_pct": 9.13,
+          "start_date": "2026-11-27",
+          "end_date": "2026-12-04",
+          "stock_return_pct": 13.14,
+          "benchmark_return_pct": 6.63,
+          "excess_return_pct": 6.51,
           "state": "STRONGER"
         },
         "20": {
-          "start_date": "2026-11-05",
-          "end_date": "2026-12-03",
-          "stock_return_pct": 5.55,
-          "benchmark_return_pct": 2.5,
-          "excess_return_pct": 3.05,
+          "start_date": "2026-11-06",
+          "end_date": "2026-12-04",
+          "stock_return_pct": 6.89,
+          "benchmark_return_pct": 3.59,
+          "excess_return_pct": 3.29,
           "state": "STRONGER"
         }
       },
       "method_note": "같은 거래일의 종목·벤치마크 종가 수익률을 1·3·5·20거래일로 비교한 기술적 상대강도입니다. 미래 수익률 확률을 의미하지 않습니다."
     },
     {
-      "code": "030530",
-      "name": "원익홀딩스",
+      "code": "036930",
+      "name": "주성엔지니어링",
       "benchmark": "KOSDAQ",
       "source_id": "naver-finance-public",
       "source_kind": "secondary",
       "evidence_state": "ESTIMATED",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "aligned_days": 80,
       "overall_state": "SIMILAR",
-      "weighted_excess_return_pct": -0.29,
+      "weighted_excess_return_pct": 0.16,
       "windows": {
         "1": {
-          "start_date": "2026-12-02",
-          "end_date": "2026-12-03",
-          "stock_return_pct": 3.97,
-          "benchmark_return_pct": 3.27,
-          "excess_return_pct": 0.71,
-          "state": "SIMILAR"
+          "start_date": "2026-12-03",
+          "end_date": "2026-12-04",
+          "stock_return_pct": -8.2,
+          "benchmark_return_pct": -5.92,
+          "excess_return_pct": -2.28,
+          "state": "WEAKER"
         },
         "3": {
-          "start_date": "2026-11-30",
-          "end_date": "2026-12-03",
-          "stock_return_pct": -6.27,
-          "benchmark_return_pct": 2.66,
-          "excess_return_pct": -8.93,
+          "start_date": "2026-12-01",
+          "end_date": "2026-12-04",
+          "stock_return_pct": -6.39,
+          "benchmark_return_pct": -2.78,
+          "excess_return_pct": -3.61,
           "state": "WEAKER"
         },
         "5": {
-          "start_date": "2026-11-26",
-          "end_date": "2026-12-03",
-          "stock_return_pct": 12.14,
-          "benchmark_return_pct": 15.31,
-          "excess_return_pct": -3.17,
-          "state": "WEAKER"
-        },
-        "20": {
-          "start_date": "2026-11-05",
-          "end_date": "2026-12-03",
-          "stock_return_pct": 18.27,
-          "benchmark_return_pct": 11.46,
-          "excess_return_pct": 6.81,
-          "state": "STRONGER"
-        }
-      },
-      "method_note": "같은 거래일의 종목·벤치마크 종가 수익률을 1·3·5·20거래일로 비교한 기술적 상대강도입니다. 미래 수익률 확률을 의미하지 않습니다."
-    },
-    {
-      "code": "010140",
-      "name": "삼성중공업",
-      "benchmark": "KOSPI",
-      "source_id": "naver-finance-public",
-      "source_kind": "secondary",
-      "evidence_state": "ESTIMATED",
-      "as_of": "2026-12-03",
-      "aligned_days": 80,
-      "overall_state": "SIMILAR",
-      "weighted_excess_return_pct": -0.48,
-      "windows": {
-        "1": {
-          "start_date": "2026-12-02",
-          "end_date": "2026-12-03",
-          "stock_return_pct": 3.3,
-          "benchmark_return_pct": 3.17,
-          "excess_return_pct": 0.14,
-          "state": "SIMILAR"
-        },
-        "3": {
-          "start_date": "2026-11-30",
-          "end_date": "2026-12-03",
-          "stock_return_pct": 9.95,
-          "benchmark_return_pct": 5.69,
-          "excess_return_pct": 4.26,
-          "state": "STRONGER"
-        },
-        "5": {
-          "start_date": "2026-11-26",
-          "end_date": "2026-12-03",
-          "stock_return_pct": 18.53,
-          "benchmark_return_pct": 17.13,
-          "excess_return_pct": 1.4,
+          "start_date": "2026-11-27",
+          "end_date": "2026-12-04",
+          "stock_return_pct": 0.13,
+          "benchmark_return_pct": 0.34,
+          "excess_return_pct": -0.21,
           "state": "SIMILAR"
         },
         "20": {
-          "start_date": "2026-11-05",
-          "end_date": "2026-12-03",
-          "stock_return_pct": -2.59,
-          "benchmark_return_pct": 2.5,
-          "excess_return_pct": -5.08,
-          "state": "WEAKER"
+          "start_date": "2026-11-06",
+          "end_date": "2026-12-04",
+          "stock_return_pct": 14.12,
+          "benchmark_return_pct": 10.42,
+          "excess_return_pct": 3.7,
+          "state": "STRONGER"
         }
       },
       "method_note": "같은 거래일의 종목·벤치마크 종가 수익률을 1·3·5·20거래일로 비교한 기술적 상대강도입니다. 미래 수익률 확률을 의미하지 않습니다."
@@ -476,88 +382,88 @@
       "source_id": "naver-finance-public",
       "source_kind": "secondary",
       "evidence_state": "ESTIMATED",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "aligned_days": 80,
-      "overall_state": "SIMILAR",
-      "weighted_excess_return_pct": -1.38,
+      "overall_state": "WEAKER",
+      "weighted_excess_return_pct": -2.56,
       "windows": {
         "1": {
-          "start_date": "2026-12-02",
-          "end_date": "2026-12-03",
-          "stock_return_pct": 4.17,
-          "benchmark_return_pct": 3.17,
-          "excess_return_pct": 1.0,
+          "start_date": "2026-12-03",
+          "end_date": "2026-12-04",
+          "stock_return_pct": -5.05,
+          "benchmark_return_pct": -5.01,
+          "excess_return_pct": -0.04,
           "state": "SIMILAR"
         },
         "3": {
-          "start_date": "2026-11-30",
-          "end_date": "2026-12-03",
-          "stock_return_pct": 4.66,
-          "benchmark_return_pct": 5.69,
-          "excess_return_pct": -1.03,
+          "start_date": "2026-12-01",
+          "end_date": "2026-12-04",
+          "stock_return_pct": -2.52,
+          "benchmark_return_pct": -0.81,
+          "excess_return_pct": -1.7,
           "state": "SIMILAR"
         },
         "5": {
-          "start_date": "2026-11-26",
-          "end_date": "2026-12-03",
-          "stock_return_pct": 16.62,
-          "benchmark_return_pct": 17.13,
-          "excess_return_pct": -0.51,
+          "start_date": "2026-11-27",
+          "end_date": "2026-12-04",
+          "stock_return_pct": 5.79,
+          "benchmark_return_pct": 6.63,
+          "excess_return_pct": -0.84,
           "state": "SIMILAR"
         },
         "20": {
-          "start_date": "2026-11-05",
-          "end_date": "2026-12-03",
-          "stock_return_pct": -0.74,
-          "benchmark_return_pct": 2.5,
-          "excess_return_pct": -3.24,
+          "start_date": "2026-11-06",
+          "end_date": "2026-12-04",
+          "stock_return_pct": -1.86,
+          "benchmark_return_pct": 3.59,
+          "excess_return_pct": -5.45,
           "state": "WEAKER"
         }
       },
       "method_note": "같은 거래일의 종목·벤치마크 종가 수익률을 1·3·5·20거래일로 비교한 기술적 상대강도입니다. 미래 수익률 확률을 의미하지 않습니다."
     },
     {
-      "code": "006400",
-      "name": "삼성SDI",
+      "code": "010140",
+      "name": "삼성중공업",
       "benchmark": "KOSPI",
       "source_id": "naver-finance-public",
       "source_kind": "secondary",
       "evidence_state": "ESTIMATED",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "aligned_days": 80,
       "overall_state": "WEAKER",
-      "weighted_excess_return_pct": -5.19,
+      "weighted_excess_return_pct": -4.83,
       "windows": {
         "1": {
-          "start_date": "2026-12-02",
-          "end_date": "2026-12-03",
-          "stock_return_pct": 3.7,
-          "benchmark_return_pct": 3.17,
-          "excess_return_pct": 0.53,
+          "start_date": "2026-12-03",
+          "end_date": "2026-12-04",
+          "stock_return_pct": -7.0,
+          "benchmark_return_pct": -5.01,
+          "excess_return_pct": -1.99,
           "state": "SIMILAR"
         },
         "3": {
-          "start_date": "2026-11-30",
-          "end_date": "2026-12-03",
-          "stock_return_pct": 1.17,
-          "benchmark_return_pct": 5.69,
-          "excess_return_pct": -4.52,
+          "start_date": "2026-12-01",
+          "end_date": "2026-12-04",
+          "stock_return_pct": -5.86,
+          "benchmark_return_pct": -0.81,
+          "excess_return_pct": -5.05,
           "state": "WEAKER"
         },
         "5": {
-          "start_date": "2026-11-26",
-          "end_date": "2026-12-03",
-          "stock_return_pct": 13.3,
-          "benchmark_return_pct": 17.13,
-          "excess_return_pct": -3.83,
-          "state": "WEAKER"
+          "start_date": "2026-11-27",
+          "end_date": "2026-12-04",
+          "stock_return_pct": 5.4,
+          "benchmark_return_pct": 6.63,
+          "excess_return_pct": -1.23,
+          "state": "SIMILAR"
         },
         "20": {
-          "start_date": "2026-11-05",
-          "end_date": "2026-12-03",
-          "stock_return_pct": -6.47,
-          "benchmark_return_pct": 2.5,
-          "excess_return_pct": -8.97,
+          "start_date": "2026-11-06",
+          "end_date": "2026-12-04",
+          "stock_return_pct": -5.11,
+          "benchmark_return_pct": 3.59,
+          "excess_return_pct": -8.71,
           "state": "WEAKER"
         }
       },
@@ -570,41 +476,88 @@
       "source_id": "naver-finance-public",
       "source_kind": "secondary",
       "evidence_state": "ESTIMATED",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "aligned_days": 80,
       "overall_state": "WEAKER",
-      "weighted_excess_return_pct": -6.52,
+      "weighted_excess_return_pct": -5.05,
       "windows": {
         "1": {
-          "start_date": "2026-12-02",
-          "end_date": "2026-12-03",
-          "stock_return_pct": 1.44,
-          "benchmark_return_pct": 3.17,
-          "excess_return_pct": -1.72,
+          "start_date": "2026-12-03",
+          "end_date": "2026-12-04",
+          "stock_return_pct": -3.16,
+          "benchmark_return_pct": -5.01,
+          "excess_return_pct": 1.86,
           "state": "SIMILAR"
         },
         "3": {
-          "start_date": "2026-11-30",
-          "end_date": "2026-12-03",
-          "stock_return_pct": 0.64,
-          "benchmark_return_pct": 5.69,
-          "excess_return_pct": -5.05,
-          "state": "WEAKER"
+          "start_date": "2026-12-01",
+          "end_date": "2026-12-04",
+          "stock_return_pct": -0.97,
+          "benchmark_return_pct": -0.81,
+          "excess_return_pct": -0.16,
+          "state": "SIMILAR"
         },
         "5": {
-          "start_date": "2026-11-26",
-          "end_date": "2026-12-03",
-          "stock_return_pct": 4.98,
-          "benchmark_return_pct": 17.13,
-          "excess_return_pct": -12.16,
+          "start_date": "2026-11-27",
+          "end_date": "2026-12-04",
+          "stock_return_pct": -2.08,
+          "benchmark_return_pct": 6.63,
+          "excess_return_pct": -8.71,
           "state": "WEAKER"
         },
         "20": {
-          "start_date": "2026-11-05",
-          "end_date": "2026-12-03",
-          "stock_return_pct": -2.31,
-          "benchmark_return_pct": 2.5,
-          "excess_return_pct": -4.81,
+          "start_date": "2026-11-06",
+          "end_date": "2026-12-04",
+          "stock_return_pct": -4.22,
+          "benchmark_return_pct": 3.59,
+          "excess_return_pct": -7.81,
+          "state": "WEAKER"
+        }
+      },
+      "method_note": "같은 거래일의 종목·벤치마크 종가 수익률을 1·3·5·20거래일로 비교한 기술적 상대강도입니다. 미래 수익률 확률을 의미하지 않습니다."
+    },
+    {
+      "code": "006400",
+      "name": "삼성SDI",
+      "benchmark": "KOSPI",
+      "source_id": "naver-finance-public",
+      "source_kind": "secondary",
+      "evidence_state": "ESTIMATED",
+      "as_of": "2026-12-04",
+      "aligned_days": 80,
+      "overall_state": "WEAKER",
+      "weighted_excess_return_pct": -5.69,
+      "windows": {
+        "1": {
+          "start_date": "2026-12-03",
+          "end_date": "2026-12-04",
+          "stock_return_pct": -4.93,
+          "benchmark_return_pct": -5.01,
+          "excess_return_pct": 0.09,
+          "state": "SIMILAR"
+        },
+        "3": {
+          "start_date": "2026-12-01",
+          "end_date": "2026-12-04",
+          "stock_return_pct": -5.52,
+          "benchmark_return_pct": -0.81,
+          "excess_return_pct": -4.71,
+          "state": "WEAKER"
+        },
+        "5": {
+          "start_date": "2026-11-27",
+          "end_date": "2026-12-04",
+          "stock_return_pct": 0.22,
+          "benchmark_return_pct": 6.63,
+          "excess_return_pct": -6.41,
+          "state": "WEAKER"
+        },
+        "20": {
+          "start_date": "2026-11-06",
+          "end_date": "2026-12-04",
+          "stock_return_pct": -4.43,
+          "benchmark_return_pct": 3.59,
+          "excess_return_pct": -8.02,
           "state": "WEAKER"
         }
       },
@@ -617,41 +570,88 @@
       "source_id": "naver-finance-public",
       "source_kind": "secondary",
       "evidence_state": "ESTIMATED",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "aligned_days": 80,
       "overall_state": "WEAKER",
-      "weighted_excess_return_pct": -7.71,
+      "weighted_excess_return_pct": -8.59,
       "windows": {
         "1": {
-          "start_date": "2026-12-02",
-          "end_date": "2026-12-03",
-          "stock_return_pct": 2.86,
-          "benchmark_return_pct": 3.17,
-          "excess_return_pct": -0.31,
+          "start_date": "2026-12-03",
+          "end_date": "2026-12-04",
+          "stock_return_pct": -4.14,
+          "benchmark_return_pct": -5.01,
+          "excess_return_pct": 0.88,
           "state": "SIMILAR"
         },
         "3": {
-          "start_date": "2026-11-30",
-          "end_date": "2026-12-03",
-          "stock_return_pct": 2.92,
-          "benchmark_return_pct": 5.69,
-          "excess_return_pct": -2.77,
-          "state": "WEAKER"
+          "start_date": "2026-12-01",
+          "end_date": "2026-12-04",
+          "stock_return_pct": -1.88,
+          "benchmark_return_pct": -0.81,
+          "excess_return_pct": -1.06,
+          "state": "SIMILAR"
         },
         "5": {
-          "start_date": "2026-11-26",
-          "end_date": "2026-12-03",
-          "stock_return_pct": 5.49,
-          "benchmark_return_pct": 17.13,
-          "excess_return_pct": -11.64,
+          "start_date": "2026-11-27",
+          "end_date": "2026-12-04",
+          "stock_return_pct": -1.1,
+          "benchmark_return_pct": 6.63,
+          "excess_return_pct": -7.73,
           "state": "WEAKER"
         },
         "20": {
-          "start_date": "2026-11-05",
-          "end_date": "2026-12-03",
-          "stock_return_pct": -7.99,
-          "benchmark_return_pct": 2.5,
-          "excess_return_pct": -10.49,
+          "start_date": "2026-11-06",
+          "end_date": "2026-12-04",
+          "stock_return_pct": -14.0,
+          "benchmark_return_pct": 3.59,
+          "excess_return_pct": -17.59,
+          "state": "WEAKER"
+        }
+      },
+      "method_note": "같은 거래일의 종목·벤치마크 종가 수익률을 1·3·5·20거래일로 비교한 기술적 상대강도입니다. 미래 수익률 확률을 의미하지 않습니다."
+    },
+    {
+      "code": "030530",
+      "name": "원익홀딩스",
+      "benchmark": "KOSDAQ",
+      "source_id": "naver-finance-public",
+      "source_kind": "secondary",
+      "evidence_state": "ESTIMATED",
+      "as_of": "2026-12-04",
+      "aligned_days": 80,
+      "overall_state": "WEAKER",
+      "weighted_excess_return_pct": -8.87,
+      "windows": {
+        "1": {
+          "start_date": "2026-12-03",
+          "end_date": "2026-12-04",
+          "stock_return_pct": -10.35,
+          "benchmark_return_pct": -5.92,
+          "excess_return_pct": -4.43,
+          "state": "WEAKER"
+        },
+        "3": {
+          "start_date": "2026-12-01",
+          "end_date": "2026-12-04",
+          "stock_return_pct": -15.97,
+          "benchmark_return_pct": -2.78,
+          "excess_return_pct": -13.19,
+          "state": "WEAKER"
+        },
+        "5": {
+          "start_date": "2026-11-27",
+          "end_date": "2026-12-04",
+          "stock_return_pct": -2.76,
+          "benchmark_return_pct": 0.34,
+          "excess_return_pct": -3.1,
+          "state": "WEAKER"
+        },
+        "20": {
+          "start_date": "2026-11-06",
+          "end_date": "2026-12-04",
+          "stock_return_pct": -2.26,
+          "benchmark_return_pct": 10.42,
+          "excess_return_pct": -12.67,
           "state": "WEAKER"
         }
       },
