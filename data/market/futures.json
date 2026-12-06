@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-07T02:03:27+09:00",
+  "generated_at": "2026-12-07T08:08:36+09:00",
   "KOSPI200_FUTURES": {
     "status": "CONNECTED_SECONDARY",
     "instrument": "KOSPI200 연결선물 (NAVER FUT)",
     "close": 813.3,
-    "previous_close": 859.0,
-    "change": -45.7,
-    "change_pct": -5.32,
+    "previous_close": 813.3,
+    "change": 0.0,
+    "change_pct": 0.0,
     "as_of": "2026-12-04",
     "investor_flow_100m_krw": {
       "individual": 2066.0,
@@ -15,12 +15,6 @@
     },
     "flow_as_of": "20261204",
     "history": [
-      {
-        "date": "2026-11-09",
-        "close": 775.85,
-        "change": -7.1,
-        "change_pct": -0.91
-      },
       {
         "date": "2026-11-10",
         "close": 812.1,
@@ -134,6 +128,12 @@
         "close": 813.3,
         "change": -45.7,
         "change_pct": -5.32
+      },
+      {
+        "date": "2026-12-04",
+        "close": 813.3,
+        "change": 0.0,
+        "change_pct": 0.0
       }
     ],
     "open_interest": null,
@@ -153,7 +153,7 @@
       {
         "factor": "futures_vs_spot",
         "state": "FUTURES_SPOT_ALIGNED",
-        "value": -0.06,
+        "value": 0.0,
         "unit": "percentage_point",
         "explanation": "KOSPI200 선물과 현물의 당일 등락률 차이가 크지 않습니다."
       },
