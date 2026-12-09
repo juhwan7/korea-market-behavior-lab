@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-08T13:42:08+09:00",
-  "collection_status": "REUSED_CLOSED_MARKET",
+  "generated_at": "2026-12-09T10:49:34+09:00",
+  "collection_status": "HEALTHY",
   "markets": {
     "KOSPI": {
       "evidence_state": "ESTIMATED",
       "stock_count": 809,
       "excluded_instrument_count": 1685,
       "universe_rule": "ordinary_equity_only_for_stock_analysis; ETF/ETN/SPAC/preferred/REIT/structured excluded",
-      "total_trading_value_krw": 9297889000000.0,
-      "advance_trading_value_krw": 6551387000000.0,
-      "decline_trading_value_krw": 2695373000000.0,
-      "flat_trading_value_krw": 51129000000.0,
-      "advance_directional_share": 0.7085,
-      "advance_decline_turnover_ratio": 2.4306,
+      "total_trading_value_krw": 4357292000000.0,
+      "advance_trading_value_krw": 1613676000000.0,
+      "decline_trading_value_krw": 2723959000000.0,
+      "flat_trading_value_krw": 19657000000.0,
+      "advance_directional_share": 0.372,
+      "advance_decline_turnover_ratio": 0.5924,
       "source_id": "naver-finance-public",
       "source_kind": "secondary",
       "method_note": "상승·하락 종목의 누적 거래대금을 합산한 장중 거래대금 참여도입니다.",
@@ -25,33 +25,33 @@
         "segments": {
           "large_proxy": {
             "stock_count": 161,
-            "advance": 111,
-            "decline": 46,
-            "flat": 4,
-            "advance_share": 0.6894,
-            "average_change_pct": 1.496,
-            "market_cap_share": 0.9506,
-            "turnover_share": 0.9281
+            "advance": 82,
+            "decline": 77,
+            "flat": 2,
+            "advance_share": 0.5093,
+            "average_change_pct": 0.295,
+            "market_cap_share": 0.9499,
+            "turnover_share": 0.9248
           },
           "mid_proxy": {
             "stock_count": 243,
-            "advance": 187,
-            "decline": 52,
-            "flat": 4,
-            "advance_share": 0.7695,
-            "average_change_pct": 1.6,
-            "market_cap_share": 0.0398,
-            "turnover_share": 0.0549
+            "advance": 140,
+            "decline": 86,
+            "flat": 17,
+            "advance_share": 0.5761,
+            "average_change_pct": 0.558,
+            "market_cap_share": 0.0403,
+            "turnover_share": 0.0542
           },
           "small_proxy": {
             "stock_count": 405,
-            "advance": 278,
-            "decline": 91,
-            "flat": 36,
-            "advance_share": 0.6864,
-            "average_change_pct": 1.111,
-            "market_cap_share": 0.0096,
-            "turnover_share": 0.0171
+            "advance": 220,
+            "decline": 140,
+            "flat": 45,
+            "advance_share": 0.5432,
+            "average_change_pct": 0.484,
+            "market_cap_share": 0.0098,
+            "turnover_share": 0.021
           }
         },
         "source_id": "naver-finance-public",
@@ -64,7 +64,7 @@
           "name": "SK하이닉스",
           "benchmark": "KOSPI",
           "instrument_type": "COMMON_STOCK_CANDIDATE",
-          "trading_value_krw": 2502675000000.0,
+          "trading_value_krw": 845743000000.0,
           "selection_reason": "top_intraday_trading_value_common_stock_validation_sample"
         },
         {
@@ -72,7 +72,7 @@
           "name": "삼성전자",
           "benchmark": "KOSPI",
           "instrument_type": "COMMON_STOCK_CANDIDATE",
-          "trading_value_krw": 1423022000000.0,
+          "trading_value_krw": 742466000000.0,
           "selection_reason": "top_intraday_trading_value_common_stock_validation_sample"
         },
         {
@@ -80,7 +80,7 @@
           "name": "삼성전기",
           "benchmark": "KOSPI",
           "instrument_type": "COMMON_STOCK_CANDIDATE",
-          "trading_value_krw": 492671000000.0,
+          "trading_value_krw": 172161000000.0,
           "selection_reason": "top_intraday_trading_value_common_stock_validation_sample"
         },
         {
@@ -88,15 +88,15 @@
           "name": "SK스퀘어",
           "benchmark": "KOSPI",
           "instrument_type": "COMMON_STOCK_CANDIDATE",
-          "trading_value_krw": 243136000000.0,
+          "trading_value_krw": 144148000000.0,
           "selection_reason": "top_intraday_trading_value_common_stock_validation_sample"
         },
         {
-          "code": "018260",
-          "name": "삼성에스디에스",
+          "code": "012330",
+          "name": "현대모비스",
           "benchmark": "KOSPI",
           "instrument_type": "COMMON_STOCK_CANDIDATE",
-          "trading_value_krw": 172928000000.0,
+          "trading_value_krw": 141119000000.0,
           "selection_reason": "top_intraday_trading_value_common_stock_validation_sample"
         },
         {
@@ -104,7 +104,7 @@
           "name": "LG씨엔에스",
           "benchmark": "KOSPI",
           "instrument_type": "COMMON_STOCK_CANDIDATE",
-          "trading_value_krw": 158837000000.0,
+          "trading_value_krw": 128103000000.0,
           "selection_reason": "top_intraday_trading_value_common_stock_validation_sample"
         }
       ]
@@ -114,12 +114,12 @@
       "stock_count": 1762,
       "excluded_instrument_count": 73,
       "universe_rule": "ordinary_equity_only_for_stock_analysis; ETF/ETN/SPAC/preferred/REIT/structured excluded",
-      "total_trading_value_krw": 4693915000000.0,
-      "advance_trading_value_krw": 3299159000000.0,
-      "decline_trading_value_krw": 1244672000000.0,
-      "flat_trading_value_krw": 150084000000.0,
-      "advance_directional_share": 0.7261,
-      "advance_decline_turnover_ratio": 2.6506,
+      "total_trading_value_krw": 3256218000000.0,
+      "advance_trading_value_krw": 2050419000000.0,
+      "decline_trading_value_krw": 1184154000000.0,
+      "flat_trading_value_krw": 21645000000.0,
+      "advance_directional_share": 0.6339,
+      "advance_decline_turnover_ratio": 1.7315,
       "source_id": "naver-finance-public",
       "source_kind": "secondary",
       "method_note": "상승·하락 종목의 누적 거래대금을 합산한 장중 거래대금 참여도입니다.",
@@ -132,33 +132,33 @@
         "segments": {
           "large_proxy": {
             "stock_count": 352,
-            "advance": 247,
-            "decline": 88,
-            "flat": 17,
-            "advance_share": 0.7017,
-            "average_change_pct": 1.703,
-            "market_cap_share": 0.7638,
-            "turnover_share": 0.7164
+            "advance": 152,
+            "decline": 185,
+            "flat": 15,
+            "advance_share": 0.4318,
+            "average_change_pct": 0.129,
+            "market_cap_share": 0.7637,
+            "turnover_share": 0.7272
           },
           "mid_proxy": {
             "stock_count": 529,
-            "advance": 359,
-            "decline": 138,
-            "flat": 32,
-            "advance_share": 0.6786,
-            "average_change_pct": 1.265,
-            "market_cap_share": 0.1585,
-            "turnover_share": 0.2424
+            "advance": 278,
+            "decline": 210,
+            "flat": 41,
+            "advance_share": 0.5255,
+            "average_change_pct": 0.805,
+            "market_cap_share": 0.159,
+            "turnover_share": 0.23
           },
           "small_proxy": {
             "stock_count": 881,
-            "advance": 459,
-            "decline": 330,
-            "flat": 92,
-            "advance_share": 0.521,
-            "average_change_pct": 0.426,
-            "market_cap_share": 0.0777,
-            "turnover_share": 0.0411
+            "advance": 428,
+            "decline": 345,
+            "flat": 108,
+            "advance_share": 0.4858,
+            "average_change_pct": 0.249,
+            "market_cap_share": 0.0773,
+            "turnover_share": 0.0427
           }
         },
         "source_id": "naver-finance-public",
@@ -167,27 +167,11 @@
       },
       "top_trading_value_candidates": [
         {
-          "code": "053300",
-          "name": "한국정보인증",
-          "benchmark": "KOSDAQ",
-          "instrument_type": "COMMON_STOCK_CANDIDATE",
-          "trading_value_krw": 316323000000.0,
-          "selection_reason": "top_intraday_trading_value_common_stock_validation_sample"
-        },
-        {
-          "code": "443670",
-          "name": "에스피소프트",
-          "benchmark": "KOSDAQ",
-          "instrument_type": "COMMON_STOCK_CANDIDATE",
-          "trading_value_krw": 275031000000.0,
-          "selection_reason": "top_intraday_trading_value_common_stock_validation_sample"
-        },
-        {
           "code": "471800",
           "name": "에이엘로봇",
           "benchmark": "KOSDAQ",
           "instrument_type": "COMMON_STOCK_CANDIDATE",
-          "trading_value_krw": 221442000000.0,
+          "trading_value_krw": 219742000000.0,
           "selection_reason": "top_intraday_trading_value_common_stock_validation_sample"
         },
         {
@@ -195,23 +179,39 @@
           "name": "지니언스",
           "benchmark": "KOSDAQ",
           "instrument_type": "COMMON_STOCK_CANDIDATE",
-          "trading_value_krw": 208877000000.0,
+          "trading_value_krw": 164658000000.0,
           "selection_reason": "top_intraday_trading_value_common_stock_validation_sample"
         },
         {
-          "code": "271160",
-          "name": "하나에어로",
+          "code": "158430",
+          "name": "아톤",
           "benchmark": "KOSDAQ",
           "instrument_type": "COMMON_STOCK_CANDIDATE",
-          "trading_value_krw": 148915000000.0,
+          "trading_value_krw": 142951000000.0,
           "selection_reason": "top_intraday_trading_value_common_stock_validation_sample"
         },
         {
-          "code": "036930",
-          "name": "주성엔지니어링",
+          "code": "0035S0",
+          "name": "빅웨이브로보틱스",
           "benchmark": "KOSDAQ",
           "instrument_type": "COMMON_STOCK_CANDIDATE",
-          "trading_value_krw": 121457000000.0,
+          "trading_value_krw": 126108000000.0,
+          "selection_reason": "top_intraday_trading_value_common_stock_validation_sample"
+        },
+        {
+          "code": "054920",
+          "name": "한컴위드",
+          "benchmark": "KOSDAQ",
+          "instrument_type": "COMMON_STOCK_CANDIDATE",
+          "trading_value_krw": 106120000000.0,
+          "selection_reason": "top_intraday_trading_value_common_stock_validation_sample"
+        },
+        {
+          "code": "950160",
+          "name": "코오롱티슈진",
+          "benchmark": "KOSDAQ",
+          "instrument_type": "COMMON_STOCK_CANDIDATE",
+          "trading_value_krw": 76702000000.0,
           "selection_reason": "top_intraday_trading_value_common_stock_validation_sample"
         }
       ]
@@ -220,15 +220,14 @@
   "combined": {
     "evidence_state": "ESTIMATED",
     "stock_count": 2571,
-    "total_trading_value_krw": 13991804000000.0,
-    "advance_trading_value_krw": 9850546000000.0,
-    "decline_trading_value_krw": 3940045000000.0,
-    "flat_trading_value_krw": 201213000000.0,
-    "advance_directional_share": 0.7143,
-    "advance_decline_turnover_ratio": 2.5001
+    "total_trading_value_krw": 7613510000000.0,
+    "advance_trading_value_krw": 3664095000000.0,
+    "decline_trading_value_krw": 3908113000000.0,
+    "flat_trading_value_krw": 41302000000.0,
+    "advance_directional_share": 0.4839,
+    "advance_decline_turnover_ratio": 0.9376
   },
   "source_id": "naver-finance-public",
   "source_kind": "secondary",
-  "method_note": "상승·하락 종목별 누적 거래대금을 전 종목 공개 목록에서 합산합니다. 공식 KRX 값과 동일하게 취급하지 않습니다.",
-  "last_checked_at": "2026-12-09T00:59:43+09:00"
+  "method_note": "상승·하락 종목별 누적 거래대금을 전 종목 공개 목록에서 합산합니다. 공식 KRX 값과 동일하게 취급하지 않습니다."
 }
