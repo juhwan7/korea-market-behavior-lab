@@ -1,48 +1,59 @@
 {
-  "generated_at": "2026-12-12T12:44:03+09:00",
-  "latest_news_at": "2026-12-12T02:49:25Z",
-  "latest_issue_at": "2026-12-12T12:44:03+09:00",
+  "generated_at": "2026-12-13T04:00:32+09:00",
+  "latest_news_at": "2026-12-12T16:14:35Z",
+  "latest_issue_at": "2026-12-13T04:00:32+09:00",
   "collection_status": "PARTIAL",
   "sources_checked": 20,
   "queries_succeeded": 14,
   "official_sources_succeeded": 4,
-  "official_items_count": 4,
-  "raw_news_count": 216,
+  "official_items_count": 1,
+  "raw_news_count": 80,
   "promotion_filtered_count": 0,
   "low_information_filtered_count": 0,
   "quality_filtered_count": 0,
-  "duplicate_or_reprint_filtered_count": 9,
-  "deduplicated_count": 207,
+  "duplicate_or_reprint_filtered_count": 2,
+  "deduplicated_count": 78,
   "top_issues": [
     {
-      "issue_id": "GN-0102cc44e1ddeeb3",
-      "fingerprint": "ISSUE-FP-0102cc44e1ddeeb3",
+      "issue_id": "GN-214347cf395c5b1e",
+      "fingerprint": "ISSUE-FP-214347cf395c5b1e",
       "event_core_tokens": [
-        "gpu",
-        "skt",
-        "sk는",
-        "개발통",
-        "네이버",
-        "메모리",
-        "미주",
-        "블로그",
-        "삼성",
-        "삼성은"
+        "ai",
+        "검은",
+        "금요일",
+        "기대",
+        "꺾은",
+        "다음",
+        "반등",
+        "불안감",
+        "이번주",
+        "주도"
       ],
-      "headline": "엔비디아, GPU 판매에서 임대로…네이버·SKT 촉각 : 네이버 블로그",
-      "first_seen_at": "2026-12-11T06:50:39Z",
-      "latest_at": "2026-12-12T02:49:25Z",
-      "article_count": 2,
-      "publisher_count": 1,
-      "independent_source_count": 1,
-      "independent_publishers": 1,
-      "reprint_count": 1,
+      "headline": "HBM 다음은 이 반도체?…삼성전자·SK하이닉스·마이크론, 자율주행·로봇 시장 경쟁",
+      "first_seen_at": "2026-12-11T21:00:00Z",
+      "latest_at": "2026-12-12T16:14:35Z",
+      "article_count": 29,
+      "publisher_count": 25,
+      "independent_source_count": 3,
+      "independent_publishers": 3,
+      "reprint_count": 26,
       "quality_filtered_count": 0,
       "publishers": [
-        "Naver Blog"
+        "CEO Economy",
+        "https://www.theconnectmoney.com/",
+        "공감신문",
+        "글로벌경제신문",
+        "글로벌금융신문",
+        "내외일보",
+        "뉴시스",
+        "더페어",
+        "데일리25",
+        "디지털데일리",
+        "미래경제",
+        "부산파이낸셜뉴스"
       ],
       "official_source_available": false,
-      "state": "STRENGTHENING",
+      "state": "NEW",
       "why_important": "반도체는 국내 지수 비중이 커서 업종 상대강도와 외국인 수급이 지수 체감과 달라지는지 확인할 필요가 있습니다.",
       "counterpoint": "기사 수와 동시 가격 움직임만으로 인과를 확정하지 않습니다. 재인용은 독립 근거로 중복 계산하지 않습니다.",
       "next_variables": [
@@ -53,13 +64,8 @@
       ],
       "history": [
         {
-          "at": "2026-12-11T19:33:11+09:00",
+          "at": "2026-12-13T04:00:32+09:00",
           "state": "NEW",
-          "reason": "독립 출처/기사 수와 현재 수집 결과를 직전 관측과 비교한 상태 변화입니다."
-        },
-        {
-          "at": "2026-12-12T12:44:03+09:00",
-          "state": "STRENGTHENING",
           "reason": "독립 출처/기사 수와 현재 수집 결과를 직전 관측과 비교한 상태 변화입니다."
         }
       ],
@@ -76,25 +82,154 @@
         "KOSPI",
         "NASDAQ"
       ],
-      "related_stocks": [],
+      "related_stocks": [
+        "SK하이닉스",
+        "삼성전자"
+      ],
       "topic": "반도체",
       "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
       "articles": [
         {
-          "id": "NEWS-67a52b554f410e67",
-          "headline": "엔비디아, GPU 판매에서 임대로…네이버·SKT 촉각 : 네이버 블로그",
-          "title": "엔비디아, GPU 판매에서 임대로…네이버·SKT 촉각 : 네이버 블로그 - Naver Blog",
-          "published_at": "2026-12-12T02:49:25Z",
-          "observed_at": "2026-12-12T03:43:50.335680Z",
-          "retrieved_at": "2026-12-12T03:43:50.335680Z",
-          "source": "Naver Blog",
-          "publisher": "Naver Blog",
+          "id": "NEWS-91bbad282952c163",
+          "headline": "HBM 다음은 이 반도체?…삼성전자·SK하이닉스·마이크론, 자율주행·로봇 시장 경쟁",
+          "title": "HBM 다음은 이 반도체?…삼성전자·SK하이닉스·마이크론, 자율주행·로봇 시장 경쟁 - 데일리25",
+          "published_at": "2026-12-12T16:14:35Z",
+          "observed_at": "2026-12-12T19:00:19.792996Z",
+          "retrieved_at": "2026-12-12T19:00:19.792996Z",
+          "source": "데일리25",
+          "publisher": "데일리25",
           "source_type": "SECONDARY",
           "source_id": "google-news-rss",
           "source_kind": "secondary_aggregator",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQb2E5cWJpQXYyTDhwVV9TUWlqU0YyZzdycS1fYlR4d2xhZjJ5UHV1eC12NmsxVmFVOG9IbTNFMFllSkZCbWt5MU43Vk9tQ0oyOGxBS0o5UjU5OWVvU2RWcWJCTzBybW5qTVE4dWxQR0w0b1l1a1ZBNldvcW9iM3Z3SUJZME9TeGhxYjZKNXBWRQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xVG42aDNvam5mLW1tS1ZZYTVZZEg0QWQ2OFZObFhMM2l0ZGZZd1JoMzJCMV9fVUlNSG4xOFNSVUI5Uzg2NnhIamZKWE5fellaYk1acUZSOC04b0VGQW5sMDF4enlyR0N4ZTh0NU9R?oc=5",
           "query": "삼성전자 SK하이닉스 반도체 HBM AI",
-          "cluster_id": "GN-b557f36889beef04",
+          "cluster_id": "GN-214347cf395c5b1e",
+          "official_source_available": false,
+          "market_bias": "UNDETERMINED",
+          "impact_channels": [
+            "growth_beta",
+            "semiconductor"
+          ],
+          "related_sectors": [
+            "반도체"
+          ],
+          "related_countries": [],
+          "related_markets": [
+            "KOSPI",
+            "NASDAQ"
+          ],
+          "related_stocks": [
+            "SK하이닉스",
+            "삼성전자"
+          ],
+          "topic": "반도체",
+          "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
+          "promotion_score": 0,
+          "content_quality": "EDITORIAL_OR_FACTUAL",
+          "is_promotional": false,
+          "is_low_information": false,
+          "filter_from_market_feed": false,
+          "market_fact_signal": false
+        },
+        {
+          "id": "NEWS-804f39c9c3ffed81",
+          "headline": "삼성전자·SK하이닉스 또 다른 변수 생겼다…엔비디아, AI 반도체 공급 방식 전격 개편",
+          "title": "삼성전자·SK하이닉스 또 다른 변수 생겼다…엔비디아, AI 반도체 공급 방식 전격 개편 - 데일리25",
+          "published_at": "2026-12-12T07:41:03Z",
+          "observed_at": "2026-12-12T19:00:19.792996Z",
+          "retrieved_at": "2026-12-12T19:00:19.792996Z",
+          "source": "데일리25",
+          "publisher": "데일리25",
+          "source_type": "SECONDARY",
+          "source_id": "google-news-rss",
+          "source_kind": "secondary_aggregator",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LMVNJM25JeWNkS3ZVVndsb2tEWjZkc3RoWnNBZ3pfN1JNemRDNnNtYnNCdWUzNmt0R2FFYzc4ZGlpSklFanBWQ0lVNHhNbWN4RFpBT2JsZ25WYlNSVFBVb1JYWEF4Y01MQTQxNjRR?oc=5",
+          "query": "삼성전자 SK하이닉스 반도체 HBM AI",
+          "cluster_id": "GN-214347cf395c5b1e",
+          "official_source_available": false,
+          "market_bias": "UNDETERMINED",
+          "impact_channels": [
+            "growth_beta",
+            "semiconductor"
+          ],
+          "related_sectors": [
+            "반도체"
+          ],
+          "related_countries": [],
+          "related_markets": [
+            "KOSPI",
+            "NASDAQ"
+          ],
+          "related_stocks": [
+            "SK하이닉스",
+            "삼성전자"
+          ],
+          "topic": "반도체",
+          "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
+          "promotion_score": 0,
+          "content_quality": "EDITORIAL_OR_FACTUAL",
+          "is_promotional": false,
+          "is_low_information": false,
+          "filter_from_market_feed": false,
+          "market_fact_signal": false
+        },
+        {
+          "id": "NEWS-88350c924c43a1d1",
+          "headline": "삼성전자·SK하이닉스만 볼 때 아니다…2027년 AI 시장, ‘돈 버는 기업’ 가려진다",
+          "title": "삼성전자·SK하이닉스만 볼 때 아니다…2027년 AI 시장, ‘돈 버는 기업’ 가려진다 - 데일리25",
+          "published_at": "2026-12-12T01:40:00Z",
+          "observed_at": "2026-12-12T19:00:19.792996Z",
+          "retrieved_at": "2026-12-12T19:00:19.792996Z",
+          "source": "데일리25",
+          "publisher": "데일리25",
+          "source_type": "SECONDARY",
+          "source_id": "google-news-rss",
+          "source_kind": "secondary_aggregator",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YekJCUGdJUWhrVzEwRl9PeUZjMHcwSzEyU045R3FKOHo5SjFJZGd6RzAwR29NVGlkdUhyNDJUcVBkeDNwcFgyNDhadG9IY29OaGlkY1hSN2JnTWhqaENuWjJtb3BzOFdmN3JMbS1n?oc=5",
+          "query": "삼성전자 SK하이닉스 반도체 HBM AI",
+          "cluster_id": "GN-214347cf395c5b1e",
+          "official_source_available": false,
+          "market_bias": "UNDETERMINED",
+          "impact_channels": [
+            "growth_beta",
+            "semiconductor"
+          ],
+          "related_sectors": [
+            "반도체"
+          ],
+          "related_countries": [],
+          "related_markets": [
+            "KOSPI",
+            "NASDAQ"
+          ],
+          "related_stocks": [
+            "SK하이닉스",
+            "삼성전자"
+          ],
+          "topic": "반도체",
+          "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
+          "promotion_score": 0,
+          "content_quality": "EDITORIAL_OR_FACTUAL",
+          "is_promotional": false,
+          "is_low_information": false,
+          "filter_from_market_feed": false,
+          "market_fact_signal": false
+        },
+        {
+          "id": "NEWS-5e970e0917de9b75",
+          "headline": "AI 메모리 반도체 호황은 언제 꺾일까 [갭 월드]",
+          "title": "AI 메모리 반도체 호황은 언제 꺾일까 [갭 월드] - 서울경제",
+          "published_at": "2026-12-12T01:00:03Z",
+          "observed_at": "2026-12-12T19:00:19.792996Z",
+          "retrieved_at": "2026-12-12T19:00:19.792996Z",
+          "source": "서울경제",
+          "publisher": "서울경제",
+          "source_type": "SECONDARY",
+          "source_id": "google-news-rss",
+          "source_kind": "secondary_aggregator",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RNXUxb3JUelNONTNlZ2xPaUUwMlh4ejQwSXFMdnpvdzRWaHNFaDZlMmpLVjA4ZDc2eVpNbEQ2NkxvVGxiN0hndmNPeGhGQjNqSkHSAVNBVV95cUxPM19Pd0llU1hYZGN4Q2NJbjZKZktmdGxEYTNJSjM1R21UQ1FObHdYSm5ndWFEVEhGVjk0TWs5cWVpTExnd1h0ZFg3YlNHZ1k3LVJQSQ?oc=5",
+          "query": "삼성전자 SK하이닉스 반도체 HBM AI",
+          "cluster_id": "GN-214347cf395c5b1e",
           "official_source_available": false,
           "market_bias": "UNDETERMINED",
           "impact_channels": [
@@ -120,20 +255,59 @@
           "market_fact_signal": false
         },
         {
-          "id": "NEWS-786129647c38aafc",
-          "headline": "[삼성 메모리 조직 해부] SK는 개발통, 삼성은 영업통…미주 수장 '엇갈린 선택' : 네이버 블로그",
-          "title": "[삼성 메모리 조직 해부] SK는 개발통, 삼성은 영업통…미주 수장 '엇갈린 선택' : 네이버 블로그 - Naver Blog",
-          "published_at": "2026-12-11T06:54:39Z",
-          "observed_at": "2026-12-12T03:43:50.335680Z",
-          "retrieved_at": "2026-12-12T03:43:50.335680Z",
-          "source": "Naver Blog",
-          "publisher": "Naver Blog",
+          "id": "NEWS-16e8be753e0b7b85",
+          "headline": "반도체 뛰자 나스닥 1.09% 반등…AI 클라우드주는 또 급락",
+          "title": "반도체 뛰자 나스닥 1.09% 반등…AI 클라우드주는 또 급락 - 파이낸셜투데이",
+          "published_at": "2026-12-12T00:17:03Z",
+          "observed_at": "2026-12-12T19:00:21.401713Z",
+          "retrieved_at": "2026-12-12T19:00:21.401713Z",
+          "source": "파이낸셜투데이",
+          "publisher": "파이낸셜투데이",
           "source_type": "SECONDARY",
           "source_id": "google-news-rss",
           "source_kind": "secondary_aggregator",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUVhJM0VXajBSMGZFY2hIRHZnci1Zc0dyM1pzOFBfRkFyTTVKX2w0U1BhSVNyS0Z6UjRpYVBGQmc0WUJYd2RYWUN3X2drR1NVbnZuTGxWXzRjcW1xbVc0dnEtOENaekswU2ZIU0xvaWRLN2o3RXUzT0JodFByeFdzVjNhR3hkYlowSkpoT09ZYw?oc=5",
-          "query": "삼성전자 SK하이닉스 반도체 HBM AI",
-          "cluster_id": "GN-b557f36889beef04",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFbDd4SU4wUVpCVkhfcTBhNHduRkJ0Q2VQaGNWeVBaVkZkWENaTnY1MmI5bWNJd05KRlhDeTRpU1loM01Ta25MdTlSMDRJc0RsT2FzWVJJUUEtY2hFY20tRmZ3b3VXeWVmQlHSAW5BVV95cUxQa1NYMTByRDBlZ09vY1FFRzdzLVNYeW0tQnZQTF9Vb2dwbDVUaGVTY0FqZjdtRnZ2Ymx2OV9jVzU4YVpOd1QzNnpaY3ZqRFFnX2tyOGxJSFIxMFplZEpqcklZSGNKcjQ3cTdUc3p2UQ?oc=5",
+          "query": "미국 증시 나스닥 S&P500 다우 엔비디아 반도체",
+          "cluster_id": "GN-214347cf395c5b1e",
+          "official_source_available": false,
+          "market_bias": "UNDETERMINED",
+          "impact_channels": [
+            "growth_beta",
+            "semiconductor"
+          ],
+          "related_sectors": [
+            "반도체"
+          ],
+          "related_countries": [],
+          "related_markets": [
+            "KOSPI",
+            "NASDAQ"
+          ],
+          "related_stocks": [],
+          "topic": "반도체",
+          "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
+          "promotion_score": 0,
+          "content_quality": "EDITORIAL_OR_FACTUAL",
+          "is_promotional": false,
+          "is_low_information": false,
+          "filter_from_market_feed": false,
+          "market_fact_signal": false
+        },
+        {
+          "id": "NEWS-02f5bd780ce2271c",
+          "headline": "외국인 2.7조 던졌다…'AI 투자 불안'에 코스피 5.36% 급락",
+          "title": "외국인 2.7조 던졌다…'AI 투자 불안'에 코스피 5.36% 급락 - 미래경제",
+          "published_at": "2026-12-12T00:00:00Z",
+          "observed_at": "2026-12-12T19:00:19.578698Z",
+          "retrieved_at": "2026-12-12T19:00:19.578698Z",
+          "source": "미래경제",
+          "publisher": "미래경제",
+          "source_type": "SECONDARY",
+          "source_id": "google-news-rss",
+          "source_kind": "secondary_aggregator",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DY0dXbG8xSVJnQXJmQjhtUkt2ZW01NkQ3Wm1TMEtfZUFBZGIzZ19oME1oMUppaFJoZUJNTFRnS3JCSlRUNWtrQkZ5a0xpRG5idkQxT1RzWWRubUIxSFM5amt3eFR0bS1mMkhPdA?oc=5",
+          "query": "한국 증시 코스피 코스닥 외국인 기관 수급",
+          "cluster_id": "GN-214347cf395c5b1e",
           "official_source_available": false,
           "market_bias": "UNDETERMINED",
           "impact_channels": [],
@@ -148,392 +322,23 @@
           "is_promotional": false,
           "is_low_information": false,
           "filter_from_market_feed": false,
-          "market_fact_signal": false
-        }
-      ],
-      "identity_match": "SEMANTIC_CONTINUITY",
-      "generated_fingerprint": "ISSUE-FP-b557f36889beef04",
-      "ai_analysis": {},
-      "last_updated_at": "2026-12-12T12:44:03+09:00",
-      "importance_score": 19.0,
-      "importance_components": {
-        "independent_source_component": 1,
-        "article_component": 2,
-        "channel_component": 2,
-        "official_source_component": 0,
-        "recency_component": 8,
-        "market_reaction_component": "PENDING"
-      },
-      "market_reaction": {
-        "evidence_state": "PENDING",
-        "event_at": "2026-12-11T06:50:39+00:00",
-        "reason": "이슈 전후 90분/2시간 범위의 10분 시장 스냅샷이 아직 충분하지 않습니다."
-      }
-    },
-    {
-      "issue_id": "GN-13f5506c4e0cdab8",
-      "fingerprint": "ISSUE-FP-13f5506c4e0cdab8",
-      "event_core_tokens": [
-        "ai",
-        "가상",
-        "날개",
-        "반도체",
-        "실험으로",
-        "앞당긴다",
-        "양산",
-        "연구개발에"
-      ],
-      "headline": "뉴욕증시, 반도체주 반등에 나스닥 1.1% 상승",
-      "first_seen_at": "2026-12-11T04:21:42Z",
-      "latest_at": "2026-12-12T02:41:53Z",
-      "article_count": 97,
-      "publisher_count": 69,
-      "independent_source_count": 5,
-      "independent_publishers": 5,
-      "reprint_count": 92,
-      "quality_filtered_count": 0,
-      "publishers": [
-        "CBC뉴스",
-        "CEO Economy",
-        "SBS Biz",
-        "TWIG",
-        "Traders Union",
-        "Vietnam.vn",
-        "https://www.theconnectmoney.com/",
-        "www.ebn.co.kr",
-        "www.gfr.co.kr",
-        "www.tmgm.com",
-        "강릉뉴스",
-        "공감신문"
-      ],
-      "official_source_available": false,
-      "state": "NEW",
-      "why_important": "반도체는 국내 지수 비중이 커서 업종 상대강도와 외국인 수급이 지수 체감과 달라지는지 확인할 필요가 있습니다.",
-      "counterpoint": "기사 수와 동시 가격 움직임만으로 인과를 확정하지 않습니다. 재인용은 독립 근거로 중복 계산하지 않습니다.",
-      "next_variables": [
-        "KOSPI",
-        "NASDAQ",
-        "외국인 수급",
-        "기관 수급"
-      ],
-      "history": [
-        {
-          "at": "2026-12-12T12:44:03+09:00",
-          "state": "NEW",
-          "reason": "독립 출처/기사 수와 현재 수집 결과를 직전 관측과 비교한 상태 변화입니다."
-        }
-      ],
-      "market_bias": "UNDETERMINED",
-      "impact_channels": [
-        "growth_beta",
-        "semiconductor"
-      ],
-      "related_sectors": [
-        "반도체"
-      ],
-      "related_countries": [],
-      "related_markets": [
-        "KOSPI",
-        "NASDAQ"
-      ],
-      "related_stocks": [],
-      "topic": "반도체",
-      "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
-      "articles": [
-        {
-          "id": "NEWS-76a156043accb7a2",
-          "headline": "뉴욕증시, 반도체주 반등에 나스닥 1.1% 상승",
-          "title": "뉴욕증시, 반도체주 반등에 나스닥 1.1% 상승 - 코리아리포트",
-          "published_at": "2026-12-12T02:41:53Z",
-          "observed_at": "2026-12-12T03:43:50.523221Z",
-          "retrieved_at": "2026-12-12T03:43:50.523221Z",
-          "source": "코리아리포트",
-          "publisher": "코리아리포트",
-          "source_type": "SECONDARY",
-          "source_id": "google-news-rss",
-          "source_kind": "secondary_aggregator",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9yMGloQVM3MUptUm1SMk1XNHFuR3JtbnFyRnUwUmdSVE5lNm5WRngxWWYzd002Umx2Um9ZZUhTUDV5SWVmcEZGeXl0b2FDOWwxejVidzZjNHJWRFRQZnQ5R1lsdXhRZ0ZYU1BrWWdkaS0?oc=5",
-          "query": "미국 증시 나스닥 S&P500 다우 엔비디아 반도체",
-          "cluster_id": "GN-13f5506c4e0cdab8",
-          "official_source_available": false,
-          "market_bias": "UNDETERMINED",
-          "impact_channels": [
-            "growth_beta",
-            "semiconductor"
-          ],
-          "related_sectors": [
-            "반도체"
-          ],
-          "related_countries": [],
-          "related_markets": [
-            "KOSPI",
-            "NASDAQ"
-          ],
-          "related_stocks": [],
-          "topic": "반도체",
-          "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
-          "promotion_score": 0,
-          "content_quality": "EDITORIAL_OR_FACTUAL",
-          "is_promotional": false,
-          "is_low_information": false,
-          "filter_from_market_feed": false,
-          "market_fact_signal": false
-        },
-        {
-          "id": "NEWS-6930e2e5081fff20",
-          "headline": "美 반도체주 반등에 코스피 5000선 지킬까…마이크론·오라클 실적에 쏠린 눈",
-          "title": "美 반도체주 반등에 코스피 5000선 지킬까…마이크론·오라클 실적에 쏠린 눈 - 녹색경제신문",
-          "published_at": "2026-12-12T01:51:29Z",
-          "observed_at": "2026-12-12T03:43:50.335680Z",
-          "retrieved_at": "2026-12-12T03:43:50.335680Z",
-          "source": "녹색경제신문",
-          "publisher": "녹색경제신문",
-          "source_type": "SECONDARY",
-          "source_id": "google-news-rss",
-          "source_kind": "secondary_aggregator",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91Y1ktbkJ5YmI4NHBPdUNmXzVTNnhfMUtuU1VYanRaVnZCTng2SGJkTkNHa3Zid0NLTS01MUg0WjhQbUczbV96a1IxTk9ibmhpeGQydFhweU51VDk0UDhlY0drOC04TDR1?oc=5",
-          "query": "삼성전자 SK하이닉스 반도체 HBM AI",
-          "cluster_id": "GN-13f5506c4e0cdab8",
-          "official_source_available": false,
-          "market_bias": "UNDETERMINED",
-          "impact_channels": [
-            "growth_beta",
-            "semiconductor"
-          ],
-          "related_sectors": [
-            "반도체"
-          ],
-          "related_countries": [],
-          "related_markets": [
-            "KOSPI",
-            "NASDAQ"
-          ],
-          "related_stocks": [],
-          "topic": "반도체",
-          "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
-          "promotion_score": 0,
-          "content_quality": "EDITORIAL_OR_FACTUAL",
-          "is_promotional": false,
-          "is_low_information": false,
-          "filter_from_market_feed": false,
           "market_fact_signal": true
         },
         {
-          "id": "NEWS-20126efe488714d9",
-          "headline": "마이크론 LPDDR6 호재에 美 반도체주 ‘들썩’···삼전·하닉도 온기 이어받나",
-          "title": "마이크론 LPDDR6 호재에 美 반도체주 ‘들썩’···삼전·하닉도 온기 이어받나 - 시사저널e",
-          "published_at": "2026-12-12T01:45:37Z",
-          "observed_at": "2026-12-12T03:43:50.335680Z",
-          "retrieved_at": "2026-12-12T03:43:50.335680Z",
-          "source": "시사저널e",
-          "publisher": "시사저널e",
+          "id": "NEWS-09a478018e009698",
+          "headline": "낸드처럼 쌓는 D램…삼성·SK 차세대 메모리 기술 경쟁 [반도체레이다]",
+          "title": "낸드처럼 쌓는 D램…삼성·SK 차세대 메모리 기술 경쟁 [반도체레이다] - 디지털데일리",
+          "published_at": "2026-12-12T00:00:00Z",
+          "observed_at": "2026-12-12T19:00:19.792996Z",
+          "retrieved_at": "2026-12-12T19:00:19.792996Z",
+          "source": "디지털데일리",
+          "publisher": "디지털데일리",
           "source_type": "SECONDARY",
           "source_id": "google-news-rss",
           "source_kind": "secondary_aggregator",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9tb2dwS2Y1X3hxU2RXcW1Rd3FhaGUycUt6eTBoakp1NnlQXzFTU0pTeHJUZlBzUjVvLVdrMWhxUHh2ZU5yNUpTODRwRHhDQjJIb2liZHpGN05WZkRreVY0WjNYbzlQN0JFY0Q2MTJRbjgzZ9IBdkFVX3lxTE5lbFJQdzJ6VGo5cmZPT1FnSklkb29ySEpic1I4U2JzeUJXVWFXd3pSSDhrQUhuUVBFZnQ4dFpKRnhhTkZ4NFBKUHRPeDNVMzQzY3hqYU56Y1FqVS1Wdk8wT1A1aDRZSm9jTGtYa2tWSktjdjVhWWc?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kb3dFTFp5ZWZPUlFaT21FdGlpdVVZbDN4S05rQWk3TUpKS0tHVXJrWG1xblZSWmV6SER3MVNJQm15amg5QkE2a3Fta2M1WXh5eEhQNm5NczRoUEJIY2lqa2lEWnc?oc=5",
           "query": "삼성전자 SK하이닉스 반도체 HBM AI",
-          "cluster_id": "GN-13f5506c4e0cdab8",
-          "official_source_available": false,
-          "market_bias": "UNDETERMINED",
-          "impact_channels": [
-            "growth_beta",
-            "semiconductor"
-          ],
-          "related_sectors": [
-            "반도체"
-          ],
-          "related_countries": [],
-          "related_markets": [
-            "KOSPI",
-            "NASDAQ"
-          ],
-          "related_stocks": [],
-          "topic": "반도체",
-          "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
-          "promotion_score": 0,
-          "content_quality": "EDITORIAL_OR_FACTUAL",
-          "is_promotional": false,
-          "is_low_information": false,
-          "filter_from_market_feed": false,
-          "market_fact_signal": false
-        },
-        {
-          "id": "NEWS-e68c72f30c4565aa",
-          "headline": "뉴욕증시 혼조 마감…반도체주 반등에 나스닥 1.09% 상승, 다우 4만9000선 하회",
-          "title": "뉴욕증시 혼조 마감…반도체주 반등에 나스닥 1.09% 상승, 다우 4만9000선 하회 - CBC뉴스",
-          "published_at": "2026-12-12T01:10:00Z",
-          "observed_at": "2026-12-12T03:43:50.523221Z",
-          "retrieved_at": "2026-12-12T03:43:50.523221Z",
-          "source": "CBC뉴스",
-          "publisher": "CBC뉴스",
-          "source_type": "SECONDARY",
-          "source_id": "google-news-rss",
-          "source_kind": "secondary_aggregator",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nbTBrV1RzMlUzdFNaT3ljdWxHSV94OGZoeDZ2RVBHSE5aY0JwSHdtbGRqajEwdV9ZY3I3XzducU1rRUpTY2FtNk5GWU9fRUhzcVZLelZycDlUelEtWlc5M1YxVUR3SGpF?oc=5",
-          "query": "미국 증시 나스닥 S&P500 다우 엔비디아 반도체",
-          "cluster_id": "GN-13f5506c4e0cdab8",
-          "official_source_available": false,
-          "market_bias": "UNDETERMINED",
-          "impact_channels": [
-            "growth_beta",
-            "semiconductor"
-          ],
-          "related_sectors": [
-            "반도체"
-          ],
-          "related_countries": [],
-          "related_markets": [
-            "KOSPI",
-            "NASDAQ"
-          ],
-          "related_stocks": [],
-          "topic": "반도체",
-          "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
-          "promotion_score": 0,
-          "content_quality": "EDITORIAL_OR_FACTUAL",
-          "is_promotional": false,
-          "is_low_information": false,
-          "filter_from_market_feed": false,
-          "market_fact_signal": false
-        },
-        {
-          "id": "NEWS-e1bf18663843894c",
-          "headline": "[서울데이터랩]나스닥 1%대 상승 마감…반도체 급등에 기술주 강세",
-          "title": "[서울데이터랩]나스닥 1%대 상승 마감…반도체 급등에 기술주 강세 - 서울신문",
-          "published_at": "2026-12-12T01:05:18Z",
-          "observed_at": "2026-12-12T03:43:50.523221Z",
-          "retrieved_at": "2026-12-12T03:43:50.523221Z",
-          "source": "서울신문",
-          "publisher": "서울신문",
-          "source_type": "SECONDARY",
-          "source_id": "google-news-rss",
-          "source_kind": "secondary_aggregator",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1MR1NtTEZHb0wyNm14SkhvX2FjaEVMUlp4akw3dm1xb2laX05qUVJLREtNYTlRejhSX0I2Nl9iNzh3WWV6UHlfclBUNk52ajlxTUNfX0wwa2E4UmlGU0liM3ppdWtObmNjQ3FSSWZwLTN3QlRhalBfSzlaSk9JZw?oc=5",
-          "query": "미국 증시 나스닥 S&P500 다우 엔비디아 반도체",
-          "cluster_id": "GN-13f5506c4e0cdab8",
-          "official_source_available": false,
-          "market_bias": "UNDETERMINED",
-          "impact_channels": [
-            "growth_beta",
-            "semiconductor"
-          ],
-          "related_sectors": [
-            "반도체"
-          ],
-          "related_countries": [],
-          "related_markets": [
-            "KOSPI",
-            "NASDAQ"
-          ],
-          "related_stocks": [],
-          "topic": "반도체",
-          "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
-          "promotion_score": 0,
-          "content_quality": "EDITORIAL_OR_FACTUAL",
-          "is_promotional": false,
-          "is_low_information": false,
-          "filter_from_market_feed": false,
-          "market_fact_signal": false
-        },
-        {
-          "id": "NEWS-465dad3a5affd78b",
-          "headline": "뉴욕증시, 반도체주 반등·국제유가 급락에 투자심리 개선…나스닥 1.09%↑",
-          "title": "뉴욕증시, 반도체주 반등·국제유가 급락에 투자심리 개선…나스닥 1.09%↑ - 산경투데이",
-          "published_at": "2026-12-12T00:54:37Z",
-          "observed_at": "2026-12-12T03:43:50.523221Z",
-          "retrieved_at": "2026-12-12T03:43:50.523221Z",
-          "source": "산경투데이",
-          "publisher": "산경투데이",
-          "source_type": "SECONDARY",
-          "source_id": "google-news-rss",
-          "source_kind": "secondary_aggregator",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93eVBBOEFwUjJNYlZveVNRRjJEZ2Rqd3VlQk5LNkhMV2RNZ19kN1EtNTYzWi1KTHM1ZC0zSUJGQXJaU2lKd096N285X05aWFFER2l6b0U5NmZzUHBhRWNXa1JGbzNyRm9Jdmk1MzhxQ1XSAXRBVV95cUxQNDNSWnk1Z2M2TXZBWDNiR1NGaVllVUdmNWhwOHBoOE51NGFRelpOME12ZkNKTzBDbHUxYlBCWFR6OGIxYU80bnV0amtOVHZwQmI3QXl6V0plcWxmLVRtbGU4eVE1dUdjVEUyaWNtWGZNRllhRg?oc=5",
-          "query": "미국 증시 나스닥 S&P500 다우 엔비디아 반도체",
-          "cluster_id": "GN-13f5506c4e0cdab8",
-          "official_source_available": false,
-          "market_bias": "UNDETERMINED",
-          "impact_channels": [
-            "energy",
-            "growth_beta",
-            "inflation",
-            "semiconductor"
-          ],
-          "related_sectors": [
-            "반도체",
-            "운송",
-            "정유",
-            "화학"
-          ],
-          "related_countries": [],
-          "related_markets": [
-            "KOSPI",
-            "NASDAQ",
-            "WTI"
-          ],
-          "related_stocks": [],
-          "topic": "반도체 · 에너지",
-          "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
-          "promotion_score": 0,
-          "content_quality": "EDITORIAL_OR_FACTUAL",
-          "is_promotional": false,
-          "is_low_information": false,
-          "filter_from_market_feed": false,
-          "market_fact_signal": true
-        },
-        {
-          "id": "NEWS-16e8be753e0b7b85",
-          "headline": "반도체 뛰자 나스닥 1.09% 반등…AI 클라우드주는 또 급락",
-          "title": "반도체 뛰자 나스닥 1.09% 반등…AI 클라우드주는 또 급락 - 파이낸셜투데이",
-          "published_at": "2026-12-12T00:17:03Z",
-          "observed_at": "2026-12-12T03:43:50.523221Z",
-          "retrieved_at": "2026-12-12T03:43:50.523221Z",
-          "source": "파이낸셜투데이",
-          "publisher": "파이낸셜투데이",
-          "source_type": "SECONDARY",
-          "source_id": "google-news-rss",
-          "source_kind": "secondary_aggregator",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFbDd4SU4wUVpCVkhfcTBhNHduRkJ0Q2VQaGNWeVBaVkZkWENaTnY1MmI5bWNJd05KRlhDeTRpU1loM01Ta25MdTlSMDRJc0RsT2FzWVJJUUEtY2hFY20tRmZ3b3VXeWVmQlHSAW5BVV95cUxQa1NYMTByRDBlZ09vY1FFRzdzLVNYeW0tQnZQTF9Vb2dwbDVUaGVTY0FqZjdtRnZ2Ymx2OV9jVzU4YVpOd1QzNnpaY3ZqRFFnX2tyOGxJSFIxMFplZEpqcklZSGNKcjQ3cTdUc3p2UQ?oc=5",
-          "query": "미국 증시 나스닥 S&P500 다우 엔비디아 반도체",
-          "cluster_id": "GN-13f5506c4e0cdab8",
-          "official_source_available": false,
-          "market_bias": "UNDETERMINED",
-          "impact_channels": [
-            "growth_beta",
-            "semiconductor"
-          ],
-          "related_sectors": [
-            "반도체"
-          ],
-          "related_countries": [],
-          "related_markets": [
-            "KOSPI",
-            "NASDAQ"
-          ],
-          "related_stocks": [],
-          "topic": "반도체",
-          "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
-          "promotion_score": 0,
-          "content_quality": "EDITORIAL_OR_FACTUAL",
-          "is_promotional": false,
-          "is_low_information": false,
-          "filter_from_market_feed": false,
-          "market_fact_signal": false
-        },
-        {
-          "id": "NEWS-31be9e319601fdfe",
-          "headline": "뉴욕증시, AI 반도체주 반등에 나스닥 1.1% 상승",
-          "title": "뉴욕증시, AI 반도체주 반등에 나스닥 1.1% 상승 - 스페셜경제",
-          "published_at": "2026-12-11T23:58:41Z",
-          "observed_at": "2026-12-12T03:43:50.523221Z",
-          "retrieved_at": "2026-12-12T03:43:50.523221Z",
-          "source": "스페셜경제",
-          "publisher": "스페셜경제",
-          "source_type": "SECONDARY",
-          "source_id": "google-news-rss",
-          "source_kind": "secondary_aggregator",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4VmNpYkxjbzFQM3ZtcVZiVnlQMi1RcklnS0lJMHRHaUlvSGszRjBrSkxxTTlDUzdzODBLS3pUckkybzFJb3d4RzFEWmxtRk5wSktScFBZYjBxRkMzZVQwQklfUzB1TjJKaDZyZQ?oc=5",
-          "query": "미국 증시 나스닥 S&P500 다우 엔비디아 반도체",
-          "cluster_id": "GN-13f5506c4e0cdab8",
+          "cluster_id": "GN-214347cf395c5b1e",
           "official_source_available": false,
           "market_bias": "UNDETERMINED",
           "impact_channels": [
@@ -563,8 +368,8 @@
           "headline": "뉴욕증시, 유가 급락·AI주 반등에 혼조 마감…나스닥 1.09% 상승",
           "title": "뉴욕증시, 유가 급락·AI주 반등에 혼조 마감…나스닥 1.09% 상승 - 더페어",
           "published_at": "2026-12-11T23:48:23Z",
-          "observed_at": "2026-12-12T03:43:50.523221Z",
-          "retrieved_at": "2026-12-12T03:43:50.523221Z",
+          "observed_at": "2026-12-12T19:00:21.401713Z",
+          "retrieved_at": "2026-12-12T19:00:21.401713Z",
           "source": "더페어",
           "publisher": "더페어",
           "source_type": "SECONDARY",
@@ -572,7 +377,7 @@
           "source_kind": "secondary_aggregator",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5KSTVFd0wyTGFUelFDaUl6VldpUUFOQVRkWnN5WTAzcG90UHBmRUJlS19PQ0lzQ0thWjRPNDNsUkNtZW1SdUkxTVBnVnFhVUhrRmUxdlQ5RGJ0cmtseWwwODZmbUVDMFlhNU9MeVhka3l5OFZ10gF0QVVfeXFMTkpJNUV3TDJMYVR6UUNpSXpWV2lRQU5BVGRac3lZMDNwb3RQcGZFQmVLX09DSXNDS2FaNE80M2xSQ21lbVJ1STFNUGdWcWFVSGtGZTF2VDlEYnRya2x5bDA4NmZtRUMwWWE1T0x5WGRreXk4VnU?oc=5",
           "query": "미국 증시 나스닥 S&P500 다우 엔비디아 반도체",
-          "cluster_id": "GN-13f5506c4e0cdab8",
+          "cluster_id": "GN-214347cf395c5b1e",
           "official_source_available": false,
           "market_bias": "UNDETERMINED",
           "impact_channels": [
@@ -604,8 +409,8 @@
           "headline": "[뉴욕마켓워치] 유가 6% 급락에 인플레 우려 후퇴…주식 혼조·채권↑달러↓ |",
           "title": "[뉴욕마켓워치] 유가 6% 급락에 인플레 우려 후퇴…주식 혼조·채권↑달러↓ | - 연합인포맥스",
           "published_at": "2026-12-11T23:46:41Z",
-          "observed_at": "2026-12-12T03:43:50.558033Z",
-          "retrieved_at": "2026-12-12T03:43:50.558033Z",
+          "observed_at": "2026-12-12T19:00:21.688637Z",
+          "retrieved_at": "2026-12-12T19:00:21.688637Z",
           "source": "연합인포맥스",
           "publisher": "연합인포맥스",
           "source_type": "SECONDARY",
@@ -613,7 +418,7 @@
           "source_kind": "secondary_aggregator",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0tcFJaNDV4eUJmdV9VaklmRVBtTG9nWjRuWHFmOTBJcjNOTjU1UlhONWlfQWxGaHJmWXdXWW95TElpTWNJOHBYMm9GYjducWozM0M1TnYzc0RWTEZlYUk0VnAzQUNTUWdrVzJyYkhjcnVVSXpN?oc=5",
           "query": "연준 Fed 미국 국채 금리 달러 환율",
-          "cluster_id": "GN-13f5506c4e0cdab8",
+          "cluster_id": "GN-214347cf395c5b1e",
           "official_source_available": false,
           "market_bias": "UNDETERMINED",
           "impact_channels": [
@@ -651,8 +456,8 @@
           "headline": "뉴욕증시 혼조 마감...반도체·항공주 급등에 나스닥 1% 반등",
           "title": "뉴욕증시 혼조 마감...반도체·항공주 급등에 나스닥 1% 반등 - 내외일보",
           "published_at": "2026-12-11T23:40:54Z",
-          "observed_at": "2026-12-12T03:43:50.523221Z",
-          "retrieved_at": "2026-12-12T03:43:50.523221Z",
+          "observed_at": "2026-12-12T19:00:21.401713Z",
+          "retrieved_at": "2026-12-12T19:00:21.401713Z",
           "source": "내외일보",
           "publisher": "내외일보",
           "source_type": "SECONDARY",
@@ -660,7 +465,7 @@
           "source_kind": "secondary_aggregator",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1oVDRrQ2Z4ZV9kN25JbkdoWS1oRTFNVzhOSmJ3bFJQVnhkY0djX3JaUDZ4OV9CWHdpZFoxbl94bTVTMGlyODZHRnAzaVdReUt6aFJRN1d6WDVWT2pPQTJQNnZCVml0WldEanZnbWRfMA?oc=5",
           "query": "미국 증시 나스닥 S&P500 다우 엔비디아 반도체",
-          "cluster_id": "GN-13f5506c4e0cdab8",
+          "cluster_id": "GN-214347cf395c5b1e",
           "official_source_available": false,
           "market_bias": "UNDETERMINED",
           "impact_channels": [
@@ -690,8 +495,8 @@
           "headline": "AI 쇼크 하루 만에 숨 돌린 뉴욕증시…나스닥 1.09%↑·다우 0.31%↓ 혼조 마감",
           "title": "AI 쇼크 하루 만에 숨 돌린 뉴욕증시…나스닥 1.09%↑·다우 0.31%↓ 혼조 마감 - https://www.theconnectmoney.com/",
           "published_at": "2026-12-11T23:28:00Z",
-          "observed_at": "2026-12-12T03:43:50.523221Z",
-          "retrieved_at": "2026-12-12T03:43:50.523221Z",
+          "observed_at": "2026-12-12T19:00:21.401713Z",
+          "retrieved_at": "2026-12-12T19:00:21.401713Z",
           "source": "https://www.theconnectmoney.com/",
           "publisher": "https://www.theconnectmoney.com/",
           "source_type": "SECONDARY",
@@ -699,7 +504,7 @@
           "source_kind": "secondary_aggregator",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uREVRdVZjb2xhRmRpQUhkOXRpTGJWUXpzWmFTRzlubzc3dkRBcmtlNC1hZFhGTk1iT1RDOUZ4NDNYbkcyZVR2M1BteGI1M1FEdy1SWHlCeFRnSEJjT3dQeA?oc=5",
           "query": "미국 증시 나스닥 S&P500 다우 엔비디아 반도체",
-          "cluster_id": "GN-13f5506c4e0cdab8",
+          "cluster_id": "GN-214347cf395c5b1e",
           "official_source_available": false,
           "market_bias": "UNDETERMINED",
           "impact_channels": [],
@@ -717,38 +522,38 @@
           "market_fact_signal": false
         },
         {
-          "id": "NEWS-0473ce0908738349",
-          "headline": "뉴욕증시, 유가 급락·기술주 반발 매수에 혼조 마감…나스닥 1.09% 반등",
-          "title": "뉴욕증시, 유가 급락·기술주 반발 매수에 혼조 마감…나스닥 1.09% 반등 - www.gfr.co.kr",
-          "published_at": "2026-12-11T23:05:00Z",
-          "observed_at": "2026-12-12T03:43:50.523221Z",
-          "retrieved_at": "2026-12-12T03:43:50.523221Z",
-          "source": "www.gfr.co.kr",
-          "publisher": "www.gfr.co.kr",
+          "id": "NEWS-dbd407d1d8f26894",
+          "headline": "[다음 주 증시 전망] 코스피 5,064선 후퇴 속 ‘오라클·마이크론·주요국 금리’ 슈퍼위크 시험대",
+          "title": "[다음 주 증시 전망] 코스피 5,064선 후퇴 속 ‘오라클·마이크론·주요국 금리’ 슈퍼위크 시험대 - 톱뉴스",
+          "published_at": "2026-12-11T23:10:42Z",
+          "observed_at": "2026-12-12T19:00:19.578698Z",
+          "retrieved_at": "2026-12-12T19:00:19.578698Z",
+          "source": "톱뉴스",
+          "publisher": "톱뉴스",
           "source_type": "SECONDARY",
           "source_id": "google-news-rss",
           "source_kind": "secondary_aggregator",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBhWktRNzZzb3lVQ3QySkdnTW9hZFRTTVdaUTM5bVB3NkJkN2FlUE9WZTZ0dk5VS1Y3dWNsWk5WZDZENG1KY254SmFyYTN1WHpzRFlZWUctUFBseHZSdWRtTWg0OHQ?oc=5",
-          "query": "미국 증시 나스닥 S&P500 다우 엔비디아 반도체",
-          "cluster_id": "GN-13f5506c4e0cdab8",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE91UUVMYUNQejJUdUUycGZ2cUhvUlc2VlhJd1ZRTzZiNDhGbVFTU2lXRDZ3anJhRXA1VW1ZS21wX0FsZVZYdFBvWHFhVUdyOUYwUWtCdXFfOTY4cVJrZEozVDNqRDlqZE5BUG1NOWJSaw?oc=5",
+          "query": "한국 증시 코스피 코스닥 외국인 기관 수급",
+          "cluster_id": "GN-214347cf395c5b1e",
           "official_source_available": false,
           "market_bias": "UNDETERMINED",
           "impact_channels": [
-            "energy",
-            "inflation"
+            "rates",
+            "valuation"
           ],
-          "related_sectors": [
-            "운송",
-            "정유",
-            "화학"
+          "related_sectors": [],
+          "related_countries": [
+            "US"
           ],
-          "related_countries": [],
           "related_markets": [
+            "KOSDAQ",
             "KOSPI",
-            "WTI"
+            "NASDAQ",
+            "S&P500"
           ],
           "related_stocks": [],
-          "topic": "에너지",
+          "topic": "금리",
           "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
           "promotion_score": 0,
           "content_quality": "EDITORIAL_OR_FACTUAL",
@@ -762,8 +567,8 @@
           "headline": "[뉴욕증시] 반도체 반등·다우 하락…브렌트유 6% 급락",
           "title": "[뉴욕증시] 반도체 반등·다우 하락…브렌트유 6% 급락 - 자본시장뉴스",
           "published_at": "2026-12-11T23:05:00Z",
-          "observed_at": "2026-12-12T03:43:50.523221Z",
-          "retrieved_at": "2026-12-12T03:43:50.523221Z",
+          "observed_at": "2026-12-12T19:00:21.401713Z",
+          "retrieved_at": "2026-12-12T19:00:21.401713Z",
           "source": "자본시장뉴스",
           "publisher": "자본시장뉴스",
           "source_type": "SECONDARY",
@@ -771,7 +576,7 @@
           "source_kind": "secondary_aggregator",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9RQkQ4YzBmcHhvcXhWUEFEZm9fWTBIUjRiV0tESDFXd25wY1J0VFhSdVBvMVZKNzV2clJtcEV2UkplaENnTnZrWVpZYV9CYkF1M2NXZjFSNVdGOFlVVDRnX1RqeUNhcnM?oc=5",
           "query": "미국 증시 나스닥 S&P500 다우 엔비디아 반도체",
-          "cluster_id": "GN-13f5506c4e0cdab8",
+          "cluster_id": "GN-214347cf395c5b1e",
           "official_source_available": false,
           "market_bias": "UNDETERMINED",
           "impact_channels": [
@@ -803,28 +608,38 @@
           "market_fact_signal": false
         },
         {
-          "id": "NEWS-ef298c28e38edd79",
-          "headline": "국제 금 현물, 하루 새 1.16% 반등",
-          "title": "국제 금 현물, 하루 새 1.16% 반등 - 토큰포스트",
-          "published_at": "2026-12-11T22:46:10Z",
-          "observed_at": "2026-12-12T03:43:50.558033Z",
-          "retrieved_at": "2026-12-12T03:43:50.558033Z",
-          "source": "토큰포스트",
-          "publisher": "토큰포스트",
+          "id": "NEWS-24cb52692d358dae",
+          "headline": "뉴욕증시, 유가 급락·기술주 반발 매수에 혼조 마감…나스닥 1.09% 반등",
+          "title": "뉴욕증시, 유가 급락·기술주 반발 매수에 혼조 마감…나스닥 1.09% 반등 - 글로벌금융신문",
+          "published_at": "2026-12-11T23:05:00Z",
+          "observed_at": "2026-12-12T19:00:21.401713Z",
+          "retrieved_at": "2026-12-12T19:00:21.401713Z",
+          "source": "글로벌금융신문",
+          "publisher": "글로벌금융신문",
           "source_type": "SECONDARY",
           "source_id": "google-news-rss",
           "source_kind": "secondary_aggregator",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9aOWd4bEhOblVJeUppSU9DbE1qeHVCZ1FZVXlMbnlPdzQtU0RqQVZ5TGwza1o1UzRaVlB0VVBweTVqVVVsR2RzSl9CSGNRTEVMN0VGMFItONIBXEFVX3lxTE1la1gwUFo3cE1Fdm9oMVdTN1ZkSVpDbjJOQnYyXzhoaGpqZ01kRklTcjEtZmZzWVdNNHJLcUxrT1VsenV0N1QxcHcwaDBoZW5iN1RSS1ZjYXFydVhP?oc=5",
-          "query": "연준 Fed 미국 국채 금리 달러 환율",
-          "cluster_id": "GN-13f5506c4e0cdab8",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBhWktRNzZzb3lVQ3QySkdnTW9hZFRTTVdaUTM5bVB3NkJkN2FlUE9WZTZ0dk5VS1Y3dWNsWk5WZDZENG1KY254SmFyYTN1WHpzRFlZWUctUFBseHZSdWRtTWg0OHQ?oc=5",
+          "query": "미국 증시 나스닥 S&P500 다우 엔비디아 반도체",
+          "cluster_id": "GN-214347cf395c5b1e",
           "official_source_available": false,
           "market_bias": "UNDETERMINED",
-          "impact_channels": [],
-          "related_sectors": [],
+          "impact_channels": [
+            "energy",
+            "inflation"
+          ],
+          "related_sectors": [
+            "운송",
+            "정유",
+            "화학"
+          ],
           "related_countries": [],
-          "related_markets": [],
+          "related_markets": [
+            "KOSPI",
+            "WTI"
+          ],
           "related_stocks": [],
-          "topic": "시장일반",
+          "topic": "에너지",
           "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
           "promotion_score": 0,
           "content_quality": "EDITORIAL_OR_FACTUAL",
@@ -838,8 +653,8 @@
           "headline": "뉴욕증시, 기술주 반등·에너지주 급락에 혼조⋯나스닥 1.1%↑ [종합]",
           "title": "뉴욕증시, 기술주 반등·에너지주 급락에 혼조⋯나스닥 1.1%↑ [종합] - 이투데이",
           "published_at": "2026-12-11T22:29:00Z",
-          "observed_at": "2026-12-12T03:43:50.558033Z",
-          "retrieved_at": "2026-12-12T03:43:50.558033Z",
+          "observed_at": "2026-12-12T19:00:21.688637Z",
+          "retrieved_at": "2026-12-12T19:00:21.688637Z",
           "source": "이투데이",
           "publisher": "이투데이",
           "source_type": "SECONDARY",
@@ -847,7 +662,7 @@
           "source_kind": "secondary_aggregator",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FOWhXRG9MY0JOTW4tQjhGMVVUcVU3RzVjeGQ3V0dDOE1MTW9CbWxabmhVakx6cTdGTEdQZ0tJWXBPd1QxV1cyUHU1YU0yV2pGWVVQNA?oc=5",
           "query": "연준 Fed 미국 국채 금리 달러 환율",
-          "cluster_id": "GN-13f5506c4e0cdab8",
+          "cluster_id": "GN-214347cf395c5b1e",
           "official_source_available": false,
           "market_bias": "UNDETERMINED",
           "impact_channels": [],
@@ -865,51 +680,12 @@
           "market_fact_signal": false
         },
         {
-          "id": "NEWS-8ecd1ea2946b3871",
-          "headline": "반도체 저가 매수에 나스닥 1%대 상승…유나이티드 10%·브로드컴 8%↑",
-          "title": "반도체 저가 매수에 나스닥 1%대 상승…유나이티드 10%·브로드컴 8%↑ - 조세일보",
-          "published_at": "2026-12-11T22:27:45Z",
-          "observed_at": "2026-12-12T03:43:50.523221Z",
-          "retrieved_at": "2026-12-12T03:43:50.523221Z",
-          "source": "조세일보",
-          "publisher": "조세일보",
-          "source_type": "SECONDARY",
-          "source_id": "google-news-rss",
-          "source_kind": "secondary_aggregator",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwWE9VR1dVRUFqVkdRVW1TenUydlh1ZWxNTTE1ME4wd2s2SGJxRWt0WGFHcGI2QTZKaGtoeEg2UFRqalhIZk5rLTVDcUZhTEtqWW5qcHR3U1R2Y2dneUk0?oc=5",
-          "query": "미국 증시 나스닥 S&P500 다우 엔비디아 반도체",
-          "cluster_id": "GN-13f5506c4e0cdab8",
-          "official_source_available": false,
-          "market_bias": "UNDETERMINED",
-          "impact_channels": [
-            "growth_beta",
-            "semiconductor"
-          ],
-          "related_sectors": [
-            "반도체"
-          ],
-          "related_countries": [],
-          "related_markets": [
-            "KOSPI",
-            "NASDAQ"
-          ],
-          "related_stocks": [],
-          "topic": "반도체",
-          "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
-          "promotion_score": 0,
-          "content_quality": "EDITORIAL_OR_FACTUAL",
-          "is_promotional": false,
-          "is_low_information": false,
-          "filter_from_market_feed": false,
-          "market_fact_signal": false
-        },
-        {
           "id": "NEWS-dfa539b72ee4f336",
           "headline": "뉴욕증시, 기술주 반발 매수ㆍ유가급락에 혼조 마감... 나스닥 1.1%↑",
           "title": "뉴욕증시, 기술주 반발 매수ㆍ유가급락에 혼조 마감... 나스닥 1.1%↑ - 글로벌경제신문",
           "published_at": "2026-12-11T22:21:23Z",
-          "observed_at": "2026-12-12T03:43:50.523221Z",
-          "retrieved_at": "2026-12-12T03:43:50.523221Z",
+          "observed_at": "2026-12-12T19:00:21.401713Z",
+          "retrieved_at": "2026-12-12T19:00:21.401713Z",
           "source": "글로벌경제신문",
           "publisher": "글로벌경제신문",
           "source_type": "SECONDARY",
@@ -917,7 +693,7 @@
           "source_kind": "secondary_aggregator",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lcnZPakpjU2VUeXV4TE04LWhOakRldEppdkhKNW1pRGtSNG9MRUFEM3FpdTEyc3ZlUTNoM3hPWjNaRGVJRmV1STBpMTZhS2tOVGxlb2t4alVfelp0UUpKRjFGaEdFWlVpU2NqZdIBcEFVX3lxTE9ZbmZEMmJfRy1OdXNBRVh5SWIyOTh2cVBpNzBvTmEyN0tIS0ZwdGdLaktlYWxtM0p4U2JlZk9nd2RzTUJLd2pRcm1Dd0tHUE9LN3gwX0dobjlUSDdacFlGeG80YlRZYUdWaFRuMTJyVTE?oc=5",
           "query": "미국 증시 나스닥 S&P500 다우 엔비디아 반도체",
-          "cluster_id": "GN-13f5506c4e0cdab8",
+          "cluster_id": "GN-214347cf395c5b1e",
           "official_source_available": false,
           "market_bias": "UNDETERMINED",
           "impact_channels": [
@@ -949,8 +725,8 @@
           "headline": "美 증시, 반도체주 반등에 나스닥 1.1%↑…엔비디아 `AI 반도체 임대` 전환 주목",
           "title": "美 증시, 반도체주 반등에 나스닥 1.1%↑…엔비디아 `AI 반도체 임대` 전환 주목 - 디지털데일리",
           "published_at": "2026-12-11T22:17:57Z",
-          "observed_at": "2026-12-12T03:43:50.523221Z",
-          "retrieved_at": "2026-12-12T03:43:50.523221Z",
+          "observed_at": "2026-12-12T19:00:21.401713Z",
+          "retrieved_at": "2026-12-12T19:00:21.401713Z",
           "source": "디지털데일리",
           "publisher": "디지털데일리",
           "source_type": "SECONDARY",
@@ -958,7 +734,7 @@
           "source_kind": "secondary_aggregator",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hOHdfZ3dLamdVc3BkM0MzQk1tZkhPYldJMl8xV2NjblhhdXRFUGZCN1ZsbklLaTVhcWd2UjNvWWJVaERVMTM0bFZVSjlpWUplQWM2QUhWa2VaWjN4cEJwalFYa1I?oc=5",
           "query": "미국 증시 나스닥 S&P500 다우 엔비디아 반도체",
-          "cluster_id": "GN-13f5506c4e0cdab8",
+          "cluster_id": "GN-214347cf395c5b1e",
           "official_source_available": false,
           "market_bias": "UNDETERMINED",
           "impact_channels": [
@@ -988,8 +764,8 @@
           "headline": "뉴욕증시, 유가 급락에 기술주 반발매수…나스닥 1.09%↑",
           "title": "뉴욕증시, 유가 급락에 기술주 반발매수…나스닥 1.09%↑ - 공감신문",
           "published_at": "2026-12-11T22:10:10Z",
-          "observed_at": "2026-12-12T03:43:50.523221Z",
-          "retrieved_at": "2026-12-12T03:43:50.523221Z",
+          "observed_at": "2026-12-12T19:00:21.401713Z",
+          "retrieved_at": "2026-12-12T19:00:21.401713Z",
           "source": "공감신문",
           "publisher": "공감신문",
           "source_type": "SECONDARY",
@@ -997,7 +773,7 @@
           "source_kind": "secondary_aggregator",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWSTNEWGY4Q3R6ZE5QSTd5dzI2Q1U0MWM4YXVvR1h0eFkxYzJVUXJnVlRtMzY1c1NVWGpkLXlHdnlmTFl6OVUwODYweDY0dGZyTTN5bUN2azNlR1YwZkZVRkt6SFJZWWZE?oc=5",
           "query": "미국 증시 나스닥 S&P500 다우 엔비디아 반도체",
-          "cluster_id": "GN-13f5506c4e0cdab8",
+          "cluster_id": "GN-214347cf395c5b1e",
           "official_source_available": false,
           "market_bias": "UNDETERMINED",
           "impact_channels": [
@@ -1023,132 +799,41 @@
           "is_low_information": false,
           "filter_from_market_feed": false,
           "market_fact_signal": false
-        }
-      ],
-      "ai_analysis": {},
-      "last_updated_at": "2026-12-12T12:44:03+09:00",
-      "merged_prior_issue_ids": [
-        "GN-3681fc34ffd4895a"
-      ],
-      "importance_score": 44.0,
-      "importance_components": {
-        "independent_source_component": 5,
-        "article_component": 8,
-        "channel_component": 2,
-        "official_source_component": 0,
-        "recency_component": 8,
-        "market_reaction_component": "PENDING"
-      },
-      "market_reaction": {
-        "evidence_state": "PENDING",
-        "event_at": "2026-12-11T04:21:42+00:00",
-        "reason": "이슈 전후 90분/2시간 범위의 10분 시장 스냅샷이 아직 충분하지 않습니다."
-      }
-    },
-    {
-      "issue_id": "GN-ebe2673a5f9724af",
-      "fingerprint": "ISSUE-FP-ebe2673a5f9724af",
-      "event_core_tokens": [
-        "58만원대",
-        "고점",
-        "국제금시세도",
-        "금값",
-        "금리",
-        "급락",
-        "오늘의금시세",
-        "완화",
-        "인상",
-        "전쟁"
-      ],
-      "headline": "[오늘의금시세] 전쟁 완화·금리 인상…금값 고점 회복할까",
-      "first_seen_at": "2026-12-11T07:19:33Z",
-      "latest_at": "2026-12-12T00:08:06Z",
-      "article_count": 2,
-      "publisher_count": 1,
-      "independent_source_count": 1,
-      "independent_publishers": 1,
-      "reprint_count": 1,
-      "quality_filtered_count": 0,
-      "publishers": [
-        "톱스타뉴스"
-      ],
-      "official_source_available": false,
-      "state": "NEW",
-      "why_important": "장기금리 변화는 성장주 할인율과 글로벌 위험선호에 영향을 줄 수 있어 선물·환율·외국인 수급과 함께 확인해야 합니다.",
-      "counterpoint": "기사 수와 동시 가격 움직임만으로 인과를 확정하지 않습니다. 재인용은 독립 근거로 중복 계산하지 않습니다.",
-      "next_variables": [
-        "KOSDAQ",
-        "KOSPI",
-        "NASDAQ",
-        "S&P500",
-        "WTI",
-        "외국인 수급"
-      ],
-      "history": [
+        },
         {
-          "at": "2026-12-12T12:44:03+09:00",
-          "state": "NEW",
-          "reason": "독립 출처/기사 수와 현재 수집 결과를 직전 관측과 비교한 상태 변화입니다."
-        }
-      ],
-      "market_bias": "UNDETERMINED",
-      "impact_channels": [
-        "geopolitics",
-        "rates",
-        "risk_premium",
-        "valuation"
-      ],
-      "related_sectors": [],
-      "related_countries": [
-        "US"
-      ],
-      "related_markets": [
-        "KOSDAQ",
-        "KOSPI",
-        "NASDAQ",
-        "S&P500",
-        "WTI"
-      ],
-      "related_stocks": [],
-      "topic": "금리 · 지정학",
-      "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
-      "articles": [
-        {
-          "id": "NEWS-97ba0ded9fcce030",
-          "headline": "[오늘의금시세] 전쟁 완화·금리 인상…금값 고점 회복할까",
-          "title": "[오늘의금시세] 전쟁 완화·금리 인상…금값 고점 회복할까 - 톱스타뉴스",
-          "published_at": "2026-12-12T00:08:06Z",
-          "observed_at": "2026-12-12T03:43:50.558033Z",
-          "retrieved_at": "2026-12-12T03:43:50.558033Z",
-          "source": "톱스타뉴스",
-          "publisher": "톱스타뉴스",
+          "id": "NEWS-7fe80a881f6a7d73",
+          "headline": "코스피 급락 속 뉴욕증시 반등.. 삼성전자·SK하이닉스 기로 > 뉴스",
+          "title": "코스피 급락 속 뉴욕증시 반등.. 삼성전자·SK하이닉스 기로 > 뉴스 - 지데일리",
+          "published_at": "2026-12-11T22:09:00Z",
+          "observed_at": "2026-12-12T19:00:19.578698Z",
+          "retrieved_at": "2026-12-12T19:00:19.578698Z",
+          "source": "지데일리",
+          "publisher": "지데일리",
           "source_type": "SECONDARY",
           "source_id": "google-news-rss",
           "source_kind": "secondary_aggregator",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4U0F4SHM3bUhCM1ljWDdjUVE2N0dUay1Zczl2aFlSdF9zVUNDSlVoOWVTNWFsVFAtTWlfMVladnc4YUxoS09LSGFaN1RIVGNKQnJSelV5TDAwMUlyNHBkOVU0YUd3UWtpZXl5QlFNdGNkZw?oc=5",
-          "query": "연준 Fed 미국 국채 금리 달러 환율",
-          "cluster_id": "GN-ebe2673a5f9724af",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBiaFlvOHlQTjFXUFQzWHRWaWpXSERDamRJYXhuNHNtSUJvTEVmZkpKVEtZRHVvdzlwLThIaUo4WE9sdGpXV2tQRzhxWWtkY3Z6YlVNNzB0TTc4ekVHeFpMbm1DY25DSUh3Yk4xSQ?oc=5",
+          "query": "한국 증시 코스피 코스닥 외국인 기관 수급",
+          "cluster_id": "GN-214347cf395c5b1e",
           "official_source_available": false,
           "market_bias": "UNDETERMINED",
           "impact_channels": [
-            "geopolitics",
-            "rates",
-            "risk_premium",
-            "valuation"
+            "growth_beta",
+            "semiconductor"
           ],
-          "related_sectors": [],
-          "related_countries": [
-            "US"
+          "related_sectors": [
+            "반도체"
           ],
+          "related_countries": [],
           "related_markets": [
-            "KOSDAQ",
             "KOSPI",
-            "NASDAQ",
-            "S&P500",
-            "WTI"
+            "NASDAQ"
           ],
-          "related_stocks": [],
-          "topic": "금리 · 지정학",
+          "related_stocks": [
+            "SK하이닉스",
+            "삼성전자"
+          ],
+          "topic": "반도체",
           "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
           "promotion_score": 0,
           "content_quality": "EDITORIAL_OR_FACTUAL",
@@ -1158,20 +843,128 @@
           "market_fact_signal": false
         },
         {
-          "id": "NEWS-7bb1d4ba37bb152c",
-          "headline": "[오늘의금시세] 금값 58만원대 급락…국제금시세도 2.9% 하락",
-          "title": "[오늘의금시세] 금값 58만원대 급락…국제금시세도 2.9% 하락 - 톱스타뉴스",
-          "published_at": "2026-12-11T07:19:33Z",
-          "observed_at": "2026-12-12T03:43:50.558033Z",
-          "retrieved_at": "2026-12-12T03:43:50.558033Z",
-          "source": "톱스타뉴스",
-          "publisher": "톱스타뉴스",
+          "id": "NEWS-e089362c8c562910",
+          "headline": "엔비디아·마이크론 급등…나스닥 1.09% 상승 뉴욕증시 혼조 마감",
+          "title": "엔비디아·마이크론 급등…나스닥 1.09% 상승 뉴욕증시 혼조 마감 - 전남일보|진일보",
+          "published_at": "2026-12-11T22:07:26Z",
+          "observed_at": "2026-12-12T19:00:21.401713Z",
+          "retrieved_at": "2026-12-12T19:00:21.401713Z",
+          "source": "전남일보|진일보",
+          "publisher": "전남일보|진일보",
           "source_type": "SECONDARY",
           "source_id": "google-news-rss",
           "source_kind": "secondary_aggregator",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBQRVVDNUZJakkxUU9oMWF2RVBsLWpRdmdpTWZOenJzOEJRdXN0YkFGd2tOaWZjQXRoODZ1eF9UYVIwaHpiZjdLYlJLVllwQkVHQllzUkdWbTctX0F6aExnRmVfNl9hbXdlejlTeW1PRUFpUQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBPclZnTFpSNVA3YUs1VUhXVFhfVFIyWVNPdzdpZVA5Ym9ILWpHRm81NGFicVFZLUZVelY5MXVxQWFQN2FodUs3eGtXRFRpRzBLMW1LRjJ4b0xLOGRrWDBlMzBSZWVBRnFVMENQOVo4VQ?oc=5",
+          "query": "미국 증시 나스닥 S&P500 다우 엔비디아 반도체",
+          "cluster_id": "GN-214347cf395c5b1e",
+          "official_source_available": false,
+          "market_bias": "UNDETERMINED",
+          "impact_channels": [
+            "growth_beta",
+            "semiconductor"
+          ],
+          "related_sectors": [
+            "반도체"
+          ],
+          "related_countries": [],
+          "related_markets": [
+            "KOSPI",
+            "NASDAQ"
+          ],
+          "related_stocks": [],
+          "topic": "반도체",
+          "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
+          "promotion_score": 0,
+          "content_quality": "EDITORIAL_OR_FACTUAL",
+          "is_promotional": false,
+          "is_low_information": false,
+          "filter_from_market_feed": false,
+          "market_fact_signal": false
+        }
+      ],
+      "ai_analysis": {},
+      "last_updated_at": "2026-12-13T04:00:32+09:00",
+      "merged_prior_issue_ids": [
+        "GN-39569c34a6945e94",
+        "GN-31375f379a52799b"
+      ],
+      "importance_score": 33.0,
+      "importance_components": {
+        "independent_source_component": 3,
+        "article_component": 8,
+        "channel_component": 2,
+        "official_source_component": 0,
+        "recency_component": 5,
+        "market_reaction_component": "PENDING"
+      },
+      "market_reaction": {
+        "evidence_state": "PENDING",
+        "event_at": "2026-12-11T21:00:00+00:00",
+        "reason": "이슈 전후 90분/2시간 범위의 10분 시장 스냅샷이 아직 충분하지 않습니다."
+      }
+    },
+    {
+      "issue_id": "GN-c622655c626999df",
+      "fingerprint": "ISSUE-FP-c622655c626999df",
+      "event_core_tokens": [
+        "12월",
+        "12일",
+        "금시세"
+      ],
+      "headline": "금(금값, 금시세) 주말 금 가격 얼마…순금 '살 때' '팔 때'는?",
+      "first_seen_at": "2026-12-12T00:31:25Z",
+      "latest_at": "2026-12-12T15:00:00Z",
+      "article_count": 5,
+      "publisher_count": 4,
+      "independent_source_count": 1,
+      "independent_publishers": 1,
+      "reprint_count": 4,
+      "quality_filtered_count": 0,
+      "publishers": [
+        "CBC뉴스",
+        "Vietnam.vn",
+        "深潮TechFlow",
+        "더페어"
+      ],
+      "official_source_available": false,
+      "state": "NEW",
+      "why_important": "시장 영향 가능성이 있는 뉴스이므로 관련 지수·섹터·수급이 실제로 반응하는지 확인할 필요가 있습니다.",
+      "counterpoint": "기사 수와 동시 가격 움직임만으로 인과를 확정하지 않습니다. 재인용은 독립 근거로 중복 계산하지 않습니다.",
+      "next_variables": [
+        "외국인 수급",
+        "기관 수급"
+      ],
+      "history": [
+        {
+          "at": "2026-12-13T04:00:32+09:00",
+          "state": "NEW",
+          "reason": "독립 출처/기사 수와 현재 수집 결과를 직전 관측과 비교한 상태 변화입니다."
+        }
+      ],
+      "market_bias": "UNDETERMINED",
+      "impact_channels": [],
+      "related_sectors": [],
+      "related_countries": [],
+      "related_markets": [],
+      "related_stocks": [],
+      "topic": "시장일반",
+      "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
+      "articles": [
+        {
+          "id": "NEWS-ccb038e658033cae",
+          "headline": "금(금값, 금시세) 주말 금 가격 얼마…순금 '살 때' '팔 때'는?",
+          "title": "금(금값, 금시세) 주말 금 가격 얼마…순금 '살 때' '팔 때'는? - CBC뉴스",
+          "published_at": "2026-12-12T15:00:00Z",
+          "observed_at": "2026-12-12T19:00:21.688637Z",
+          "retrieved_at": "2026-12-12T19:00:21.688637Z",
+          "source": "CBC뉴스",
+          "publisher": "CBC뉴스",
+          "source_type": "SECONDARY",
+          "source_id": "google-news-rss",
+          "source_kind": "secondary_aggregator",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iRzhGQTFzaWhUTkZtei13SjVqRnJ0RHhnSjROV3VDcHU0aks1TnlkeWQtczBrTURUUTBYQmZCTFVwX2tJMVlER0Fzb1pwNzVldThlRmJMMjlGczNSUWVDdHJmVm9aZWFi?oc=5",
           "query": "연준 Fed 미국 국채 금리 달러 환율",
-          "cluster_id": "GN-ebe2673a5f9724af",
+          "cluster_id": "GN-c622655c626999df",
           "official_source_available": false,
           "market_bias": "UNDETERMINED",
           "impact_channels": [],
@@ -1187,113 +980,30 @@
           "is_low_information": false,
           "filter_from_market_feed": false,
           "market_fact_signal": false
-        }
-      ],
-      "ai_analysis": {},
-      "last_updated_at": "2026-12-12T12:44:03+09:00",
-      "merged_prior_issue_ids": [
-        "GN-9e301a30b7246224"
-      ],
-      "importance_score": 20.0,
-      "importance_components": {
-        "independent_source_component": 1,
-        "article_component": 2,
-        "channel_component": 4,
-        "official_source_component": 0,
-        "recency_component": 5,
-        "market_reaction_component": "PENDING"
-      },
-      "market_reaction": {
-        "evidence_state": "PENDING",
-        "event_at": "2026-12-11T07:19:33+00:00",
-        "reason": "이슈 전후 90분/2시간 범위의 10분 시장 스냅샷이 아직 충분하지 않습니다."
-      }
-    },
-    {
-      "issue_id": "GN-803fbb5ade4e0d01",
-      "fingerprint": "ISSUE-FP-803fbb5ade4e0d01",
-      "event_core_tokens": [
-        "미래차",
-        "전환에",
-        "현대차그룹",
-        "협력사"
-      ],
-      "headline": "정부·현대차, 협력사 미래차 전환에 8조5000억 투입…상생협력 방안 발표",
-      "first_seen_at": "2026-12-11T05:15:38Z",
-      "latest_at": "2026-12-12T02:00:41Z",
-      "article_count": 5,
-      "publisher_count": 5,
-      "independent_source_count": 1,
-      "independent_publishers": 1,
-      "reprint_count": 4,
-      "quality_filtered_count": 0,
-      "publishers": [
-        "ER 이코노믹리뷰",
-        "뉴스로드",
-        "비욘드포스트",
-        "와우테일",
-        "한국사회복지저널"
-      ],
-      "official_source_available": false,
-      "state": "NEW",
-      "why_important": "시장 영향 가능성이 있는 뉴스이므로 관련 지수·섹터·수급이 실제로 반응하는지 확인할 필요가 있습니다.",
-      "counterpoint": "기사 수와 동시 가격 움직임만으로 인과를 확정하지 않습니다. 재인용은 독립 근거로 중복 계산하지 않습니다.",
-      "next_variables": [
-        "KOSPI",
-        "외국인 수급",
-        "기관 수급"
-      ],
-      "history": [
+        },
         {
-          "at": "2026-12-12T12:44:03+09:00",
-          "state": "NEW",
-          "reason": "독립 출처/기사 수와 현재 수집 결과를 직전 관측과 비교한 상태 변화입니다."
-        }
-      ],
-      "market_bias": "UNDETERMINED",
-      "impact_channels": [],
-      "related_sectors": [
-        "자동차"
-      ],
-      "related_countries": [],
-      "related_markets": [
-        "KOSPI"
-      ],
-      "related_stocks": [
-        "현대차"
-      ],
-      "topic": "자동차",
-      "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
-      "articles": [
-        {
-          "id": "NEWS-1e7abd23a4902789",
-          "headline": "정부·현대차, 협력사 미래차 전환에 8조5000억 투입…상생협력 방안 발표",
-          "title": "정부·현대차, 협력사 미래차 전환에 8조5000억 투입…상생협력 방안 발표 - 한국사회복지저널",
-          "published_at": "2026-12-12T02:00:41Z",
-          "observed_at": "2026-12-12T03:43:50.360113Z",
-          "retrieved_at": "2026-12-12T03:43:50.360113Z",
-          "source": "한국사회복지저널",
-          "publisher": "한국사회복지저널",
+          "id": "NEWS-49db06264e6dd6ee",
+          "headline": "오늘(12일) 금시세 1만원 상승...순금 한 돈 69만9000원",
+          "title": "오늘(12일) 금시세 1만원 상승...순금 한 돈 69만9000원 - 더페어",
+          "published_at": "2026-12-12T02:49:14Z",
+          "observed_at": "2026-12-12T19:00:21.688637Z",
+          "retrieved_at": "2026-12-12T19:00:21.688637Z",
+          "source": "더페어",
+          "publisher": "더페어",
           "source_type": "SECONDARY",
           "source_id": "google-news-rss",
           "source_kind": "secondary_aggregator",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5WMllhOElLUEZaUm9MRHVzQTZWUTFBYm8xbEJNeUJPTzNDNDlvbHNhaDhhVGNEOXlYbFd3X2xMbXJCVGtuOW8tUl9GckZUbGtFRS1iWVNYR3g5ZDFueGE2QW10V0UycTJ6cXZN?oc=5",
-          "query": "자동차 현대차 기아 로봇 스마트팩토리",
-          "cluster_id": "GN-803fbb5ade4e0d01",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBPdmpRVXVZVWh1b3JRdlFQYXpfYkFqWEZQQ1NhTDZUNGg5ck0xdU9zSHhyU2U1WHVqdzdsdGRjaGdodVJSZ0JnSzZxUUVBRk1aNEgyWXEtcFZ2NWpMZmlrTElFZUJMS2JOcmhNc3FCTjBmY2ZZ0gF0QVVfeXFMUE92alFVdVlVaHVvclF2UVBhel9iQWpYRlBDU2FMNlQ0aDlyTTF1T3NIeHJTZTVYdWp3N2x0ZGNoZ2h1UlJnQmdLNnFRRUFGTVo0SDJZcS1wVnY1akxmaWtMSUVlQkxLYk5yaE1zcUJOMGZjZlk?oc=5",
+          "query": "연준 Fed 미국 국채 금리 달러 환율",
+          "cluster_id": "GN-c622655c626999df",
           "official_source_available": false,
           "market_bias": "UNDETERMINED",
           "impact_channels": [],
-          "related_sectors": [
-            "자동차"
-          ],
+          "related_sectors": [],
           "related_countries": [],
-          "related_markets": [
-            "KOSPI"
-          ],
-          "related_stocks": [
-            "현대차"
-          ],
-          "topic": "자동차",
+          "related_markets": [],
+          "related_stocks": [],
+          "topic": "시장일반",
           "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
           "promotion_score": 0,
           "content_quality": "EDITORIAL_OR_FACTUAL",
@@ -1302,478 +1012,13 @@
           "filter_from_market_feed": false,
           "market_fact_signal": false
         },
-        {
-          "id": "NEWS-9f5cb06fe0091d04",
-          "headline": "현대차그룹, 협력사 미래차 전환에 8.5조 지원…2030년까지 상생 확대",
-          "title": "현대차그룹, 협력사 미래차 전환에 8.5조 지원…2030년까지 상생 확대 - 비욘드포스트",
-          "published_at": "2026-12-11T08:16:25Z",
-          "observed_at": "2026-12-12T03:43:50.360113Z",
-          "retrieved_at": "2026-12-12T03:43:50.360113Z",
-          "source": "비욘드포스트",
-          "publisher": "비욘드포스트",
-          "source_type": "SECONDARY",
-          "source_id": "google-news-rss",
-          "source_kind": "secondary_aggregator",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1uOVBrd3paMUR3dHBOeWktaDhhRTItdURSbGE3Ql95UWRqdFE5ekRRcmJDYlN4Z1U5MENvNVpLMFh3Z1ZQYktmdmp6eVNZOEtjcGJlTFEwMEN4SnZ3V1NMbHpTaG1ueTBrZWZxU3ZnQld3RkVJcTN6VUFrdVc?oc=5",
-          "query": "자동차 현대차 기아 로봇 스마트팩토리",
-          "cluster_id": "GN-803fbb5ade4e0d01",
-          "official_source_available": false,
-          "market_bias": "UNDETERMINED",
-          "impact_channels": [],
-          "related_sectors": [
-            "자동차"
-          ],
-          "related_countries": [],
-          "related_markets": [
-            "KOSPI"
-          ],
-          "related_stocks": [
-            "현대차"
-          ],
-          "topic": "자동차",
-          "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
-          "promotion_score": 0,
-          "content_quality": "EDITORIAL_OR_FACTUAL",
-          "is_promotional": false,
-          "is_low_information": false,
-          "filter_from_market_feed": false,
-          "market_fact_signal": false
-        },
-        {
-          "id": "NEWS-1dfe466d663309da",
-          "headline": "현대차·정부, 협력사 미래차 전환에 8.5조원 공동 추진",
-          "title": "현대차·정부, 협력사 미래차 전환에 8.5조원 공동 추진 - 와우테일",
-          "published_at": "2026-12-11T07:53:08Z",
-          "observed_at": "2026-12-12T03:43:50.360113Z",
-          "retrieved_at": "2026-12-12T03:43:50.360113Z",
-          "source": "와우테일",
-          "publisher": "와우테일",
-          "source_type": "SECONDARY",
-          "source_id": "google-news-rss",
-          "source_kind": "secondary_aggregator",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE44bDZ1ZERidFdXUGZXZmtfbHNiNjF4NDJ5ZzJzYjlrcGxlczhtamstX09GTnVyWHpsd3EwUjQ3TzBaTmRGaWVvcV82cEtuVlE?oc=5",
-          "query": "자동차 현대차 기아 로봇 스마트팩토리",
-          "cluster_id": "GN-803fbb5ade4e0d01",
-          "official_source_available": false,
-          "market_bias": "UNDETERMINED",
-          "impact_channels": [],
-          "related_sectors": [
-            "자동차"
-          ],
-          "related_countries": [],
-          "related_markets": [
-            "KOSPI"
-          ],
-          "related_stocks": [
-            "현대차"
-          ],
-          "topic": "자동차",
-          "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
-          "promotion_score": 0,
-          "content_quality": "EDITORIAL_OR_FACTUAL",
-          "is_promotional": false,
-          "is_low_information": false,
-          "filter_from_market_feed": false,
-          "market_fact_signal": false
-        },
-        {
-          "id": "NEWS-4eeaf1de6bf50834",
-          "headline": "현대차그룹, ‘8조5천억 상생 드라이브’…미래차·AI 전환에 협력사 총결집",
-          "title": "현대차그룹, ‘8조5천억 상생 드라이브’…미래차·AI 전환에 협력사 총결집 - 뉴스로드",
-          "published_at": "2026-12-11T07:48:00Z",
-          "observed_at": "2026-12-12T03:43:50.360113Z",
-          "retrieved_at": "2026-12-12T03:43:50.360113Z",
-          "source": "뉴스로드",
-          "publisher": "뉴스로드",
-          "source_type": "SECONDARY",
-          "source_id": "google-news-rss",
-          "source_kind": "secondary_aggregator",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JLVRLeW96ZjlCdV9UQlBQdUNlTFRTX0VnMDJoSnZySkY3amNqcmg3UkdBZUVFTmNyc2pUdGhWNFlSV19pWGVvWDNYT3FITUwtMUotR3R6YmJLc2VycWx4cWdHcDVYeXczUkJkazFXZ9IBb0FVX3lxTE1JLVRLeW96ZjlCdV9UQlBQdUNlTFRTX0VnMDJoSnZySkY3amNqcmg3UkdBZUVFTmNyc2pUdGhWNFlSV19pWGVvWDNYT3FITUwtMUotR3R6YmJLc2VycWx4cWdHcDVYeXczUkJkazFXZw?oc=5",
-          "query": "자동차 현대차 기아 로봇 스마트팩토리",
-          "cluster_id": "GN-803fbb5ade4e0d01",
-          "official_source_available": false,
-          "market_bias": "UNDETERMINED",
-          "impact_channels": [],
-          "related_sectors": [
-            "자동차"
-          ],
-          "related_countries": [],
-          "related_markets": [
-            "KOSPI"
-          ],
-          "related_stocks": [
-            "현대차"
-          ],
-          "topic": "자동차",
-          "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
-          "promotion_score": 0,
-          "content_quality": "EDITORIAL_OR_FACTUAL",
-          "is_promotional": false,
-          "is_low_information": false,
-          "filter_from_market_feed": false,
-          "market_fact_signal": false
-        },
-        {
-          "id": "NEWS-2a0fb40f904761bb",
-          "headline": "현대차그룹, 협력사에 8조5000억원 지원…자동차산업 동반성장",
-          "title": "현대차그룹, 협력사에 8조5000억원 지원…자동차산업 동반성장 - ER 이코노믹리뷰",
-          "published_at": "2026-12-11T05:15:38Z",
-          "observed_at": "2026-12-12T03:43:50.360113Z",
-          "retrieved_at": "2026-12-12T03:43:50.360113Z",
-          "source": "ER 이코노믹리뷰",
-          "publisher": "ER 이코노믹리뷰",
-          "source_type": "SECONDARY",
-          "source_id": "google-news-rss",
-          "source_kind": "secondary_aggregator",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5md0pycnowUGdXeDRLLWpZTDBkYmpTQW5ScHF4Uk5zS1FvV29TclZybTFfdnRjaGZyYTJLOHl3dHF3Q19nM3FEVkFlTTZVbnpTd21vRWVlLWhrVm44cVYtN0RweDlmejVEWlUxQw?oc=5",
-          "query": "자동차 현대차 기아 로봇 스마트팩토리",
-          "cluster_id": "GN-803fbb5ade4e0d01",
-          "official_source_available": false,
-          "market_bias": "UNDETERMINED",
-          "impact_channels": [],
-          "related_sectors": [
-            "자동차"
-          ],
-          "related_countries": [],
-          "related_markets": [
-            "KOSPI"
-          ],
-          "related_stocks": [
-            "현대차"
-          ],
-          "topic": "자동차",
-          "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
-          "promotion_score": 0,
-          "content_quality": "EDITORIAL_OR_FACTUAL",
-          "is_promotional": false,
-          "is_low_information": false,
-          "filter_from_market_feed": false,
-          "market_fact_signal": false
-        }
-      ],
-      "ai_analysis": {},
-      "last_updated_at": "2026-12-12T12:44:03+09:00",
-      "merged_prior_issue_ids": [
-        "GN-bfca8a29ae9ef142"
-      ],
-      "importance_score": 19.5,
-      "importance_components": {
-        "independent_source_component": 1,
-        "article_component": 5,
-        "channel_component": 0,
-        "official_source_component": 0,
-        "recency_component": 8,
-        "market_reaction_component": "PENDING"
-      },
-      "market_reaction": {
-        "evidence_state": "PENDING",
-        "event_at": "2026-12-11T05:15:38+00:00",
-        "reason": "이슈 전후 90분/2시간 범위의 10분 시장 스냅샷이 아직 충분하지 않습니다."
-      }
-    },
-    {
-      "issue_id": "GN-39569c34a6945e94",
-      "fingerprint": "ISSUE-FP-39569c34a6945e94",
-      "event_core_tokens": [
-        "sk하이닉스",
-        "삼성전자"
-      ],
-      "headline": "삼성전자·SK하이닉스 급락에 개미들 불안한데…최태원이 내놓은 ‘100배’ 전망",
-      "first_seen_at": "2026-12-11T07:40:00Z",
-      "latest_at": "2026-12-11T21:30:00Z",
-      "article_count": 4,
-      "publisher_count": 3,
-      "independent_source_count": 1,
-      "independent_publishers": 1,
-      "reprint_count": 3,
-      "quality_filtered_count": 0,
-      "publishers": [
-        "데일리25",
-        "코인리더스",
-        "핀포인트뉴스"
-      ],
-      "official_source_available": false,
-      "state": "NEW",
-      "why_important": "반도체는 국내 지수 비중이 커서 업종 상대강도와 외국인 수급이 지수 체감과 달라지는지 확인할 필요가 있습니다.",
-      "counterpoint": "기사 수와 동시 가격 움직임만으로 인과를 확정하지 않습니다. 재인용은 독립 근거로 중복 계산하지 않습니다.",
-      "next_variables": [
-        "KOSPI",
-        "NASDAQ",
-        "외국인 수급",
-        "기관 수급"
-      ],
-      "history": [
-        {
-          "at": "2026-12-12T12:44:03+09:00",
-          "state": "NEW",
-          "reason": "독립 출처/기사 수와 현재 수집 결과를 직전 관측과 비교한 상태 변화입니다."
-        }
-      ],
-      "market_bias": "UNDETERMINED",
-      "impact_channels": [
-        "growth_beta",
-        "semiconductor"
-      ],
-      "related_sectors": [
-        "반도체"
-      ],
-      "related_countries": [],
-      "related_markets": [
-        "KOSPI",
-        "NASDAQ"
-      ],
-      "related_stocks": [
-        "SK하이닉스",
-        "삼성전자"
-      ],
-      "topic": "반도체",
-      "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
-      "articles": [
-        {
-          "id": "NEWS-961a868d10ff8645",
-          "headline": "삼성전자·SK하이닉스 급락에 개미들 불안한데…최태원이 내놓은 ‘100배’ 전망",
-          "title": "삼성전자·SK하이닉스 급락에 개미들 불안한데…최태원이 내놓은 ‘100배’ 전망 - 데일리25",
-          "published_at": "2026-12-11T21:30:00Z",
-          "observed_at": "2026-12-12T03:43:50.335680Z",
-          "retrieved_at": "2026-12-12T03:43:50.335680Z",
-          "source": "데일리25",
-          "publisher": "데일리25",
-          "source_type": "SECONDARY",
-          "source_id": "google-news-rss",
-          "source_kind": "secondary_aggregator",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85ZnYtQWRQZ3dqeURkeTZnVVJJZFluaFVKdTFfbTJ2WUlfTFd2Z1hLLWtnZG9BR0NidURQcjhaMkhqOXVSSDhkX1FMX3RWbV9IcVRXc3NnZzZBM0tOWVNINjZKNklpTUxFTlRxNEtn?oc=5",
-          "query": "삼성전자 SK하이닉스 반도체 HBM AI",
-          "cluster_id": "GN-39569c34a6945e94",
-          "official_source_available": false,
-          "market_bias": "UNDETERMINED",
-          "impact_channels": [
-            "growth_beta",
-            "semiconductor"
-          ],
-          "related_sectors": [
-            "반도체"
-          ],
-          "related_countries": [],
-          "related_markets": [
-            "KOSPI",
-            "NASDAQ"
-          ],
-          "related_stocks": [
-            "SK하이닉스",
-            "삼성전자"
-          ],
-          "topic": "반도체",
-          "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
-          "promotion_score": 0,
-          "content_quality": "EDITORIAL_OR_FACTUAL",
-          "is_promotional": false,
-          "is_low_information": false,
-          "filter_from_market_feed": false,
-          "market_fact_signal": false
-        },
-        {
-          "id": "NEWS-7fa29d0ae18786c0",
-          "headline": "[주간 거래소 외국인] 삼성전자·SK하이닉스 팔고 삼성SDI·한화에어로스페이스 샀다",
-          "title": "[주간 거래소 외국인] 삼성전자·SK하이닉스 팔고 삼성SDI·한화에어로스페이스 샀다 - 핀포인트뉴스",
-          "published_at": "2026-12-11T10:19:05Z",
-          "observed_at": "2026-12-12T03:43:50.335680Z",
-          "retrieved_at": "2026-12-12T03:43:50.335680Z",
-          "source": "핀포인트뉴스",
-          "publisher": "핀포인트뉴스",
-          "source_type": "SECONDARY",
-          "source_id": "google-news-rss",
-          "source_kind": "secondary_aggregator",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE04SE5LaWlpTndfd0FYNDFtb0V3TEpXQzlzTlBfZFNrT28weUpuSVBTS3BHa3hDU1dhbjFUbTlJOWtod2VfUm9oMEhUTmVmVWoycE5fQ0JVd2ktSGpmeUM2NGdMbEdZUmRKQkVnMWRCNVhsUXhXSUtB0gF3QVVfeXFMTThITktpaWlOd193QVg0MW1vRXdMSldDOXNOUF9kU2tPbzB5Sm5JUFNLcEdreENTV2FuMVRtOUk5a2h3ZV9Sb2gwSFROZWZVajJwTl9DQlV3aS1IamZ5QzY0Z0xsR1lSZEpCRWcxZEI1WGxReFdJS0E?oc=5",
-          "query": "삼성전자 SK하이닉스 반도체 HBM AI",
-          "cluster_id": "GN-39569c34a6945e94",
-          "official_source_available": false,
-          "market_bias": "UNDETERMINED",
-          "impact_channels": [
-            "growth_beta",
-            "semiconductor"
-          ],
-          "related_sectors": [
-            "반도체"
-          ],
-          "related_countries": [],
-          "related_markets": [
-            "KOSPI",
-            "NASDAQ"
-          ],
-          "related_stocks": [
-            "SK하이닉스",
-            "삼성전자"
-          ],
-          "topic": "반도체",
-          "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
-          "promotion_score": 0,
-          "content_quality": "EDITORIAL_OR_FACTUAL",
-          "is_promotional": false,
-          "is_low_information": false,
-          "filter_from_market_feed": false,
-          "market_fact_signal": false
-        },
-        {
-          "id": "NEWS-b0d0eac85c937974",
-          "headline": "엔스케일 데이터센터 중단 충격…삼성전자·SK하이닉스 직격탄",
-          "title": "엔스케일 데이터센터 중단 충격…삼성전자·SK하이닉스 직격탄 - 핀포인트뉴스",
-          "published_at": "2026-12-11T07:44:28Z",
-          "observed_at": "2026-12-12T03:43:50.335680Z",
-          "retrieved_at": "2026-12-12T03:43:50.335680Z",
-          "source": "핀포인트뉴스",
-          "publisher": "핀포인트뉴스",
-          "source_type": "SECONDARY",
-          "source_id": "google-news-rss",
-          "source_kind": "secondary_aggregator",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1tLW9obE43Um9scGktSGc1Skc1YmcxcTI1OWNyd0loN3lHelRWYVlSeGF3U1BHMUtTR1RJWG85ak1KZW9CMTVUQkF4X0phWDc2Zi11aEFjSk1vaGJ5alVLYW9GLWRickJQX1dpQ09yWEFaOFcxc0RJ0gF3QVVfeXFMTW0tb2hsTjdSb2xwaS1IZzVKRzViZzFxMjU5Y3J3SWg3eUd6VFZhWVJ4YXdTUEcxS1NHVElYbzlqTUplb0IxNVRCQXhfSmFYNzZmLXVoQWNKTW9oYnlqVUthb0YtZGJyQlBfV2lDT3JYQVo4VzFzREk?oc=5",
-          "query": "삼성전자 SK하이닉스 반도체 HBM AI",
-          "cluster_id": "GN-39569c34a6945e94",
-          "official_source_available": false,
-          "market_bias": "UNDETERMINED",
-          "impact_channels": [
-            "growth_beta",
-            "semiconductor"
-          ],
-          "related_sectors": [
-            "반도체"
-          ],
-          "related_countries": [],
-          "related_markets": [
-            "KOSPI",
-            "NASDAQ"
-          ],
-          "related_stocks": [
-            "SK하이닉스",
-            "삼성전자"
-          ],
-          "topic": "반도체",
-          "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
-          "promotion_score": 0,
-          "content_quality": "EDITORIAL_OR_FACTUAL",
-          "is_promotional": false,
-          "is_low_information": false,
-          "filter_from_market_feed": false,
-          "market_fact_signal": false
-        },
-        {
-          "id": "NEWS-aef06568886d3246",
-          "headline": "[칼럼] 삼성전자·SK하이닉스, 지금은 셀(SELL)인가 호들(HODL)인가",
-          "title": "[칼럼] 삼성전자·SK하이닉스, 지금은 셀(SELL)인가 호들(HODL)인가 - 코인리더스",
-          "published_at": "2026-12-11T07:40:00Z",
-          "observed_at": "2026-12-12T03:43:50.335680Z",
-          "retrieved_at": "2026-12-12T03:43:50.335680Z",
-          "source": "코인리더스",
-          "publisher": "코인리더스",
-          "source_type": "SECONDARY",
-          "source_id": "google-news-rss",
-          "source_kind": "secondary_aggregator",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBmRnNSRndYbUZLZ1JGdGNxMzdaSkViNDZHVnd1ZHhTd1FFWjVMY2dfcUV2RjdpR3ZkN3NLWVlwdG8wM1I0b2Z5VnNR?oc=5",
-          "query": "삼성전자 SK하이닉스 반도체 HBM AI",
-          "cluster_id": "GN-39569c34a6945e94",
-          "official_source_available": false,
-          "market_bias": "UNDETERMINED",
-          "impact_channels": [
-            "growth_beta",
-            "semiconductor"
-          ],
-          "related_sectors": [
-            "반도체"
-          ],
-          "related_countries": [],
-          "related_markets": [
-            "KOSPI",
-            "NASDAQ"
-          ],
-          "related_stocks": [
-            "SK하이닉스",
-            "삼성전자"
-          ],
-          "topic": "반도체",
-          "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
-          "promotion_score": 0,
-          "content_quality": "EDITORIAL_OR_FACTUAL",
-          "is_promotional": false,
-          "is_low_information": false,
-          "filter_from_market_feed": false,
-          "market_fact_signal": false
-        }
-      ],
-      "ai_analysis": {},
-      "last_updated_at": "2026-12-12T12:44:03+09:00",
-      "importance_score": 19.0,
-      "importance_components": {
-        "independent_source_component": 1,
-        "article_component": 4,
-        "channel_component": 2,
-        "official_source_component": 0,
-        "recency_component": 5,
-        "market_reaction_component": "PENDING"
-      },
-      "market_reaction": {
-        "evidence_state": "PENDING",
-        "event_at": "2026-12-11T07:40:00+00:00",
-        "reason": "이슈 전후 90분/2시간 범위의 10분 시장 스냅샷이 아직 충분하지 않습니다."
-      }
-    },
-    {
-      "issue_id": "GN-59ce78a6ecb36f41",
-      "fingerprint": "ISSUE-FP-59ce78a6ecb36f41",
-      "event_core_tokens": [
-        "10년",
-        "12월",
-        "12일",
-        "2027년",
-        "24",
-        "72",
-        "wgc",
-        "가격",
-        "가장",
-        "강력한"
-      ],
-      "headline": "오늘(12월 12일) 금 가격 업데이트: 충격적인 하락세, 10년 만에 가장 강력한 반전; 세계금협회(WGC)의 2027년 세계 금 가격 전망.",
-      "first_seen_at": "2026-12-12T01:27:16Z",
-      "latest_at": "2026-12-12T02:13:18Z",
-      "article_count": 2,
-      "publisher_count": 2,
-      "independent_source_count": 1,
-      "independent_publishers": 1,
-      "reprint_count": 1,
-      "quality_filtered_count": 0,
-      "publishers": [
-        "Vietnam.vn",
-        "深潮TechFlow"
-      ],
-      "official_source_available": false,
-      "state": "NEW",
-      "why_important": "시장 영향 가능성이 있는 뉴스이므로 관련 지수·섹터·수급이 실제로 반응하는지 확인할 필요가 있습니다.",
-      "counterpoint": "기사 수와 동시 가격 움직임만으로 인과를 확정하지 않습니다. 재인용은 독립 근거로 중복 계산하지 않습니다.",
-      "next_variables": [
-        "외국인 수급",
-        "기관 수급"
-      ],
-      "history": [
-        {
-          "at": "2026-12-12T12:44:03+09:00",
-          "state": "NEW",
-          "reason": "독립 출처/기사 수와 현재 수집 결과를 직전 관측과 비교한 상태 변화입니다."
-        }
-      ],
-      "market_bias": "UNDETERMINED",
-      "impact_channels": [],
-      "related_sectors": [],
-      "related_countries": [],
-      "related_markets": [],
-      "related_stocks": [],
-      "topic": "시장일반",
-      "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
-      "articles": [
         {
           "id": "NEWS-8b86015f67eb36ee",
           "headline": "오늘(12월 12일) 금 가격 업데이트: 충격적인 하락세, 10년 만에 가장 강력한 반전; 세계금협회(WGC)의 2027년 세계 금 가격 전망.",
           "title": "오늘(12월 12일) 금 가격 업데이트: 충격적인 하락세, 10년 만에 가장 강력한 반전; 세계금협회(WGC)의 2027년 세계 금 가격 전망. - Vietnam.vn",
           "published_at": "2026-12-12T02:13:18Z",
-          "observed_at": "2026-12-12T03:43:50.558033Z",
-          "retrieved_at": "2026-12-12T03:43:50.558033Z",
+          "observed_at": "2026-12-12T19:00:21.688637Z",
+          "retrieved_at": "2026-12-12T19:00:21.688637Z",
           "source": "Vietnam.vn",
           "publisher": "Vietnam.vn",
           "source_type": "SECONDARY",
@@ -1781,7 +1026,7 @@
           "source_kind": "secondary_aggregator",
           "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNektCTTlRclRJOEwwRFRJQkl3UlFqQy1UTkNnUFZxSjVtN0xFTThjWnFMcl9xdVhHNUhucGVYNjdyRzFjNy1TMlI1LTJiWnVTWUZsQUw1OWx5bWd6OHNRMEhjS0diN2ZEM1N0YTBqdk9yWDhjU3RtX2FSRG4yWTRCbDhKRkc5S2Eza245NDhJZVZWd21wQjU0UFFhLUN2VWwzdFFUbjNZRXoyb1Ezc3BNWXQzX0QzZlBrLUdmSWdJZWJWV2ctdFlRTE1DM2JTTmNNRFlvdFh4ZUhRZE5BTEFldExxVUpCQQ?oc=5",
           "query": "연준 Fed 미국 국채 금리 달러 환율",
-          "cluster_id": "GN-59ce78a6ecb36f41",
+          "cluster_id": "GN-c622655c626999df",
           "official_source_available": false,
           "market_bias": "UNDETERMINED",
           "impact_channels": [],
@@ -1803,8 +1048,8 @@
           "headline": "미국 증시 동향(12월 12일): 유가 6% 급락, 필라델피아 반도체 지수 4.24% 반등, 브로드컴 8.72% 급등",
           "title": "미국 증시 동향(12월 12일): 유가 6% 급락, 필라델피아 반도체 지수 4.24% 반등, 브로드컴 8.72% 급등 - 深潮TechFlow",
           "published_at": "2026-12-12T01:27:16Z",
-          "observed_at": "2026-12-12T03:43:50.523221Z",
-          "retrieved_at": "2026-12-12T03:43:50.523221Z",
+          "observed_at": "2026-12-12T19:00:21.401713Z",
+          "retrieved_at": "2026-12-12T19:00:21.401713Z",
           "source": "深潮TechFlow",
           "publisher": "深潮TechFlow",
           "source_type": "SECONDARY",
@@ -1812,7 +1057,7 @@
           "source_kind": "secondary_aggregator",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYjVBQ0pkY3c2WjB1eEE4N1pqVWdFWkQ0N01md2gtZGNOOWdVNXczU0owNVhYd0xibGhMU1NLcWpOZU1aMWNVNzZxQmtkcjVZZHRLSzVWTm1HX3FoSFhDS1NmdGhKaVVHTEY4RjlYaEZoZTlNY3JPSnBDczJyLVhTZHpuUk5vRnhhZ0VTR1BSS0MzRlpEN0ctQXY0NUxJZWpuVnIwRXI2S2gtNTRBR3VYTjdTdW5JV3c?oc=5",
           "query": "미국 증시 나스닥 S&P500 다우 엔비디아 반도체",
-          "cluster_id": "GN-59ce78a6ecb36f41",
+          "cluster_id": "GN-c622655c626999df",
           "official_source_available": false,
           "market_bias": "UNDETERMINED",
           "impact_channels": [
@@ -1842,25 +1087,1059 @@
           "is_low_information": false,
           "filter_from_market_feed": false,
           "market_fact_signal": false
+        },
+        {
+          "id": "NEWS-fec750cffb2dff3d",
+          "headline": "금(금값, 금시세) 12월 12일, 18K 14K 등 반등",
+          "title": "금(금값, 금시세) 12월 12일, 18K 14K 등 반등 - CBC뉴스",
+          "published_at": "2026-12-12T00:31:25Z",
+          "observed_at": "2026-12-12T19:00:21.688637Z",
+          "retrieved_at": "2026-12-12T19:00:21.688637Z",
+          "source": "CBC뉴스",
+          "publisher": "CBC뉴스",
+          "source_type": "SECONDARY",
+          "source_id": "google-news-rss",
+          "source_kind": "secondary_aggregator",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mbVZiRlg0bU9MS2EzdFNLeUI5SzNvdWJHaWJBR3BiUW9qRTktVDBmUjI3QnUxTTg0SWFDeHByRnc4b2lXamNwQmhjQUowXzVta0tKMmFjbHFHVlhsOE5iVl9WbnNlN0Mw?oc=5",
+          "query": "연준 Fed 미국 국채 금리 달러 환율",
+          "cluster_id": "GN-c622655c626999df",
+          "official_source_available": false,
+          "market_bias": "UNDETERMINED",
+          "impact_channels": [],
+          "related_sectors": [],
+          "related_countries": [],
+          "related_markets": [],
+          "related_stocks": [],
+          "topic": "시장일반",
+          "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
+          "promotion_score": 0,
+          "content_quality": "EDITORIAL_OR_FACTUAL",
+          "is_promotional": false,
+          "is_low_information": false,
+          "filter_from_market_feed": false,
+          "market_fact_signal": false
         }
       ],
       "ai_analysis": {},
-      "last_updated_at": "2026-12-12T12:44:03+09:00",
-      "importance_score": 15.0,
+      "last_updated_at": "2026-12-13T04:00:32+09:00",
+      "importance_score": 16.5,
+      "importance_components": {
+        "independent_source_component": 1,
+        "article_component": 5,
+        "channel_component": 0,
+        "official_source_component": 0,
+        "recency_component": 5,
+        "market_reaction_component": "PENDING"
+      },
+      "market_reaction": {
+        "evidence_state": "PENDING",
+        "event_at": "2026-12-12T00:31:25+00:00",
+        "reason": "이슈 전후 90분/2시간 범위의 10분 시장 스냅샷이 아직 충분하지 않습니다."
+      }
+    },
+    {
+      "issue_id": "GN-3bf50451bb7b05c7",
+      "fingerprint": "ISSUE-FP-3bf50451bb7b05c7",
+      "event_core_tokens": [
+        "ai",
+        "거품",
+        "꺼지면",
+        "달러",
+        "닷컴",
+        "때보다",
+        "버블",
+        "빠르게",
+        "수도",
+        "하락할"
+      ],
+      "headline": "\"AI 거품 꺼지면 달러, 닷컴 버블 때보다 더 빠르게 하락할 수도\"",
+      "first_seen_at": "2026-12-12T12:56:51Z",
+      "latest_at": "2026-12-12T12:56:51Z",
+      "article_count": 1,
+      "publisher_count": 1,
+      "independent_source_count": 1,
+      "independent_publishers": 1,
+      "reprint_count": 0,
+      "quality_filtered_count": 0,
+      "publishers": [
+        "머니투데이"
+      ],
+      "official_source_available": false,
+      "state": "NEW",
+      "why_important": "원·달러 변화는 외국인 수급과 수입비용에 연결될 수 있어 지수·선물과 동행 여부를 확인해야 합니다.",
+      "counterpoint": "기사 수와 동시 가격 움직임만으로 인과를 확정하지 않습니다. 재인용은 독립 근거로 중복 계산하지 않습니다.",
+      "next_variables": [
+        "KOSPI",
+        "USD/KRW",
+        "외국인 수급",
+        "기관 수급"
+      ],
+      "history": [
+        {
+          "at": "2026-12-13T04:00:32+09:00",
+          "state": "NEW",
+          "reason": "독립 출처/기사 수와 현재 수집 결과를 직전 관측과 비교한 상태 변화입니다."
+        }
+      ],
+      "market_bias": "UNDETERMINED",
+      "impact_channels": [
+        "foreign_flow",
+        "fx"
+      ],
+      "related_sectors": [],
+      "related_countries": [
+        "KR",
+        "US"
+      ],
+      "related_markets": [
+        "KOSPI",
+        "USD/KRW"
+      ],
+      "related_stocks": [],
+      "topic": "환율",
+      "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
+      "articles": [
+        {
+          "id": "NEWS-e637a860ea02df0b",
+          "headline": "\"AI 거품 꺼지면 달러, 닷컴 버블 때보다 더 빠르게 하락할 수도\"",
+          "title": "\"AI 거품 꺼지면 달러, 닷컴 버블 때보다 더 빠르게 하락할 수도\" - 머니투데이",
+          "published_at": "2026-12-12T12:56:51Z",
+          "observed_at": "2026-12-12T19:00:21.688637Z",
+          "retrieved_at": "2026-12-12T19:00:21.688637Z",
+          "source": "머니투데이",
+          "publisher": "머니투데이",
+          "source_type": "SECONDARY",
+          "source_id": "google-news-rss",
+          "source_kind": "secondary_aggregator",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGb1I5MG1RbnNrZm92a291bVVNMVgzeGY0U0E5OHVqZGdMM0RsNkNLWXhRTC1oVVI3VlpmNERGLWE5UmxjQUgtSDRtM3VlZDZmOUcxcE1mUWFBeC1aWG9BQTJ0djZRQTJN0gFuQVVfeXFMTW45dmtrVWVYUnpKVTlDdC1XWFU2eDdTakw0cFdaM3poUlJjZ05BV1p2Z3Q0UU14NDM3RGU4SVl3ek4taEdkOVVzekt2TVp0QUJqWkV5eGQ1S2JWblltTXNHVm5sT2FuZUstZWdNa0E?oc=5",
+          "query": "연준 Fed 미국 국채 금리 달러 환율",
+          "cluster_id": "GN-3bf50451bb7b05c7",
+          "official_source_available": false,
+          "market_bias": "UNDETERMINED",
+          "impact_channels": [
+            "foreign_flow",
+            "fx"
+          ],
+          "related_sectors": [],
+          "related_countries": [
+            "KR",
+            "US"
+          ],
+          "related_markets": [
+            "KOSPI",
+            "USD/KRW"
+          ],
+          "related_stocks": [],
+          "topic": "환율",
+          "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
+          "promotion_score": 0,
+          "content_quality": "EDITORIAL_OR_FACTUAL",
+          "is_promotional": false,
+          "is_low_information": false,
+          "filter_from_market_feed": false,
+          "market_fact_signal": false
+        }
+      ],
+      "ai_analysis": {},
+      "last_updated_at": "2026-12-13T04:00:32+09:00",
+      "importance_score": 14.5,
+      "importance_components": {
+        "independent_source_component": 1,
+        "article_component": 1,
+        "channel_component": 2,
+        "official_source_component": 0,
+        "recency_component": 5,
+        "market_reaction_component": "PENDING"
+      },
+      "market_reaction": {
+        "evidence_state": "PENDING",
+        "event_at": "2026-12-12T12:56:51+00:00",
+        "reason": "이슈 전후 90분/2시간 범위의 10분 시장 스냅샷이 아직 충분하지 않습니다."
+      }
+    },
+    {
+      "issue_id": "GN-9ed79496102426a1",
+      "fingerprint": "ISSUE-FP-9ed79496102426a1",
+      "event_core_tokens": [
+        "5064",
+        "ai투자",
+        "관세",
+        "우려",
+        "추락",
+        "코스피",
+        "통화",
+        "트럼프"
+      ],
+      "headline": "트럼프 관세·통화·AI투자 우려...美증시↓·코스피 5064 추락",
+      "first_seen_at": "2026-12-12T11:08:38Z",
+      "latest_at": "2026-12-12T11:08:38Z",
+      "article_count": 1,
+      "publisher_count": 1,
+      "independent_source_count": 1,
+      "independent_publishers": 1,
+      "reprint_count": 0,
+      "quality_filtered_count": 0,
+      "publishers": [
+        "브레이크뉴스"
+      ],
+      "official_source_available": false,
+      "state": "NEW",
+      "why_important": "시장 영향 가능성이 있는 뉴스이므로 관련 지수·섹터·수급이 실제로 반응하는지 확인할 필요가 있습니다.",
+      "counterpoint": "기사 수와 동시 가격 움직임만으로 인과를 확정하지 않습니다. 재인용은 독립 근거로 중복 계산하지 않습니다.",
+      "next_variables": [
+        "KOSPI",
+        "NASDAQ",
+        "외국인 수급",
+        "기관 수급"
+      ],
+      "history": [
+        {
+          "at": "2026-12-13T04:00:32+09:00",
+          "state": "NEW",
+          "reason": "독립 출처/기사 수와 현재 수집 결과를 직전 관측과 비교한 상태 변화입니다."
+        }
+      ],
+      "market_bias": "UNDETERMINED",
+      "impact_channels": [
+        "supply_chain",
+        "trade_policy"
+      ],
+      "related_sectors": [],
+      "related_countries": [],
+      "related_markets": [
+        "KOSPI",
+        "NASDAQ"
+      ],
+      "related_stocks": [],
+      "topic": "무역정책",
+      "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
+      "articles": [
+        {
+          "id": "NEWS-96eb9c9b1402925b",
+          "headline": "트럼프 관세·통화·AI투자 우려...美증시↓·코스피 5064 추락",
+          "title": "트럼프 관세·통화·AI투자 우려...美증시↓·코스피 5064 추락 - 브레이크뉴스",
+          "published_at": "2026-12-12T11:08:38Z",
+          "observed_at": "2026-12-12T19:00:21.688637Z",
+          "retrieved_at": "2026-12-12T19:00:21.688637Z",
+          "source": "브레이크뉴스",
+          "publisher": "브레이크뉴스",
+          "source_type": "SECONDARY",
+          "source_id": "google-news-rss",
+          "source_kind": "secondary_aggregator",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1pcWlFRkc1cm5iekd4cE54TzVlSmpRdG01SG5OMGpmay1lbE1icXo0TFJzUnJNTl9nb3BpNDRUVGQtUQ?oc=5",
+          "query": "연준 Fed 미국 국채 금리 달러 환율",
+          "cluster_id": "GN-9ed79496102426a1",
+          "official_source_available": false,
+          "market_bias": "UNDETERMINED",
+          "impact_channels": [
+            "supply_chain",
+            "trade_policy"
+          ],
+          "related_sectors": [],
+          "related_countries": [],
+          "related_markets": [
+            "KOSPI",
+            "NASDAQ"
+          ],
+          "related_stocks": [],
+          "topic": "무역정책",
+          "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
+          "promotion_score": 0,
+          "content_quality": "EDITORIAL_OR_FACTUAL",
+          "is_promotional": false,
+          "is_low_information": false,
+          "filter_from_market_feed": false,
+          "market_fact_signal": true
+        }
+      ],
+      "ai_analysis": {},
+      "last_updated_at": "2026-12-13T04:00:32+09:00",
+      "importance_score": 14.5,
+      "importance_components": {
+        "independent_source_component": 1,
+        "article_component": 1,
+        "channel_component": 2,
+        "official_source_component": 0,
+        "recency_component": 5,
+        "market_reaction_component": "PENDING"
+      },
+      "market_reaction": {
+        "evidence_state": "PENDING",
+        "event_at": "2026-12-12T11:08:38+00:00",
+        "reason": "이슈 전후 90분/2시간 범위의 10분 시장 스냅샷이 아직 충분하지 않습니다."
+      }
+    },
+    {
+      "issue_id": "GN-8f96a93acac495b3",
+      "fingerprint": "ISSUE-FP-8f96a93acac495b3",
+      "event_core_tokens": [
+        "결정",
+        "고점",
+        "금값",
+        "금리",
+        "낮추면서도",
+        "매력도를",
+        "비용을",
+        "여지",
+        "연준의",
+        "예금의"
+      ],
+      "headline": "연준의 결정 이후 추가 금리 인하 여지: 자본 비용을 낮추면서도 예금의 매력도를 유지해야 함.",
+      "first_seen_at": "2026-12-12T00:08:06Z",
+      "latest_at": "2026-12-12T03:20:01Z",
+      "article_count": 2,
+      "publisher_count": 2,
+      "independent_source_count": 1,
+      "independent_publishers": 1,
+      "reprint_count": 1,
+      "quality_filtered_count": 0,
+      "publishers": [
+        "Vietnam.vn",
+        "톱스타뉴스"
+      ],
+      "official_source_available": false,
+      "state": "NEW",
+      "why_important": "장기금리 변화는 성장주 할인율과 글로벌 위험선호에 영향을 줄 수 있어 선물·환율·외국인 수급과 함께 확인해야 합니다.",
+      "counterpoint": "기사 수와 동시 가격 움직임만으로 인과를 확정하지 않습니다. 재인용은 독립 근거로 중복 계산하지 않습니다.",
+      "next_variables": [
+        "KOSDAQ",
+        "KOSPI",
+        "NASDAQ",
+        "S&P500",
+        "외국인 수급",
+        "기관 수급"
+      ],
+      "history": [
+        {
+          "at": "2026-12-13T04:00:32+09:00",
+          "state": "NEW",
+          "reason": "독립 출처/기사 수와 현재 수집 결과를 직전 관측과 비교한 상태 변화입니다."
+        }
+      ],
+      "market_bias": "UNDETERMINED",
+      "impact_channels": [
+        "rates",
+        "valuation"
+      ],
+      "related_sectors": [],
+      "related_countries": [
+        "US"
+      ],
+      "related_markets": [
+        "KOSDAQ",
+        "KOSPI",
+        "NASDAQ",
+        "S&P500"
+      ],
+      "related_stocks": [],
+      "topic": "금리",
+      "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
+      "articles": [
+        {
+          "id": "NEWS-51433cf570745217",
+          "headline": "연준의 결정 이후 추가 금리 인하 여지: 자본 비용을 낮추면서도 예금의 매력도를 유지해야 함.",
+          "title": "연준의 결정 이후 추가 금리 인하 여지: 자본 비용을 낮추면서도 예금의 매력도를 유지해야 함. - Vietnam.vn",
+          "published_at": "2026-12-12T03:20:01Z",
+          "observed_at": "2026-12-12T19:00:21.688637Z",
+          "retrieved_at": "2026-12-12T19:00:21.688637Z",
+          "source": "Vietnam.vn",
+          "publisher": "Vietnam.vn",
+          "source_type": "SECONDARY",
+          "source_id": "google-news-rss",
+          "source_kind": "secondary_aggregator",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNR3JLb05pMFJZZV9ROUZFdHRsTG5leUVEcS0wZkM5dFUxdFM4RS02bzgxTHZncG9nQlVwT2x3TnhFZlZFZlJCN2tpT29CQlM2c3dXUGhvcXBxajhzMEN6WDFtQndSaXBFU1RrZS0tS0RzRUpUQXpZb2JCeGFheHBJcEZHaldCMEJGOWZWem90eGd6Y3Y4YWw0bHFtOXB6QTJ2S1JQNFRnZlBsTHZaRjE5V0JGcG1wVWZaNl9ZZnBIcWlZaFVE?oc=5",
+          "query": "연준 Fed 미국 국채 금리 달러 환율",
+          "cluster_id": "GN-8f96a93acac495b3",
+          "official_source_available": false,
+          "market_bias": "UNDETERMINED",
+          "impact_channels": [
+            "rates",
+            "valuation"
+          ],
+          "related_sectors": [],
+          "related_countries": [
+            "US"
+          ],
+          "related_markets": [
+            "KOSDAQ",
+            "KOSPI",
+            "NASDAQ",
+            "S&P500"
+          ],
+          "related_stocks": [],
+          "topic": "금리",
+          "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
+          "promotion_score": 0,
+          "content_quality": "EDITORIAL_OR_FACTUAL",
+          "is_promotional": false,
+          "is_low_information": false,
+          "filter_from_market_feed": false,
+          "market_fact_signal": false
+        },
+        {
+          "id": "NEWS-97ba0ded9fcce030",
+          "headline": "[오늘의금시세] 전쟁 완화·금리 인상…금값 고점 회복할까",
+          "title": "[오늘의금시세] 전쟁 완화·금리 인상…금값 고점 회복할까 - 톱스타뉴스",
+          "published_at": "2026-12-12T00:08:06Z",
+          "observed_at": "2026-12-12T19:00:21.688637Z",
+          "retrieved_at": "2026-12-12T19:00:21.688637Z",
+          "source": "톱스타뉴스",
+          "publisher": "톱스타뉴스",
+          "source_type": "SECONDARY",
+          "source_id": "google-news-rss",
+          "source_kind": "secondary_aggregator",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4U0F4SHM3bUhCM1ljWDdjUVE2N0dUay1Zczl2aFlSdF9zVUNDSlVoOWVTNWFsVFAtTWlfMVladnc4YUxoS09LSGFaN1RIVGNKQnJSelV5TDAwMUlyNHBkOVU0YUd3UWtpZXl5QlFNdGNkZw?oc=5",
+          "query": "연준 Fed 미국 국채 금리 달러 환율",
+          "cluster_id": "GN-8f96a93acac495b3",
+          "official_source_available": false,
+          "market_bias": "UNDETERMINED",
+          "impact_channels": [
+            "geopolitics",
+            "rates",
+            "risk_premium",
+            "valuation"
+          ],
+          "related_sectors": [],
+          "related_countries": [
+            "US"
+          ],
+          "related_markets": [
+            "KOSDAQ",
+            "KOSPI",
+            "NASDAQ",
+            "S&P500",
+            "WTI"
+          ],
+          "related_stocks": [],
+          "topic": "금리 · 지정학",
+          "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
+          "promotion_score": 0,
+          "content_quality": "EDITORIAL_OR_FACTUAL",
+          "is_promotional": false,
+          "is_low_information": false,
+          "filter_from_market_feed": false,
+          "market_fact_signal": false
+        }
+      ],
+      "ai_analysis": {},
+      "last_updated_at": "2026-12-13T04:00:32+09:00",
+      "merged_prior_issue_ids": [
+        "GN-ebe2673a5f9724af"
+      ],
+      "importance_score": 13.0,
+      "importance_components": {
+        "independent_source_component": 1,
+        "article_component": 2,
+        "channel_component": 2,
+        "official_source_component": 0,
+        "recency_component": 2,
+        "market_reaction_component": "PENDING"
+      },
+      "market_reaction": {
+        "evidence_state": "PENDING",
+        "event_at": "2026-12-12T00:08:06+00:00",
+        "reason": "이슈 전후 90분/2시간 범위의 10분 시장 스냅샷이 아직 충분하지 않습니다."
+      }
+    },
+    {
+      "issue_id": "GN-02ae4520d21d228a",
+      "fingerprint": "ISSUE-FP-02ae4520d21d228a",
+      "event_core_tokens": [
+        "결실",
+        "김남구",
+        "도약",
+        "보험업",
+        "본격화",
+        "종합금융그룹",
+        "첫발",
+        "카디프생명",
+        "품고",
+        "한국금융지주"
+      ],
+      "headline": "김남구 한국투자금융 회장의 결실, 카디프생명 품고 보험업 첫발",
+      "first_seen_at": "2026-12-11T23:00:00Z",
+      "latest_at": "2026-12-12T11:31:38Z",
+      "article_count": 2,
+      "publisher_count": 2,
+      "independent_source_count": 1,
+      "independent_publishers": 1,
+      "reprint_count": 1,
+      "quality_filtered_count": 0,
+      "publishers": [
+        "PRESS9",
+        "파이낸셜포스트"
+      ],
+      "official_source_available": false,
+      "state": "NEW",
+      "why_important": "시장 영향 가능성이 있는 뉴스이므로 관련 지수·섹터·수급이 실제로 반응하는지 확인할 필요가 있습니다.",
+      "counterpoint": "기사 수와 동시 가격 움직임만으로 인과를 확정하지 않습니다. 재인용은 독립 근거로 중복 계산하지 않습니다.",
+      "next_variables": [
+        "외국인 수급",
+        "기관 수급"
+      ],
+      "history": [
+        {
+          "at": "2026-12-13T04:00:32+09:00",
+          "state": "NEW",
+          "reason": "독립 출처/기사 수와 현재 수집 결과를 직전 관측과 비교한 상태 변화입니다."
+        }
+      ],
+      "market_bias": "UNDETERMINED",
+      "impact_channels": [],
+      "related_sectors": [],
+      "related_countries": [],
+      "related_markets": [],
+      "related_stocks": [],
+      "topic": "시장일반",
+      "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
+      "articles": [
+        {
+          "id": "NEWS-c97ddeb93d867ff5",
+          "headline": "김남구 한국투자금융 회장의 결실, 카디프생명 품고 보험업 첫발",
+          "title": "김남구 한국투자금융 회장의 결실, 카디프생명 품고 보험업 첫발 - 파이낸셜포스트",
+          "published_at": "2026-12-12T11:31:38Z",
+          "observed_at": "2026-12-12T19:00:20.954556Z",
+          "retrieved_at": "2026-12-12T19:00:20.954556Z",
+          "source": "파이낸셜포스트",
+          "publisher": "파이낸셜포스트",
+          "source_type": "SECONDARY",
+          "source_id": "google-news-rss",
+          "source_kind": "secondary_aggregator",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE10eUxOd05fMnBZT1o1aGdCTHZSeFFOTFdtemtmQXVaUWVQb2VSZUtncks4X0thMnpLZGN6ejNidnNWWmprUzcwZW9ZSGJuRjRFU1FiTW96Y3NET3hTMlRVNDM0YS1OSENaS2tQZG0wbnZZSGMt?oc=5",
+          "query": "금융 은행 증권 보험 정책 한국",
+          "cluster_id": "GN-02ae4520d21d228a",
+          "official_source_available": false,
+          "market_bias": "UNDETERMINED",
+          "impact_channels": [],
+          "related_sectors": [],
+          "related_countries": [],
+          "related_markets": [],
+          "related_stocks": [],
+          "topic": "시장일반",
+          "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
+          "promotion_score": 0,
+          "content_quality": "EDITORIAL_OR_FACTUAL",
+          "is_promotional": false,
+          "is_low_information": false,
+          "filter_from_market_feed": false,
+          "market_fact_signal": true
+        },
+        {
+          "id": "NEWS-aa0fdca695615046",
+          "headline": "한국금융지주, 카디프생명 품고 종합금융그룹 도약 본격화",
+          "title": "한국금융지주, 카디프생명 품고 종합금융그룹 도약 본격화 - PRESS9",
+          "published_at": "2026-12-11T23:00:00Z",
+          "observed_at": "2026-12-12T19:00:20.954556Z",
+          "retrieved_at": "2026-12-12T19:00:20.954556Z",
+          "source": "PRESS9",
+          "publisher": "PRESS9",
+          "source_type": "SECONDARY",
+          "source_id": "google-news-rss",
+          "source_kind": "secondary_aggregator",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14WDFOamRBUjNQeDNQaWV4SHlJb1UybHo3cy1rYW84TG4teDVha3NLd0EwRWhtOXhDMndlS2wzSHN5RmoyRkJFa05SaFZYS3NSRjc4cWJzNUEwYUtOajQ3elpNbEM?oc=5",
+          "query": "금융 은행 증권 보험 정책 한국",
+          "cluster_id": "GN-02ae4520d21d228a",
+          "official_source_available": false,
+          "market_bias": "UNDETERMINED",
+          "impact_channels": [],
+          "related_sectors": [],
+          "related_countries": [],
+          "related_markets": [],
+          "related_stocks": [],
+          "topic": "시장일반",
+          "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
+          "promotion_score": 0,
+          "content_quality": "EDITORIAL_OR_FACTUAL",
+          "is_promotional": false,
+          "is_low_information": false,
+          "filter_from_market_feed": false,
+          "market_fact_signal": false
+        }
+      ],
+      "ai_analysis": {},
+      "last_updated_at": "2026-12-13T04:00:32+09:00",
+      "merged_prior_issue_ids": [
+        "GN-f42549bd79177ee0"
+      ],
+      "importance_score": 12.0,
       "importance_components": {
         "independent_source_component": 1,
         "article_component": 2,
         "channel_component": 0,
         "official_source_component": 0,
-        "recency_component": 8,
+        "recency_component": 5,
         "market_reaction_component": "PENDING"
       },
       "market_reaction": {
         "evidence_state": "PENDING",
-        "event_at": "2026-12-12T01:27:16+00:00",
+        "event_at": "2026-12-11T23:00:00+00:00",
         "reason": "이슈 전후 90분/2시간 범위의 10분 시장 스냅샷이 아직 충분하지 않습니다."
       }
     },
+    {
+      "issue_id": "GN-2f0191d83860015c",
+      "fingerprint": "ISSUE-FP-2f0191d83860015c",
+      "event_core_tokens": [
+        "gpu",
+        "sk하이닉스에",
+        "미칠",
+        "삼성전자",
+        "선언",
+        "영향은",
+        "임대",
+        "젠슨"
+      ],
+      "headline": "젠슨 황 GPU 임대 선언…삼성전자·SK하이닉스에 미칠 영향은?",
+      "first_seen_at": "2026-12-12T06:47:04Z",
+      "latest_at": "2026-12-12T06:47:04Z",
+      "article_count": 1,
+      "publisher_count": 1,
+      "independent_source_count": 1,
+      "independent_publishers": 1,
+      "reprint_count": 0,
+      "quality_filtered_count": 0,
+      "publishers": [
+        "톱스타뉴스"
+      ],
+      "official_source_available": false,
+      "state": "NEW",
+      "why_important": "반도체는 국내 지수 비중이 커서 업종 상대강도와 외국인 수급이 지수 체감과 달라지는지 확인할 필요가 있습니다.",
+      "counterpoint": "기사 수와 동시 가격 움직임만으로 인과를 확정하지 않습니다. 재인용은 독립 근거로 중복 계산하지 않습니다.",
+      "next_variables": [
+        "KOSPI",
+        "NASDAQ",
+        "외국인 수급",
+        "기관 수급"
+      ],
+      "history": [
+        {
+          "at": "2026-12-13T04:00:32+09:00",
+          "state": "NEW",
+          "reason": "독립 출처/기사 수와 현재 수집 결과를 직전 관측과 비교한 상태 변화입니다."
+        }
+      ],
+      "market_bias": "UNDETERMINED",
+      "impact_channels": [
+        "growth_beta",
+        "semiconductor"
+      ],
+      "related_sectors": [
+        "반도체"
+      ],
+      "related_countries": [],
+      "related_markets": [
+        "KOSPI",
+        "NASDAQ"
+      ],
+      "related_stocks": [
+        "SK하이닉스",
+        "삼성전자"
+      ],
+      "topic": "반도체",
+      "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
+      "articles": [
+        {
+          "id": "NEWS-52cea64b58e7cc23",
+          "headline": "젠슨 황 GPU 임대 선언…삼성전자·SK하이닉스에 미칠 영향은?",
+          "title": "젠슨 황 GPU 임대 선언…삼성전자·SK하이닉스에 미칠 영향은? - 톱스타뉴스",
+          "published_at": "2026-12-12T06:47:04Z",
+          "observed_at": "2026-12-12T19:00:19.792996Z",
+          "retrieved_at": "2026-12-12T19:00:19.792996Z",
+          "source": "톱스타뉴스",
+          "publisher": "톱스타뉴스",
+          "source_type": "SECONDARY",
+          "source_id": "google-news-rss",
+          "source_kind": "secondary_aggregator",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE43YklBZ194SVdZWkNiUTdORTZTUTZBYUMtejhuSlAyX2d5ZlVMU3AzYkxIZTg4OE41LXR2QW9ERjBpdmNhVkhTbGVrd2hSTURkUm5iUVM1MGdiOGRlaHI2eTRCY2lITlhDRG5CYjVnWmJFdw?oc=5",
+          "query": "삼성전자 SK하이닉스 반도체 HBM AI",
+          "cluster_id": "GN-2f0191d83860015c",
+          "official_source_available": false,
+          "market_bias": "UNDETERMINED",
+          "impact_channels": [
+            "growth_beta",
+            "semiconductor"
+          ],
+          "related_sectors": [
+            "반도체"
+          ],
+          "related_countries": [],
+          "related_markets": [
+            "KOSPI",
+            "NASDAQ"
+          ],
+          "related_stocks": [
+            "SK하이닉스",
+            "삼성전자"
+          ],
+          "topic": "반도체",
+          "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
+          "promotion_score": 0,
+          "content_quality": "EDITORIAL_OR_FACTUAL",
+          "is_promotional": false,
+          "is_low_information": false,
+          "filter_from_market_feed": false,
+          "market_fact_signal": false
+        }
+      ],
+      "ai_analysis": {},
+      "last_updated_at": "2026-12-13T04:00:32+09:00",
+      "importance_score": 11.5,
+      "importance_components": {
+        "independent_source_component": 1,
+        "article_component": 1,
+        "channel_component": 2,
+        "official_source_component": 0,
+        "recency_component": 2,
+        "market_reaction_component": "PENDING"
+      },
+      "market_reaction": {
+        "evidence_state": "PENDING",
+        "event_at": "2026-12-12T06:47:04+00:00",
+        "reason": "이슈 전후 90분/2시간 범위의 10분 시장 스냅샷이 아직 충분하지 않습니다."
+      }
+    },
+    {
+      "issue_id": "GN-5c98424d4c188bd3",
+      "fingerprint": "ISSUE-FP-5c98424d4c188bd3",
+      "event_core_tokens": [
+        "가능성을",
+        "가운데",
+        "개입",
+        "경고했다",
+        "달러는",
+        "상승세를",
+        "엔화",
+        "위한",
+        "이어가고",
+        "일본은"
+      ],
+      "headline": "미국 달러는 상승세를 이어가고 있는 가운데, 일본은 엔화 지원을 위한 시장 개입 가능성을 경고했다.",
+      "first_seen_at": "2026-12-12T03:20:02Z",
+      "latest_at": "2026-12-12T03:20:02Z",
+      "article_count": 1,
+      "publisher_count": 1,
+      "independent_source_count": 1,
+      "independent_publishers": 1,
+      "reprint_count": 0,
+      "quality_filtered_count": 0,
+      "publishers": [
+        "Vietnam.vn"
+      ],
+      "official_source_available": false,
+      "state": "NEW",
+      "why_important": "원·달러 변화는 외국인 수급과 수입비용에 연결될 수 있어 지수·선물과 동행 여부를 확인해야 합니다.",
+      "counterpoint": "기사 수와 동시 가격 움직임만으로 인과를 확정하지 않습니다. 재인용은 독립 근거로 중복 계산하지 않습니다.",
+      "next_variables": [
+        "JAPAN",
+        "KOSPI",
+        "USD/KRW",
+        "외국인 수급",
+        "기관 수급"
+      ],
+      "history": [
+        {
+          "at": "2026-12-13T04:00:32+09:00",
+          "state": "NEW",
+          "reason": "독립 출처/기사 수와 현재 수집 결과를 직전 관측과 비교한 상태 변화입니다."
+        }
+      ],
+      "market_bias": "UNDETERMINED",
+      "impact_channels": [
+        "foreign_flow",
+        "fx"
+      ],
+      "related_sectors": [],
+      "related_countries": [
+        "JP",
+        "KR",
+        "US"
+      ],
+      "related_markets": [
+        "JAPAN",
+        "KOSPI",
+        "USD/KRW"
+      ],
+      "related_stocks": [],
+      "topic": "환율",
+      "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
+      "articles": [
+        {
+          "id": "NEWS-650852b6e654af0d",
+          "headline": "미국 달러는 상승세를 이어가고 있는 가운데, 일본은 엔화 지원을 위한 시장 개입 가능성을 경고했다.",
+          "title": "미국 달러는 상승세를 이어가고 있는 가운데, 일본은 엔화 지원을 위한 시장 개입 가능성을 경고했다. - Vietnam.vn",
+          "published_at": "2026-12-12T03:20:02Z",
+          "observed_at": "2026-12-12T19:00:21.688637Z",
+          "retrieved_at": "2026-12-12T19:00:21.688637Z",
+          "source": "Vietnam.vn",
+          "publisher": "Vietnam.vn",
+          "source_type": "SECONDARY",
+          "source_id": "google-news-rss",
+          "source_kind": "secondary_aggregator",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNmVCS3k1Mml2SjZ5VnRIOE9wMnJGTGtGT2duTktXcTVqOWtxLVVsYldONTJOZHFZeWFDWGdVUTdmcmtfR3hQRDZRTlB6QWoxYTBuTHY5dkFDRkQzek1TM1hOMTg3Tnd4bGJIMDFkRGdLV2NnVjV5R0tpUjR6MTJhVHNOTEhtdk15dVN3d0ZSa2JROGsw?oc=5",
+          "query": "연준 Fed 미국 국채 금리 달러 환율",
+          "cluster_id": "GN-5c98424d4c188bd3",
+          "official_source_available": false,
+          "market_bias": "UNDETERMINED",
+          "impact_channels": [
+            "foreign_flow",
+            "fx"
+          ],
+          "related_sectors": [],
+          "related_countries": [
+            "JP",
+            "KR",
+            "US"
+          ],
+          "related_markets": [
+            "JAPAN",
+            "KOSPI",
+            "USD/KRW"
+          ],
+          "related_stocks": [],
+          "topic": "환율",
+          "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
+          "promotion_score": 0,
+          "content_quality": "EDITORIAL_OR_FACTUAL",
+          "is_promotional": false,
+          "is_low_information": false,
+          "filter_from_market_feed": false,
+          "market_fact_signal": false
+        }
+      ],
+      "ai_analysis": {},
+      "last_updated_at": "2026-12-13T04:00:32+09:00",
+      "importance_score": 11.5,
+      "importance_components": {
+        "independent_source_component": 1,
+        "article_component": 1,
+        "channel_component": 2,
+        "official_source_component": 0,
+        "recency_component": 2,
+        "market_reaction_component": "PENDING"
+      },
+      "market_reaction": {
+        "evidence_state": "PENDING",
+        "event_at": "2026-12-12T03:20:02+00:00",
+        "reason": "이슈 전후 90분/2시간 범위의 10분 시장 스냅샷이 아직 충분하지 않습니다."
+      }
+    },
+    {
+      "issue_id": "GN-70f65b5bd4d6c704",
+      "fingerprint": "ISSUE-FP-70f65b5bd4d6c704",
+      "event_core_tokens": [
+        "10년",
+        "매번",
+        "반도체",
+        "산타랠리",
+        "성적표",
+        "웃고",
+        "은행은",
+        "하락",
+        "헬스케어"
+      ],
+      "headline": "산타랠리 10년 성적표, 헬스케어·반도체 웃고 은행은 매번 하락",
+      "first_seen_at": "2026-12-12T02:46:30Z",
+      "latest_at": "2026-12-12T02:46:30Z",
+      "article_count": 1,
+      "publisher_count": 1,
+      "independent_source_count": 1,
+      "independent_publishers": 1,
+      "reprint_count": 0,
+      "quality_filtered_count": 0,
+      "publishers": [
+        "서울경제TV"
+      ],
+      "official_source_available": false,
+      "state": "NEW",
+      "why_important": "반도체는 국내 지수 비중이 커서 업종 상대강도와 외국인 수급이 지수 체감과 달라지는지 확인할 필요가 있습니다.",
+      "counterpoint": "기사 수와 동시 가격 움직임만으로 인과를 확정하지 않습니다. 재인용은 독립 근거로 중복 계산하지 않습니다.",
+      "next_variables": [
+        "KOSPI",
+        "NASDAQ",
+        "외국인 수급",
+        "기관 수급"
+      ],
+      "history": [
+        {
+          "at": "2026-12-13T04:00:32+09:00",
+          "state": "NEW",
+          "reason": "독립 출처/기사 수와 현재 수집 결과를 직전 관측과 비교한 상태 변화입니다."
+        }
+      ],
+      "market_bias": "UNDETERMINED",
+      "impact_channels": [
+        "growth_beta",
+        "semiconductor"
+      ],
+      "related_sectors": [
+        "반도체"
+      ],
+      "related_countries": [],
+      "related_markets": [
+        "KOSPI",
+        "NASDAQ"
+      ],
+      "related_stocks": [],
+      "topic": "반도체",
+      "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
+      "articles": [
+        {
+          "id": "NEWS-d7129c7e4e9c4526",
+          "headline": "산타랠리 10년 성적표, 헬스케어·반도체 웃고 은행은 매번 하락",
+          "title": "산타랠리 10년 성적표, 헬스케어·반도체 웃고 은행은 매번 하락 - 서울경제TV",
+          "published_at": "2026-12-12T02:46:30Z",
+          "observed_at": "2026-12-12T19:00:20.954556Z",
+          "retrieved_at": "2026-12-12T19:00:20.954556Z",
+          "source": "서울경제TV",
+          "publisher": "서울경제TV",
+          "source_type": "SECONDARY",
+          "source_id": "google-news-rss",
+          "source_kind": "secondary_aggregator",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBzdGxySWtMdHVRTjhYalVMeWd0TlJnZ3puSHNsVDh1c2pxeHRQSWNlMlkxbV9UTWt1S3VVVDZVOTlGaFpFeDJZS1dpaW5tUDVkX21yTUtkT3B2aXZTYi16MngzOTc?oc=5",
+          "query": "금융 은행 증권 보험 정책 한국",
+          "cluster_id": "GN-70f65b5bd4d6c704",
+          "official_source_available": false,
+          "market_bias": "UNDETERMINED",
+          "impact_channels": [
+            "growth_beta",
+            "semiconductor"
+          ],
+          "related_sectors": [
+            "반도체"
+          ],
+          "related_countries": [],
+          "related_markets": [
+            "KOSPI",
+            "NASDAQ"
+          ],
+          "related_stocks": [],
+          "topic": "반도체",
+          "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
+          "promotion_score": 0,
+          "content_quality": "EDITORIAL_OR_FACTUAL",
+          "is_promotional": false,
+          "is_low_information": false,
+          "filter_from_market_feed": false,
+          "market_fact_signal": false
+        }
+      ],
+      "ai_analysis": {},
+      "last_updated_at": "2026-12-13T04:00:32+09:00",
+      "importance_score": 11.5,
+      "importance_components": {
+        "independent_source_component": 1,
+        "article_component": 1,
+        "channel_component": 2,
+        "official_source_component": 0,
+        "recency_component": 2,
+        "market_reaction_component": "PENDING"
+      },
+      "market_reaction": {
+        "evidence_state": "PENDING",
+        "event_at": "2026-12-12T02:46:30+00:00",
+        "reason": "이슈 전후 90분/2시간 범위의 10분 시장 스냅샷이 아직 충분하지 않습니다."
+      }
+    },
+    {
+      "issue_id": "GN-c173224a556d3245",
+      "fingerprint": "ISSUE-FP-c173224a556d3245",
+      "event_core_tokens": [
+        "담아라",
+        "삼전닉스",
+        "오픈ai",
+        "증권가는",
+        "할까",
+        "휘청거리는데"
+      ],
+      "headline": "오픈AI 휘청거리는데 증권가는 왜 \"삼전닉스 담아라\" 할까",
+      "first_seen_at": "2026-12-12T15:00:04Z",
+      "latest_at": "2026-12-12T15:00:04Z",
+      "article_count": 1,
+      "publisher_count": 1,
+      "independent_source_count": 1,
+      "independent_publishers": 1,
+      "reprint_count": 0,
+      "quality_filtered_count": 0,
+      "publishers": [
+        "더구루"
+      ],
+      "official_source_available": false,
+      "state": "NEW",
+      "why_important": "시장 영향 가능성이 있는 뉴스이므로 관련 지수·섹터·수급이 실제로 반응하는지 확인할 필요가 있습니다.",
+      "counterpoint": "기사 수와 동시 가격 움직임만으로 인과를 확정하지 않습니다. 재인용은 독립 근거로 중복 계산하지 않습니다.",
+      "next_variables": [
+        "외국인 수급",
+        "기관 수급"
+      ],
+      "history": [
+        {
+          "at": "2026-12-13T04:00:32+09:00",
+          "state": "NEW",
+          "reason": "독립 출처/기사 수와 현재 수집 결과를 직전 관측과 비교한 상태 변화입니다."
+        }
+      ],
+      "market_bias": "UNDETERMINED",
+      "impact_channels": [],
+      "related_sectors": [],
+      "related_countries": [],
+      "related_markets": [],
+      "related_stocks": [],
+      "topic": "시장일반",
+      "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
+      "articles": [
+        {
+          "id": "NEWS-2f3be78ead27e294",
+          "headline": "오픈AI 휘청거리는데 증권가는 왜 \"삼전닉스 담아라\" 할까",
+          "title": "오픈AI 휘청거리는데 증권가는 왜 \"삼전닉스 담아라\" 할까 - 더구루",
+          "published_at": "2026-12-12T15:00:04Z",
+          "observed_at": "2026-12-12T19:00:19.792996Z",
+          "retrieved_at": "2026-12-12T19:00:19.792996Z",
+          "source": "더구루",
+          "publisher": "더구루",
+          "source_type": "SECONDARY",
+          "source_id": "google-news-rss",
+          "source_kind": "secondary_aggregator",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE16N0JfaGF3NVl5QmdheTlHUG5lVXN5RUdsY1JZTmhPUkx4WktuRmhXUHBmdXpzZDFla3FNeGhFZU1JWUNDcEV6djlSeWFJU0ZkbWhoRmNZcXVfMFY1MU42aEtxaw?oc=5",
+          "query": "삼성전자 SK하이닉스 반도체 HBM AI",
+          "cluster_id": "GN-c173224a556d3245",
+          "official_source_available": false,
+          "market_bias": "UNDETERMINED",
+          "impact_channels": [],
+          "related_sectors": [],
+          "related_countries": [],
+          "related_markets": [],
+          "related_stocks": [],
+          "topic": "시장일반",
+          "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
+          "promotion_score": 0,
+          "content_quality": "EDITORIAL_OR_FACTUAL",
+          "is_promotional": false,
+          "is_low_information": false,
+          "filter_from_market_feed": false,
+          "market_fact_signal": false
+        }
+      ],
+      "ai_analysis": {},
+      "last_updated_at": "2026-12-13T04:00:32+09:00",
+      "importance_score": 10.5,
+      "importance_components": {
+        "independent_source_component": 1,
+        "article_component": 1,
+        "channel_component": 0,
+        "official_source_component": 0,
+        "recency_component": 5,
+        "market_reaction_component": "PENDING"
+      },
+      "market_reaction": {
+        "evidence_state": "PENDING",
+        "event_at": "2026-12-12T15:00:04+00:00",
+        "reason": "이슈 전후 90분/2시간 범위의 10분 시장 스냅샷이 아직 충분하지 않습니다."
+      }
+    }
+  ],
+  "strengthening": [],
+  "weakening": [],
+  "resolved": [
     {
       "issue_id": "GN-f62461d198431d6e",
       "fingerprint": "ISSUE-FP-f62461d198431d6e",
@@ -1887,7 +2166,7 @@
         "데일리25"
       ],
       "official_source_available": false,
-      "state": "NEW",
+      "state": "RESOLVED",
       "why_important": "반도체는 국내 지수 비중이 커서 업종 상대강도와 외국인 수급이 지수 체감과 달라지는지 확인할 필요가 있습니다.",
       "counterpoint": "기사 수와 동시 가격 움직임만으로 인과를 확정하지 않습니다. 재인용은 독립 근거로 중복 계산하지 않습니다.",
       "next_variables": [
@@ -1901,6 +2180,11 @@
           "at": "2026-12-12T12:44:03+09:00",
           "state": "NEW",
           "reason": "독립 출처/기사 수와 현재 수집 결과를 직전 관측과 비교한 상태 변화입니다."
+        },
+        {
+          "at": "2026-12-13T04:00:32+09:00",
+          "state": "RESOLVED",
+          "reason": "현재 수집 창에서 새 독립 근거가 추가되지 않아 상태를 낮췄습니다. 사건 자체의 소멸을 단정하는 의미는 아닙니다."
         }
       ],
       "market_bias": "UNDETERMINED",
@@ -1967,14 +2251,14 @@
         }
       ],
       "ai_analysis": {},
-      "last_updated_at": "2026-12-12T12:44:03+09:00",
-      "importance_score": 14.5,
+      "last_updated_at": "2026-12-13T04:00:32+09:00",
+      "importance_score": 11.5,
       "importance_components": {
         "independent_source_component": 1,
         "article_component": 1,
         "channel_component": 2,
         "official_source_component": 0,
-        "recency_component": 5,
+        "recency_component": 2,
         "market_reaction_component": "PENDING"
       },
       "market_reaction": {
@@ -2008,7 +2292,7 @@
         "서울경제"
       ],
       "official_source_available": false,
-      "state": "NEW",
+      "state": "RESOLVED",
       "why_important": "반도체는 국내 지수 비중이 커서 업종 상대강도와 외국인 수급이 지수 체감과 달라지는지 확인할 필요가 있습니다.",
       "counterpoint": "기사 수와 동시 가격 움직임만으로 인과를 확정하지 않습니다. 재인용은 독립 근거로 중복 계산하지 않습니다.",
       "next_variables": [
@@ -2022,6 +2306,11 @@
           "at": "2026-12-12T12:44:03+09:00",
           "state": "NEW",
           "reason": "독립 출처/기사 수와 현재 수집 결과를 직전 관측과 비교한 상태 변화입니다."
+        },
+        {
+          "at": "2026-12-13T04:00:32+09:00",
+          "state": "RESOLVED",
+          "reason": "현재 수집 창에서 새 독립 근거가 추가되지 않아 상태를 낮췄습니다. 사건 자체의 소멸을 단정하는 의미는 아닙니다."
         }
       ],
       "market_bias": "UNDETERMINED",
@@ -2082,17 +2371,17 @@
         }
       ],
       "ai_analysis": {},
-      "last_updated_at": "2026-12-12T12:44:03+09:00",
+      "last_updated_at": "2026-12-13T04:00:32+09:00",
       "merged_prior_issue_ids": [
         "GN-fd1ab9fa2baf5b16"
       ],
-      "importance_score": 14.5,
+      "importance_score": 11.5,
       "importance_components": {
         "independent_source_component": 1,
         "article_component": 1,
         "channel_component": 2,
         "official_source_component": 0,
-        "recency_component": 5,
+        "recency_component": 2,
         "market_reaction_component": "PENDING"
       },
       "market_reaction": {
@@ -2127,7 +2416,7 @@
         "서울파이낸스"
       ],
       "official_source_available": false,
-      "state": "NEW",
+      "state": "RESOLVED",
       "why_important": "반도체는 국내 지수 비중이 커서 업종 상대강도와 외국인 수급이 지수 체감과 달라지는지 확인할 필요가 있습니다.",
       "counterpoint": "기사 수와 동시 가격 움직임만으로 인과를 확정하지 않습니다. 재인용은 독립 근거로 중복 계산하지 않습니다.",
       "next_variables": [
@@ -2141,6 +2430,11 @@
           "at": "2026-12-12T12:44:03+09:00",
           "state": "NEW",
           "reason": "독립 출처/기사 수와 현재 수집 결과를 직전 관측과 비교한 상태 변화입니다."
+        },
+        {
+          "at": "2026-12-13T04:00:32+09:00",
+          "state": "RESOLVED",
+          "reason": "현재 수집 창에서 새 독립 근거가 추가되지 않아 상태를 낮췄습니다. 사건 자체의 소멸을 단정하는 의미는 아닙니다."
         }
       ],
       "market_bias": "UNDETERMINED",
@@ -2201,14 +2495,14 @@
         }
       ],
       "ai_analysis": {},
-      "last_updated_at": "2026-12-12T12:44:03+09:00",
-      "importance_score": 14.5,
+      "last_updated_at": "2026-12-13T04:00:32+09:00",
+      "importance_score": 11.5,
       "importance_components": {
         "independent_source_component": 1,
         "article_component": 1,
         "channel_component": 2,
         "official_source_component": 0,
-        "recency_component": 5,
+        "recency_component": 2,
         "market_reaction_component": "PENDING"
       },
       "market_reaction": {
@@ -2218,1214 +2512,26 @@
       }
     },
     {
-      "issue_id": "GN-29a8fb184a412f42",
-      "fingerprint": "ISSUE-FP-29a8fb184a412f42",
+      "issue_id": "GN-fc56deddcf0cd580",
+      "fingerprint": "ISSUE-FP-fc56deddcf0cd580",
       "event_core_tokens": [
-        "ai",
-        "hbm만으론",
-        "낸드의",
-        "부족하다",
-        "시대",
-        "이슈속으로",
-        "재발견"
+        "kdb생명",
+        "카디프",
+        "한투"
       ],
-      "headline": "HBM만으론 부족하다…AI 시대 낸드의 재발견[이슈속으로]",
-      "first_seen_at": "2026-12-11T22:12:00Z",
-      "latest_at": "2026-12-11T22:12:00Z",
-      "article_count": 1,
-      "publisher_count": 1,
+      "headline": "카디프 품는 한투, 갈림길 선 KDB생명…생보사 M&A 새 국면",
+      "first_seen_at": "2026-12-11T05:54:00Z",
+      "latest_at": "2026-12-12T00:15:45Z",
+      "article_count": 3,
+      "publisher_count": 3,
       "independent_source_count": 1,
       "independent_publishers": 1,
-      "reprint_count": 0,
+      "reprint_count": 2,
       "quality_filtered_count": 0,
       "publishers": [
-        "머니투데이"
-      ],
-      "official_source_available": false,
-      "state": "NEW",
-      "why_important": "반도체는 국내 지수 비중이 커서 업종 상대강도와 외국인 수급이 지수 체감과 달라지는지 확인할 필요가 있습니다.",
-      "counterpoint": "기사 수와 동시 가격 움직임만으로 인과를 확정하지 않습니다. 재인용은 독립 근거로 중복 계산하지 않습니다.",
-      "next_variables": [
-        "KOSPI",
-        "NASDAQ",
-        "외국인 수급",
-        "기관 수급"
-      ],
-      "history": [
-        {
-          "at": "2026-12-12T12:44:03+09:00",
-          "state": "NEW",
-          "reason": "독립 출처/기사 수와 현재 수집 결과를 직전 관측과 비교한 상태 변화입니다."
-        }
-      ],
-      "market_bias": "UNDETERMINED",
-      "impact_channels": [
-        "growth_beta",
-        "semiconductor"
-      ],
-      "related_sectors": [
-        "반도체"
-      ],
-      "related_countries": [],
-      "related_markets": [
-        "KOSPI",
-        "NASDAQ"
-      ],
-      "related_stocks": [],
-      "topic": "반도체",
-      "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
-      "articles": [
-        {
-          "id": "NEWS-96377551e74dadbb",
-          "headline": "HBM만으론 부족하다…AI 시대 낸드의 재발견[이슈속으로]",
-          "title": "HBM만으론 부족하다…AI 시대 낸드의 재발견[이슈속으로] - 머니투데이",
-          "published_at": "2026-12-11T22:12:00Z",
-          "observed_at": "2026-12-12T03:43:50.335680Z",
-          "retrieved_at": "2026-12-12T03:43:50.335680Z",
-          "source": "머니투데이",
-          "publisher": "머니투데이",
-          "source_type": "SECONDARY",
-          "source_id": "google-news-rss",
-          "source_kind": "secondary_aggregator",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44M3pRSVBtYmlVbzJHaTR6X0Q1RVpucno5VFhnZG5JaHAwM25ueXJJUVVUUDV5MHQyaGRQNnBNN0x0MUhfX3dwVmllV09yN0RiTmVOWl9nSElxeUdTRlBJMC12MEVOeUIxZ3NsRNIBckFVX3lxTE5kOGRzS0ZUQ19SdGxMU0JQa0djWnFHdWZfODVRYXpEaVJIczBRNzktbGgwNlBPMGRiemZZNU9FbzU0YW1faWpJWDU2dkI5SG5NaGNZemtSUFV3VmZIWTN3Q2R0bVE1ZmpnWEgySFJXNjdPZw?oc=5",
-          "query": "삼성전자 SK하이닉스 반도체 HBM AI",
-          "cluster_id": "GN-29a8fb184a412f42",
-          "official_source_available": false,
-          "market_bias": "UNDETERMINED",
-          "impact_channels": [
-            "growth_beta",
-            "semiconductor"
-          ],
-          "related_sectors": [
-            "반도체"
-          ],
-          "related_countries": [],
-          "related_markets": [
-            "KOSPI",
-            "NASDAQ"
-          ],
-          "related_stocks": [],
-          "topic": "반도체",
-          "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
-          "promotion_score": 0,
-          "content_quality": "EDITORIAL_OR_FACTUAL",
-          "is_promotional": false,
-          "is_low_information": false,
-          "filter_from_market_feed": false,
-          "market_fact_signal": false
-        }
-      ],
-      "ai_analysis": {},
-      "last_updated_at": "2026-12-12T12:44:03+09:00",
-      "importance_score": 14.5,
-      "importance_components": {
-        "independent_source_component": 1,
-        "article_component": 1,
-        "channel_component": 2,
-        "official_source_component": 0,
-        "recency_component": 5,
-        "market_reaction_component": "PENDING"
-      },
-      "market_reaction": {
-        "evidence_state": "PENDING",
-        "event_at": "2026-12-11T22:12:00+00:00",
-        "reason": "이슈 전후 90분/2시간 범위의 10분 시장 스냅샷이 아직 충분하지 않습니다."
-      }
-    }
-  ],
-  "strengthening": [
-    {
-      "issue_id": "GN-0102cc44e1ddeeb3",
-      "fingerprint": "ISSUE-FP-0102cc44e1ddeeb3",
-      "event_core_tokens": [
-        "gpu",
-        "skt",
-        "sk는",
-        "개발통",
-        "네이버",
-        "메모리",
-        "미주",
-        "블로그",
-        "삼성",
-        "삼성은"
-      ],
-      "headline": "엔비디아, GPU 판매에서 임대로…네이버·SKT 촉각 : 네이버 블로그",
-      "first_seen_at": "2026-12-11T06:50:39Z",
-      "latest_at": "2026-12-12T02:49:25Z",
-      "article_count": 2,
-      "publisher_count": 1,
-      "independent_source_count": 1,
-      "independent_publishers": 1,
-      "reprint_count": 1,
-      "quality_filtered_count": 0,
-      "publishers": [
-        "Naver Blog"
-      ],
-      "official_source_available": false,
-      "state": "STRENGTHENING",
-      "why_important": "반도체는 국내 지수 비중이 커서 업종 상대강도와 외국인 수급이 지수 체감과 달라지는지 확인할 필요가 있습니다.",
-      "counterpoint": "기사 수와 동시 가격 움직임만으로 인과를 확정하지 않습니다. 재인용은 독립 근거로 중복 계산하지 않습니다.",
-      "next_variables": [
-        "KOSPI",
-        "NASDAQ",
-        "외국인 수급",
-        "기관 수급"
-      ],
-      "history": [
-        {
-          "at": "2026-12-11T19:33:11+09:00",
-          "state": "NEW",
-          "reason": "독립 출처/기사 수와 현재 수집 결과를 직전 관측과 비교한 상태 변화입니다."
-        },
-        {
-          "at": "2026-12-12T12:44:03+09:00",
-          "state": "STRENGTHENING",
-          "reason": "독립 출처/기사 수와 현재 수집 결과를 직전 관측과 비교한 상태 변화입니다."
-        }
-      ],
-      "market_bias": "UNDETERMINED",
-      "impact_channels": [
-        "growth_beta",
-        "semiconductor"
-      ],
-      "related_sectors": [
-        "반도체"
-      ],
-      "related_countries": [],
-      "related_markets": [
-        "KOSPI",
-        "NASDAQ"
-      ],
-      "related_stocks": [],
-      "topic": "반도체",
-      "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
-      "articles": [
-        {
-          "id": "NEWS-67a52b554f410e67",
-          "headline": "엔비디아, GPU 판매에서 임대로…네이버·SKT 촉각 : 네이버 블로그",
-          "title": "엔비디아, GPU 판매에서 임대로…네이버·SKT 촉각 : 네이버 블로그 - Naver Blog",
-          "published_at": "2026-12-12T02:49:25Z",
-          "observed_at": "2026-12-12T03:43:50.335680Z",
-          "retrieved_at": "2026-12-12T03:43:50.335680Z",
-          "source": "Naver Blog",
-          "publisher": "Naver Blog",
-          "source_type": "SECONDARY",
-          "source_id": "google-news-rss",
-          "source_kind": "secondary_aggregator",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQb2E5cWJpQXYyTDhwVV9TUWlqU0YyZzdycS1fYlR4d2xhZjJ5UHV1eC12NmsxVmFVOG9IbTNFMFllSkZCbWt5MU43Vk9tQ0oyOGxBS0o5UjU5OWVvU2RWcWJCTzBybW5qTVE4dWxQR0w0b1l1a1ZBNldvcW9iM3Z3SUJZME9TeGhxYjZKNXBWRQ?oc=5",
-          "query": "삼성전자 SK하이닉스 반도체 HBM AI",
-          "cluster_id": "GN-b557f36889beef04",
-          "official_source_available": false,
-          "market_bias": "UNDETERMINED",
-          "impact_channels": [
-            "growth_beta",
-            "semiconductor"
-          ],
-          "related_sectors": [
-            "반도체"
-          ],
-          "related_countries": [],
-          "related_markets": [
-            "KOSPI",
-            "NASDAQ"
-          ],
-          "related_stocks": [],
-          "topic": "반도체",
-          "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
-          "promotion_score": 0,
-          "content_quality": "EDITORIAL_OR_FACTUAL",
-          "is_promotional": false,
-          "is_low_information": false,
-          "filter_from_market_feed": false,
-          "market_fact_signal": false
-        },
-        {
-          "id": "NEWS-786129647c38aafc",
-          "headline": "[삼성 메모리 조직 해부] SK는 개발통, 삼성은 영업통…미주 수장 '엇갈린 선택' : 네이버 블로그",
-          "title": "[삼성 메모리 조직 해부] SK는 개발통, 삼성은 영업통…미주 수장 '엇갈린 선택' : 네이버 블로그 - Naver Blog",
-          "published_at": "2026-12-11T06:54:39Z",
-          "observed_at": "2026-12-12T03:43:50.335680Z",
-          "retrieved_at": "2026-12-12T03:43:50.335680Z",
-          "source": "Naver Blog",
-          "publisher": "Naver Blog",
-          "source_type": "SECONDARY",
-          "source_id": "google-news-rss",
-          "source_kind": "secondary_aggregator",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUVhJM0VXajBSMGZFY2hIRHZnci1Zc0dyM1pzOFBfRkFyTTVKX2w0U1BhSVNyS0Z6UjRpYVBGQmc0WUJYd2RYWUN3X2drR1NVbnZuTGxWXzRjcW1xbVc0dnEtOENaekswU2ZIU0xvaWRLN2o3RXUzT0JodFByeFdzVjNhR3hkYlowSkpoT09ZYw?oc=5",
-          "query": "삼성전자 SK하이닉스 반도체 HBM AI",
-          "cluster_id": "GN-b557f36889beef04",
-          "official_source_available": false,
-          "market_bias": "UNDETERMINED",
-          "impact_channels": [],
-          "related_sectors": [],
-          "related_countries": [],
-          "related_markets": [],
-          "related_stocks": [],
-          "topic": "시장일반",
-          "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
-          "promotion_score": 0,
-          "content_quality": "EDITORIAL_OR_FACTUAL",
-          "is_promotional": false,
-          "is_low_information": false,
-          "filter_from_market_feed": false,
-          "market_fact_signal": false
-        }
-      ],
-      "identity_match": "SEMANTIC_CONTINUITY",
-      "generated_fingerprint": "ISSUE-FP-b557f36889beef04",
-      "ai_analysis": {},
-      "last_updated_at": "2026-12-12T12:44:03+09:00",
-      "importance_score": 19.0,
-      "importance_components": {
-        "independent_source_component": 1,
-        "article_component": 2,
-        "channel_component": 2,
-        "official_source_component": 0,
-        "recency_component": 8,
-        "market_reaction_component": "PENDING"
-      },
-      "market_reaction": {
-        "evidence_state": "PENDING",
-        "event_at": "2026-12-11T06:50:39+00:00",
-        "reason": "이슈 전후 90분/2시간 범위의 10분 시장 스냅샷이 아직 충분하지 않습니다."
-      }
-    }
-  ],
-  "weakening": [],
-  "resolved": [
-    {
-      "issue_id": "GN-5d780ff85f7eb341",
-      "fingerprint": "ISSUE-FP-5d780ff85f7eb341",
-      "event_core_tokens": [
-        "1330원대",
-        "강세",
-        "강세에도",
-        "급락에",
-        "기술주",
-        "달러",
-        "외환",
-        "재진입",
-        "하락",
-        "환율"
-      ],
-      "headline": "달러 강세에도 원·달러 환율 하락",
-      "first_seen_at": "2026-12-11T01:56:48Z",
-      "latest_at": "2026-12-11T05:30:28Z",
-      "article_count": 2,
-      "publisher_count": 2,
-      "independent_source_count": 1,
-      "independent_publishers": 1,
-      "reprint_count": 1,
-      "quality_filtered_count": 0,
-      "publishers": [
-        "서울파이낸스",
-        "신아일보"
-      ],
-      "official_source_available": false,
-      "state": "RESOLVED",
-      "why_important": "원·달러 변화는 외국인 수급과 수입비용에 연결될 수 있어 지수·선물과 동행 여부를 확인해야 합니다.",
-      "counterpoint": "기사 수와 동시 가격 움직임만으로 인과를 확정하지 않습니다. 재인용은 독립 근거로 중복 계산하지 않습니다.",
-      "next_variables": [
-        "KOSPI",
-        "USD/KRW",
-        "외국인 수급",
-        "기관 수급"
-      ],
-      "history": [
-        {
-          "at": "2026-12-11T19:33:11+09:00",
-          "state": "NEW",
-          "reason": "독립 출처/기사 수와 현재 수집 결과를 직전 관측과 비교한 상태 변화입니다."
-        },
-        {
-          "at": "2026-12-12T12:44:03+09:00",
-          "state": "RESOLVED",
-          "reason": "현재 수집 창에서 새 독립 근거가 추가되지 않아 상태를 낮췄습니다. 사건 자체의 소멸을 단정하는 의미는 아닙니다."
-        }
-      ],
-      "market_bias": "UNDETERMINED",
-      "impact_channels": [
-        "foreign_flow",
-        "fx"
-      ],
-      "related_sectors": [],
-      "related_countries": [
-        "KR",
-        "US"
-      ],
-      "related_markets": [
-        "KOSPI",
-        "USD/KRW"
-      ],
-      "related_stocks": [],
-      "topic": "환율",
-      "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
-      "articles": [
-        {
-          "id": "NEWS-6c9a274f9d8a0728",
-          "headline": "달러 강세에도 원·달러 환율 하락",
-          "title": "달러 강세에도 원·달러 환율 하락 - 신아일보",
-          "published_at": "2026-12-11T05:30:28Z",
-          "observed_at": "2026-12-11T10:33:00.308801Z",
-          "retrieved_at": "2026-12-11T10:33:00.308801Z",
-          "source": "신아일보",
-          "publisher": "신아일보",
-          "source_type": "SECONDARY",
-          "source_id": "google-news-rss",
-          "source_kind": "secondary_aggregator",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qSF9yNkpfejEtN0Q4RmVQV3lDWGJmU2R2OV9CUm4yWEVjbkVzcVNYZ1BiUGUyWEpmMk03ZkhkYy1FVkRjNEhlUzlEbThUWGFwSF8zVk5PMGNwLXpVNFYtbVFOQndQTzhGX2ZhOTFLOE0?oc=5",
-          "query": "연준 Fed 미국 국채 금리 달러 환율",
-          "cluster_id": "GN-5d780ff85f7eb341",
-          "official_source_available": false,
-          "market_bias": "UNDETERMINED",
-          "impact_channels": [
-            "foreign_flow",
-            "fx"
-          ],
-          "related_sectors": [],
-          "related_countries": [
-            "KR",
-            "US"
-          ],
-          "related_markets": [
-            "KOSPI",
-            "USD/KRW"
-          ],
-          "related_stocks": [],
-          "topic": "환율",
-          "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
-          "promotion_score": 0,
-          "content_quality": "EDITORIAL_OR_FACTUAL",
-          "is_promotional": false,
-          "is_low_information": false,
-          "filter_from_market_feed": false,
-          "market_fact_signal": false
-        },
-        {
-          "id": "NEWS-41b25f156030a865",
-          "headline": "[외환+] 美 기술주 급락에 달러 강세···환율, 1330원대 재진입",
-          "title": "[외환+] 美 기술주 급락에 달러 강세···환율, 1330원대 재진입 - 서울파이낸스",
-          "published_at": "2026-12-11T01:56:48Z",
-          "observed_at": "2026-12-11T10:33:00.308801Z",
-          "retrieved_at": "2026-12-11T10:33:00.308801Z",
-          "source": "서울파이낸스",
-          "publisher": "서울파이낸스",
-          "source_type": "SECONDARY",
-          "source_id": "google-news-rss",
-          "source_kind": "secondary_aggregator",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPQWpxLVJQVkt1T1NidzFBTTZlTXUzVGNKdTItTDFJamIxbXRMTnBQVml6bEJwUXBWc1lyYzMza1RBSTM5OG1fRlZkZDlvRU5xOUxmSElmeVExcUtLOVc1MS1zeDFxZFBIb2c?oc=5",
-          "query": "연준 Fed 미국 국채 금리 달러 환율",
-          "cluster_id": "GN-5d780ff85f7eb341",
-          "official_source_available": false,
-          "market_bias": "UNDETERMINED",
-          "impact_channels": [
-            "foreign_flow",
-            "fx"
-          ],
-          "related_sectors": [],
-          "related_countries": [
-            "KR",
-            "US"
-          ],
-          "related_markets": [
-            "KOSPI",
-            "USD/KRW"
-          ],
-          "related_stocks": [],
-          "topic": "환율",
-          "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
-          "promotion_score": 0,
-          "content_quality": "EDITORIAL_OR_FACTUAL",
-          "is_promotional": false,
-          "is_low_information": false,
-          "filter_from_market_feed": false,
-          "market_fact_signal": false
-        }
-      ],
-      "ai_analysis": {},
-      "last_updated_at": "2026-12-12T12:44:03+09:00",
-      "merged_prior_issue_ids": [
-        "GN-143637e7a315fc01"
-      ],
-      "importance_score": 13.0,
-      "importance_components": {
-        "independent_source_component": 1,
-        "article_component": 2,
-        "channel_component": 2,
-        "official_source_component": 0,
-        "recency_component": 2,
-        "market_reaction_component": "PENDING"
-      },
-      "market_reaction": {
-        "evidence_state": "PENDING",
-        "event_at": "2026-12-11T01:56:48+00:00",
-        "reason": "이슈 전후 90분/2시간 범위의 10분 시장 스냅샷이 아직 충분하지 않습니다."
-      }
-    },
-    {
-      "issue_id": "GN-ece3d32ce0d48e38",
-      "fingerprint": "ISSUE-FP-ece3d32ce0d48e38",
-      "event_core_tokens": [
-        "46",
-        "99",
-        "ai",
-        "soxx",
-        "문제로",
-        "번진",
-        "브로드컴은",
-        "수요",
-        "아닌",
-        "엔비디아"
-      ],
-      "headline": "엔비디아 -5.46%·SOXX -5.0%, 브로드컴은 +1.99% 역행: AI 수요 아닌 자금 문제로 번진 하락",
-      "first_seen_at": "2026-12-11T08:29:00Z",
-      "latest_at": "2026-12-11T08:29:00Z",
-      "article_count": 1,
-      "publisher_count": 1,
-      "independent_source_count": 1,
-      "independent_publishers": 1,
-      "reprint_count": 0,
-      "quality_filtered_count": 0,
-      "publishers": [
-        "네이버 프리미엄콘텐츠"
-      ],
-      "official_source_available": false,
-      "state": "RESOLVED",
-      "why_important": "반도체는 국내 지수 비중이 커서 업종 상대강도와 외국인 수급이 지수 체감과 달라지는지 확인할 필요가 있습니다.",
-      "counterpoint": "기사 수와 동시 가격 움직임만으로 인과를 확정하지 않습니다. 재인용은 독립 근거로 중복 계산하지 않습니다.",
-      "next_variables": [
-        "KOSPI",
-        "NASDAQ",
-        "외국인 수급",
-        "기관 수급"
-      ],
-      "history": [
-        {
-          "at": "2026-12-11T19:33:11+09:00",
-          "state": "NEW",
-          "reason": "독립 출처/기사 수와 현재 수집 결과를 직전 관측과 비교한 상태 변화입니다."
-        },
-        {
-          "at": "2026-12-12T12:44:03+09:00",
-          "state": "RESOLVED",
-          "reason": "현재 수집 창에서 새 독립 근거가 추가되지 않아 상태를 낮췄습니다. 사건 자체의 소멸을 단정하는 의미는 아닙니다."
-        }
-      ],
-      "market_bias": "UNDETERMINED",
-      "impact_channels": [
-        "growth_beta",
-        "semiconductor"
-      ],
-      "related_sectors": [
-        "반도체"
-      ],
-      "related_countries": [],
-      "related_markets": [
-        "KOSPI",
-        "NASDAQ"
-      ],
-      "related_stocks": [],
-      "topic": "반도체",
-      "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
-      "articles": [
-        {
-          "id": "NEWS-5b98d306f9f045bf",
-          "headline": "엔비디아 -5.46%·SOXX -5.0%, 브로드컴은 +1.99% 역행: AI 수요 아닌 자금 문제로 번진 하락",
-          "title": "엔비디아 -5.46%·SOXX -5.0%, 브로드컴은 +1.99% 역행: AI 수요 아닌 자금 문제로 번진 하락 - 네이버 프리미엄콘텐츠",
-          "published_at": "2026-12-11T08:29:00Z",
-          "observed_at": "2026-12-11T10:33:00.254462Z",
-          "retrieved_at": "2026-12-11T10:33:00.254462Z",
-          "source": "네이버 프리미엄콘텐츠",
-          "publisher": "네이버 프리미엄콘텐츠",
-          "source_type": "SECONDARY",
-          "source_id": "google-news-rss",
-          "source_kind": "secondary_aggregator",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWjVnZ0dQaldPYXB6aENLeGlDdXNIOER4X2pjNDJuR2NFczFOLXVUeUZ3TDQxa2RqeXVBcTlLWGVlbFhLRXRnX0J0VWQ2ZE9oWFI5eV9LQ254Y0UxalQySzM0RThIa0ZtZjFnSnJfeVlyLWhXMF85eWRjblAyaGxwSjF3?oc=5",
-          "query": "미국 증시 나스닥 S&P500 다우 엔비디아 반도체",
-          "cluster_id": "GN-ece3d32ce0d48e38",
-          "official_source_available": false,
-          "market_bias": "UNDETERMINED",
-          "impact_channels": [
-            "growth_beta",
-            "semiconductor"
-          ],
-          "related_sectors": [
-            "반도체"
-          ],
-          "related_countries": [],
-          "related_markets": [
-            "KOSPI",
-            "NASDAQ"
-          ],
-          "related_stocks": [],
-          "topic": "반도체",
-          "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
-          "promotion_score": 0,
-          "content_quality": "EDITORIAL_OR_FACTUAL",
-          "is_promotional": false,
-          "is_low_information": false,
-          "filter_from_market_feed": false,
-          "market_fact_signal": false
-        }
-      ],
-      "ai_analysis": {},
-      "last_updated_at": "2026-12-12T12:44:03+09:00",
-      "importance_score": 11.5,
-      "importance_components": {
-        "independent_source_component": 1,
-        "article_component": 1,
-        "channel_component": 2,
-        "official_source_component": 0,
-        "recency_component": 2,
-        "market_reaction_component": "PENDING"
-      },
-      "market_reaction": {
-        "evidence_state": "PENDING",
-        "event_at": "2026-12-11T08:29:00+00:00",
-        "reason": "이슈 전후 90분/2시간 범위의 10분 시장 스냅샷이 아직 충분하지 않습니다."
-      }
-    },
-    {
-      "issue_id": "GN-dca38b2e1c5c1755",
-      "fingerprint": "ISSUE-FP-dca38b2e1c5c1755",
-      "event_core_tokens": [
-        "떨까",
-        "반도체",
-        "벌벌",
-        "쇼크",
-        "어쨌기에",
-        "오픈ai"
-      ],
-      "headline": "오픈AI 쇼크 어쨌기에…반도체 시장 벌벌 떨까?",
-      "first_seen_at": "2026-12-11T07:01:00Z",
-      "latest_at": "2026-12-11T07:01:00Z",
-      "article_count": 1,
-      "publisher_count": 1,
-      "independent_source_count": 1,
-      "independent_publishers": 1,
-      "reprint_count": 0,
-      "quality_filtered_count": 0,
-      "publishers": [
-        "주간현대"
-      ],
-      "official_source_available": false,
-      "state": "RESOLVED",
-      "why_important": "반도체는 국내 지수 비중이 커서 업종 상대강도와 외국인 수급이 지수 체감과 달라지는지 확인할 필요가 있습니다.",
-      "counterpoint": "기사 수와 동시 가격 움직임만으로 인과를 확정하지 않습니다. 재인용은 독립 근거로 중복 계산하지 않습니다.",
-      "next_variables": [
-        "KOSPI",
-        "NASDAQ",
-        "외국인 수급",
-        "기관 수급"
-      ],
-      "history": [
-        {
-          "at": "2026-12-11T19:33:11+09:00",
-          "state": "NEW",
-          "reason": "독립 출처/기사 수와 현재 수집 결과를 직전 관측과 비교한 상태 변화입니다."
-        },
-        {
-          "at": "2026-12-12T12:44:03+09:00",
-          "state": "RESOLVED",
-          "reason": "현재 수집 창에서 새 독립 근거가 추가되지 않아 상태를 낮췄습니다. 사건 자체의 소멸을 단정하는 의미는 아닙니다."
-        }
-      ],
-      "market_bias": "UNDETERMINED",
-      "impact_channels": [
-        "growth_beta",
-        "semiconductor"
-      ],
-      "related_sectors": [
-        "반도체"
-      ],
-      "related_countries": [],
-      "related_markets": [
-        "KOSPI",
-        "NASDAQ"
-      ],
-      "related_stocks": [],
-      "topic": "반도체",
-      "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
-      "articles": [
-        {
-          "id": "NEWS-8b0ec62985f56123",
-          "headline": "오픈AI 쇼크 어쨌기에…반도체 시장 벌벌 떨까?",
-          "title": "오픈AI 쇼크 어쨌기에…반도체 시장 벌벌 떨까? - 주간현대",
-          "published_at": "2026-12-11T07:01:00Z",
-          "observed_at": "2026-12-11T10:32:59.934264Z",
-          "retrieved_at": "2026-12-11T10:32:59.934264Z",
-          "source": "주간현대",
-          "publisher": "주간현대",
-          "source_type": "SECONDARY",
-          "source_id": "google-news-rss",
-          "source_kind": "secondary_aggregator",
-          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBUM1dmR01RaFVZalpSQXYzT3EtU2pGb1ZRaTBDQUozblNZSTFja01lSHU5ZmVMem1RaTM4Q1ZDVmVfeXM?oc=5",
-          "query": "삼성전자 SK하이닉스 반도체 HBM AI",
-          "cluster_id": "GN-dca38b2e1c5c1755",
-          "official_source_available": false,
-          "market_bias": "UNDETERMINED",
-          "impact_channels": [
-            "growth_beta",
-            "semiconductor"
-          ],
-          "related_sectors": [
-            "반도체"
-          ],
-          "related_countries": [],
-          "related_markets": [
-            "KOSPI",
-            "NASDAQ"
-          ],
-          "related_stocks": [],
-          "topic": "반도체",
-          "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
-          "promotion_score": 0,
-          "content_quality": "EDITORIAL_OR_FACTUAL",
-          "is_promotional": false,
-          "is_low_information": false,
-          "filter_from_market_feed": false,
-          "market_fact_signal": false
-        }
-      ],
-      "ai_analysis": {},
-      "last_updated_at": "2026-12-12T12:44:03+09:00",
-      "importance_score": 11.5,
-      "importance_components": {
-        "independent_source_component": 1,
-        "article_component": 1,
-        "channel_component": 2,
-        "official_source_component": 0,
-        "recency_component": 2,
-        "market_reaction_component": "PENDING"
-      },
-      "market_reaction": {
-        "evidence_state": "PENDING",
-        "event_at": "2026-12-11T07:01:00+00:00",
-        "reason": "이슈 전후 90분/2시간 범위의 10분 시장 스냅샷이 아직 충분하지 않습니다."
-      }
-    },
-    {
-      "issue_id": "GN-31375f379a52799b",
-      "fingerprint": "ISSUE-FP-31375f379a52799b",
-      "event_core_tokens": [
-        "sk하이닉스",
-        "tsmc까지",
-        "급락",
-        "반도체",
-        "변곡점",
-        "삼전",
-        "수급",
-        "엔비디아",
-        "오나",
-        "이어"
-      ],
-      "headline": "엔비디아 이어 삼전·SK하이닉스·TSMC까지 급락…반도체 수급 변곡점 오나",
-      "first_seen_at": "2026-12-11T06:55:20Z",
-      "latest_at": "2026-12-11T06:55:20Z",
-      "article_count": 1,
-      "publisher_count": 1,
-      "independent_source_count": 1,
-      "independent_publishers": 1,
-      "reprint_count": 0,
-      "quality_filtered_count": 0,
-      "publishers": [
-        "핀포인트뉴스"
-      ],
-      "official_source_available": false,
-      "state": "RESOLVED",
-      "why_important": "반도체는 국내 지수 비중이 커서 업종 상대강도와 외국인 수급이 지수 체감과 달라지는지 확인할 필요가 있습니다.",
-      "counterpoint": "기사 수와 동시 가격 움직임만으로 인과를 확정하지 않습니다. 재인용은 독립 근거로 중복 계산하지 않습니다.",
-      "next_variables": [
-        "KOSPI",
-        "NASDAQ",
-        "외국인 수급",
-        "기관 수급"
-      ],
-      "history": [
-        {
-          "at": "2026-12-11T19:33:11+09:00",
-          "state": "NEW",
-          "reason": "독립 출처/기사 수와 현재 수집 결과를 직전 관측과 비교한 상태 변화입니다."
-        },
-        {
-          "at": "2026-12-12T12:44:03+09:00",
-          "state": "RESOLVED",
-          "reason": "현재 수집 창에서 새 독립 근거가 추가되지 않아 상태를 낮췄습니다. 사건 자체의 소멸을 단정하는 의미는 아닙니다."
-        }
-      ],
-      "market_bias": "UNDETERMINED",
-      "impact_channels": [
-        "growth_beta",
-        "semiconductor"
-      ],
-      "related_sectors": [
-        "반도체"
-      ],
-      "related_countries": [],
-      "related_markets": [
-        "KOSPI",
-        "NASDAQ"
-      ],
-      "related_stocks": [
-        "SK하이닉스"
-      ],
-      "topic": "반도체",
-      "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
-      "articles": [
-        {
-          "id": "NEWS-ebd4ae818665c333",
-          "headline": "엔비디아 이어 삼전·SK하이닉스·TSMC까지 급락…반도체 수급 변곡점 오나",
-          "title": "엔비디아 이어 삼전·SK하이닉스·TSMC까지 급락…반도체 수급 변곡점 오나 - 핀포인트뉴스",
-          "published_at": "2026-12-11T06:55:20Z",
-          "observed_at": "2026-12-11T10:32:59.934264Z",
-          "retrieved_at": "2026-12-11T10:32:59.934264Z",
-          "source": "핀포인트뉴스",
-          "publisher": "핀포인트뉴스",
-          "source_type": "SECONDARY",
-          "source_id": "google-news-rss",
-          "source_kind": "secondary_aggregator",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBLaXQ4S2N3QmNGU21wQy1QalllNndHSVhjNGVoWlRtZlFaZVIzSm5yY0NFX2otWUg0T0dWWGViWTVVQTJyc1VYWWZGY3N4dFpTcF9OLTZkODY0MUFYYURjWVZqbUY2UG00YjBBeVlCcUk3SUY0Ykhn0gF3QVVfeXFMUEtpdDhLY3dCY0ZTbXBDLVBqWWU2d0dJWGM0ZWhaVG1mUVplUjNKbnJjQ0Vfai1ZSDRPR1ZYZWJZNVVBMnJzVVhZZkZjc3h0WlNwX04tNmQ4NjQxQVhhRGNZVmptRjZQbTRiMEF5WUJxSTdJRjRiSGc?oc=5",
-          "query": "삼성전자 SK하이닉스 반도체 HBM AI",
-          "cluster_id": "GN-31375f379a52799b",
-          "official_source_available": false,
-          "market_bias": "UNDETERMINED",
-          "impact_channels": [
-            "growth_beta",
-            "semiconductor"
-          ],
-          "related_sectors": [
-            "반도체"
-          ],
-          "related_countries": [],
-          "related_markets": [
-            "KOSPI",
-            "NASDAQ"
-          ],
-          "related_stocks": [
-            "SK하이닉스"
-          ],
-          "topic": "반도체",
-          "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
-          "promotion_score": 0,
-          "content_quality": "EDITORIAL_OR_FACTUAL",
-          "is_promotional": false,
-          "is_low_information": false,
-          "filter_from_market_feed": false,
-          "market_fact_signal": false
-        }
-      ],
-      "ai_analysis": {},
-      "last_updated_at": "2026-12-12T12:44:03+09:00",
-      "merged_prior_issue_ids": [
-        "GN-374761cd483abb28"
-      ],
-      "importance_score": 11.5,
-      "importance_components": {
-        "independent_source_component": 1,
-        "article_component": 1,
-        "channel_component": 2,
-        "official_source_component": 0,
-        "recency_component": 2,
-        "market_reaction_component": "PENDING"
-      },
-      "market_reaction": {
-        "evidence_state": "PENDING",
-        "event_at": "2026-12-11T06:55:20+00:00",
-        "reason": "이슈 전후 90분/2시간 범위의 10분 시장 스냅샷이 아직 충분하지 않습니다."
-      }
-    },
-    {
-      "issue_id": "GN-21f820f69279b5ba",
-      "fingerprint": "ISSUE-FP-21f820f69279b5ba",
-      "event_core_tokens": [
-        "1320원대",
-        "1330원서",
-        "ai",
-        "반등",
-        "불안에",
-        "상승",
-        "전망",
-        "제한",
-        "환율"
-      ],
-      "headline": "환율, AI 불안에 1320원대 반등…1330원서 상승 제한 전망",
-      "first_seen_at": "2026-12-11T06:53:03Z",
-      "latest_at": "2026-12-11T06:53:03Z",
-      "article_count": 1,
-      "publisher_count": 1,
-      "independent_source_count": 1,
-      "independent_publishers": 1,
-      "reprint_count": 0,
-      "quality_filtered_count": 0,
-      "publishers": [
-        "조세일보"
-      ],
-      "official_source_available": false,
-      "state": "RESOLVED",
-      "why_important": "원·달러 변화는 외국인 수급과 수입비용에 연결될 수 있어 지수·선물과 동행 여부를 확인해야 합니다.",
-      "counterpoint": "기사 수와 동시 가격 움직임만으로 인과를 확정하지 않습니다. 재인용은 독립 근거로 중복 계산하지 않습니다.",
-      "next_variables": [
-        "KOSPI",
-        "USD/KRW",
-        "외국인 수급",
-        "기관 수급"
-      ],
-      "history": [
-        {
-          "at": "2026-12-11T19:33:11+09:00",
-          "state": "NEW",
-          "reason": "독립 출처/기사 수와 현재 수집 결과를 직전 관측과 비교한 상태 변화입니다."
-        },
-        {
-          "at": "2026-12-12T12:44:03+09:00",
-          "state": "RESOLVED",
-          "reason": "현재 수집 창에서 새 독립 근거가 추가되지 않아 상태를 낮췄습니다. 사건 자체의 소멸을 단정하는 의미는 아닙니다."
-        }
-      ],
-      "market_bias": "UNDETERMINED",
-      "impact_channels": [
-        "foreign_flow",
-        "fx"
-      ],
-      "related_sectors": [],
-      "related_countries": [
-        "KR",
-        "US"
-      ],
-      "related_markets": [
-        "KOSPI",
-        "USD/KRW"
-      ],
-      "related_stocks": [],
-      "topic": "환율",
-      "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
-      "articles": [
-        {
-          "id": "NEWS-cc00223abe596f36",
-          "headline": "환율, AI 불안에 1320원대 반등…1330원서 상승 제한 전망",
-          "title": "환율, AI 불안에 1320원대 반등…1330원서 상승 제한 전망 - 조세일보",
-          "published_at": "2026-12-11T06:53:03Z",
-          "observed_at": "2026-12-11T10:33:00.308801Z",
-          "retrieved_at": "2026-12-11T10:33:00.308801Z",
-          "source": "조세일보",
-          "publisher": "조세일보",
-          "source_type": "SECONDARY",
-          "source_id": "google-news-rss",
-          "source_kind": "secondary_aggregator",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40M1drMHVIdFJIUGFEOWFKZ0xYZkVmb1ZmOHpWZTFwbW5Xa0VXSWR3WXRpQWMxcWZPeGRsY2tqeXFONXYwNG1aN1pCR3JlVGE3SWRvSmxjLW5YY0hCajFIeTF2dWx4Mk9JQm1GZ2dxcw?oc=5",
-          "query": "연준 Fed 미국 국채 금리 달러 환율",
-          "cluster_id": "GN-21f820f69279b5ba",
-          "official_source_available": false,
-          "market_bias": "UNDETERMINED",
-          "impact_channels": [
-            "foreign_flow",
-            "fx"
-          ],
-          "related_sectors": [],
-          "related_countries": [
-            "KR",
-            "US"
-          ],
-          "related_markets": [
-            "KOSPI",
-            "USD/KRW"
-          ],
-          "related_stocks": [],
-          "topic": "환율",
-          "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
-          "promotion_score": 0,
-          "content_quality": "EDITORIAL_OR_FACTUAL",
-          "is_promotional": false,
-          "is_low_information": false,
-          "filter_from_market_feed": false,
-          "market_fact_signal": false
-        }
-      ],
-      "ai_analysis": {},
-      "last_updated_at": "2026-12-12T12:44:03+09:00",
-      "importance_score": 11.5,
-      "importance_components": {
-        "independent_source_component": 1,
-        "article_component": 1,
-        "channel_component": 2,
-        "official_source_component": 0,
-        "recency_component": 2,
-        "market_reaction_component": "PENDING"
-      },
-      "market_reaction": {
-        "evidence_state": "PENDING",
-        "event_at": "2026-12-11T06:53:03+00:00",
-        "reason": "이슈 전후 90분/2시간 범위의 10분 시장 스냅샷이 아직 충분하지 않습니다."
-      }
-    },
-    {
-      "issue_id": "GN-5ed6f23bdf294f17",
-      "fingerprint": "ISSUE-FP-5ed6f23bdf294f17",
-      "event_core_tokens": [
-        "ai칩",
-        "공급망",
-        "대격변",
-        "대신",
-        "엔비디아",
-        "임대",
-        "판매"
-      ],
-      "headline": "엔비디아 AI칩 판매 대신 임대…공급망 대격변",
-      "first_seen_at": "2026-12-11T06:31:14Z",
-      "latest_at": "2026-12-11T06:31:14Z",
-      "article_count": 1,
-      "publisher_count": 1,
-      "independent_source_count": 1,
-      "independent_publishers": 1,
-      "reprint_count": 0,
-      "quality_filtered_count": 0,
-      "publishers": [
-        "엠에스투데이"
-      ],
-      "official_source_available": false,
-      "state": "RESOLVED",
-      "why_important": "반도체는 국내 지수 비중이 커서 업종 상대강도와 외국인 수급이 지수 체감과 달라지는지 확인할 필요가 있습니다.",
-      "counterpoint": "기사 수와 동시 가격 움직임만으로 인과를 확정하지 않습니다. 재인용은 독립 근거로 중복 계산하지 않습니다.",
-      "next_variables": [
-        "KOSPI",
-        "NASDAQ",
-        "외국인 수급",
-        "기관 수급"
-      ],
-      "history": [
-        {
-          "at": "2026-12-11T19:33:11+09:00",
-          "state": "NEW",
-          "reason": "독립 출처/기사 수와 현재 수집 결과를 직전 관측과 비교한 상태 변화입니다."
-        },
-        {
-          "at": "2026-12-12T12:44:03+09:00",
-          "state": "RESOLVED",
-          "reason": "현재 수집 창에서 새 독립 근거가 추가되지 않아 상태를 낮췄습니다. 사건 자체의 소멸을 단정하는 의미는 아닙니다."
-        }
-      ],
-      "market_bias": "UNDETERMINED",
-      "impact_channels": [
-        "growth_beta",
-        "semiconductor"
-      ],
-      "related_sectors": [
-        "반도체"
-      ],
-      "related_countries": [],
-      "related_markets": [
-        "KOSPI",
-        "NASDAQ"
-      ],
-      "related_stocks": [],
-      "topic": "반도체",
-      "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
-      "articles": [
-        {
-          "id": "NEWS-0f1825f66294a49e",
-          "headline": "엔비디아 AI칩 판매 대신 임대…공급망 대격변",
-          "title": "엔비디아 AI칩 판매 대신 임대…공급망 대격변 - 엠에스투데이",
-          "published_at": "2026-12-11T06:31:14Z",
-          "observed_at": "2026-12-11T10:32:59.934264Z",
-          "retrieved_at": "2026-12-11T10:32:59.934264Z",
-          "source": "엠에스투데이",
-          "publisher": "엠에스투데이",
-          "source_type": "SECONDARY",
-          "source_id": "google-news-rss",
-          "source_kind": "secondary_aggregator",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5zVFU1cVJ6RHNhRzdlb0FBNTlHYXkyRzlieDRmNU1DSzBiUko0MElmZDdsYmVlbGNGV0FYMW1IRkk4aW54c3MtLTVJeTNTWVZSMjNVLU11RTdaWEllNmdNVk5OczBDY1VZbWE1cDh3VEfSAXBBVV95cUxOc1RVNXFSekRzYUc3ZW9BQTU5R2F5Mkc5Yng0ZjVNQ0swYlJKNDBJZmQ3bGJlZWxjRldBWDFtSEZJOGlueHNzLS01SXkzU1lWUjIzVS1NdUU3WlhJZTZnTVZOTnMwQ2NVWW1hNXA4d1RH?oc=5",
-          "query": "삼성전자 SK하이닉스 반도체 HBM AI",
-          "cluster_id": "GN-5ed6f23bdf294f17",
-          "official_source_available": false,
-          "market_bias": "UNDETERMINED",
-          "impact_channels": [
-            "growth_beta",
-            "semiconductor"
-          ],
-          "related_sectors": [
-            "반도체"
-          ],
-          "related_countries": [],
-          "related_markets": [
-            "KOSPI",
-            "NASDAQ"
-          ],
-          "related_stocks": [],
-          "topic": "반도체",
-          "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
-          "promotion_score": 0,
-          "content_quality": "EDITORIAL_OR_FACTUAL",
-          "is_promotional": false,
-          "is_low_information": false,
-          "filter_from_market_feed": false,
-          "market_fact_signal": false
-        }
-      ],
-      "ai_analysis": {},
-      "last_updated_at": "2026-12-12T12:44:03+09:00",
-      "merged_prior_issue_ids": [
-        "GN-3e245c9e2ad5a9cb"
-      ],
-      "importance_score": 11.5,
-      "importance_components": {
-        "independent_source_component": 1,
-        "article_component": 1,
-        "channel_component": 2,
-        "official_source_component": 0,
-        "recency_component": 2,
-        "market_reaction_component": "PENDING"
-      },
-      "market_reaction": {
-        "evidence_state": "PENDING",
-        "event_at": "2026-12-11T06:31:14+00:00",
-        "reason": "이슈 전후 90분/2시간 범위의 10분 시장 스냅샷이 아직 충분하지 않습니다."
-      }
-    },
-    {
-      "issue_id": "GN-dc0f353eff2c1083",
-      "fingerprint": "ISSUE-FP-dc0f353eff2c1083",
-      "event_core_tokens": [
-        "152억달러",
-        "내렸다",
-        "수출",
-        "순유출에도",
-        "외국인",
-        "증가로",
-        "환율"
-      ],
-      "headline": "외국인 152억달러 순유출에도…수출 증가로 환율 내렸다",
-      "first_seen_at": "2026-12-11T04:45:00Z",
-      "latest_at": "2026-12-11T04:45:00Z",
-      "article_count": 1,
-      "publisher_count": 1,
-      "independent_source_count": 1,
-      "independent_publishers": 1,
-      "reprint_count": 0,
-      "quality_filtered_count": 0,
-      "publishers": [
-        "뉴스투데이"
-      ],
-      "official_source_available": false,
-      "state": "RESOLVED",
-      "why_important": "원·달러 변화는 외국인 수급과 수입비용에 연결될 수 있어 지수·선물과 동행 여부를 확인해야 합니다.",
-      "counterpoint": "기사 수와 동시 가격 움직임만으로 인과를 확정하지 않습니다. 재인용은 독립 근거로 중복 계산하지 않습니다.",
-      "next_variables": [
-        "KOSPI",
-        "USD/KRW",
-        "외국인 수급",
-        "기관 수급"
-      ],
-      "history": [
-        {
-          "at": "2026-12-11T19:33:11+09:00",
-          "state": "NEW",
-          "reason": "독립 출처/기사 수와 현재 수집 결과를 직전 관측과 비교한 상태 변화입니다."
-        },
-        {
-          "at": "2026-12-12T12:44:03+09:00",
-          "state": "RESOLVED",
-          "reason": "현재 수집 창에서 새 독립 근거가 추가되지 않아 상태를 낮췄습니다. 사건 자체의 소멸을 단정하는 의미는 아닙니다."
-        }
-      ],
-      "market_bias": "UNDETERMINED",
-      "impact_channels": [
-        "foreign_flow",
-        "fx"
-      ],
-      "related_sectors": [],
-      "related_countries": [
-        "KR",
-        "US"
-      ],
-      "related_markets": [
-        "KOSPI",
-        "USD/KRW"
-      ],
-      "related_stocks": [],
-      "topic": "환율",
-      "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
-      "articles": [
-        {
-          "id": "NEWS-75d56be67a7d7e99",
-          "headline": "외국인 152억달러 순유출에도…수출 증가로 환율 내렸다",
-          "title": "외국인 152억달러 순유출에도…수출 증가로 환율 내렸다 - 뉴스투데이",
-          "published_at": "2026-12-11T04:45:00Z",
-          "observed_at": "2026-12-11T10:33:00.308801Z",
-          "retrieved_at": "2026-12-11T10:33:00.308801Z",
-          "source": "뉴스투데이",
-          "publisher": "뉴스투데이",
-          "source_type": "SECONDARY",
-          "source_id": "google-news-rss",
-          "source_kind": "secondary_aggregator",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE54aGhZZlRHMzFhYjAyanVtazlsenFWelpieU15ZWc5R09Na3lpbWxiY2h3RzBWN3VPTDlOTl8tNjF4SW1XWHFBNmt3UVFESEJFMmhHTGwzb250R2ExWXc?oc=5",
-          "query": "연준 Fed 미국 국채 금리 달러 환율",
-          "cluster_id": "GN-dc0f353eff2c1083",
-          "official_source_available": false,
-          "market_bias": "UNDETERMINED",
-          "impact_channels": [
-            "foreign_flow",
-            "fx"
-          ],
-          "related_sectors": [],
-          "related_countries": [
-            "KR",
-            "US"
-          ],
-          "related_markets": [
-            "KOSPI",
-            "USD/KRW"
-          ],
-          "related_stocks": [],
-          "topic": "환율",
-          "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
-          "promotion_score": 0,
-          "content_quality": "EDITORIAL_OR_FACTUAL",
-          "is_promotional": false,
-          "is_low_information": false,
-          "filter_from_market_feed": false,
-          "market_fact_signal": false
-        }
-      ],
-      "ai_analysis": {},
-      "last_updated_at": "2026-12-12T12:44:03+09:00",
-      "importance_score": 11.5,
-      "importance_components": {
-        "independent_source_component": 1,
-        "article_component": 1,
-        "channel_component": 2,
-        "official_source_component": 0,
-        "recency_component": 2,
-        "market_reaction_component": "PENDING"
-      },
-      "market_reaction": {
-        "evidence_state": "PENDING",
-        "event_at": "2026-12-11T04:45:00+00:00",
-        "reason": "이슈 전후 90분/2시간 범위의 10분 시장 스냅샷이 아직 충분하지 않습니다."
-      }
-    },
-    {
-      "issue_id": "GN-1fbc5a9bcae1bc99",
-      "fingerprint": "ISSUE-FP-1fbc5a9bcae1bc99",
-      "event_core_tokens": [
-        "1000억",
-        "1조",
-        "부담",
-        "인보사에",
-        "재무",
-        "커지는",
-        "코오롱"
-      ],
-      "headline": "빚 1.1조 코오롱, 인보사에 또 1000억…커지는 재무 부담",
-      "first_seen_at": "2026-12-11T09:26:12Z",
-      "latest_at": "2026-12-11T09:26:12Z",
-      "article_count": 1,
-      "publisher_count": 1,
-      "independent_source_count": 1,
-      "independent_publishers": 1,
-      "reprint_count": 0,
-      "quality_filtered_count": 0,
-      "publishers": [
-        "데일리팜"
+        "글로벌에픽",
+        "서울경제",
+        "투데이신문"
       ],
       "official_source_available": false,
       "state": "RESOLVED",
@@ -3437,12 +2543,12 @@
       ],
       "history": [
         {
-          "at": "2026-12-11T19:33:11+09:00",
+          "at": "2026-12-12T12:44:03+09:00",
           "state": "NEW",
           "reason": "독립 출처/기사 수와 현재 수집 결과를 직전 관측과 비교한 상태 변화입니다."
         },
         {
-          "at": "2026-12-12T12:44:03+09:00",
+          "at": "2026-12-13T04:00:32+09:00",
           "state": "RESOLVED",
           "reason": "현재 수집 창에서 새 독립 근거가 추가되지 않아 상태를 낮췄습니다. 사건 자체의 소멸을 단정하는 의미는 아닙니다."
         }
@@ -3457,20 +2563,20 @@
       "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
       "articles": [
         {
-          "id": "NEWS-134407bd94102ae4",
-          "headline": "빚 1.1조 코오롱, 인보사에 또 1000억…커지는 재무 부담",
-          "title": "빚 1.1조 코오롱, 인보사에 또 1000억…커지는 재무 부담 - 데일리팜",
-          "published_at": "2026-12-11T09:26:12Z",
-          "observed_at": "2026-12-11T10:33:00.013405Z",
-          "retrieved_at": "2026-12-11T10:33:00.013405Z",
-          "source": "데일리팜",
-          "publisher": "데일리팜",
+          "id": "NEWS-7b215da08207d90a",
+          "headline": "카디프 품는 한투, 갈림길 선 KDB생명…생보사 M&A 새 국면",
+          "title": "카디프 품는 한투, 갈림길 선 KDB생명…생보사 M&A 새 국면 - 투데이신문",
+          "published_at": "2026-12-12T00:15:45Z",
+          "observed_at": "2026-12-12T03:43:50.467702Z",
+          "retrieved_at": "2026-12-12T03:43:50.467702Z",
+          "source": "투데이신문",
+          "publisher": "투데이신문",
           "source_type": "SECONDARY",
           "source_id": "google-news-rss",
           "source_kind": "secondary_aggregator",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fWGRkeFpJLWQxRlRycVhLaDNUd2dIQnMybkM2dnJ4b25TSG1WY2xWQ094T1BKdzVpd19pRFpkcmJYYlRRWU5wVEVoXy00WDVxX2tZVFJ3?oc=5",
-          "query": "바이오 제약 임상 허가 한국 증시",
-          "cluster_id": "GN-1fbc5a9bcae1bc99",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52Tld0SDktQVRzSGtDV1Facl9FcXFTRHFkUDhPVW5HdW1PS0llLVVDNGpzbjFmYURSVnplLU1DczczX3RIbXV0VDdCc2tFZ0FzQkJFUXF0UGUyZFhGc2RwYTB4X2FBVVdoSlpz0gFvQVVfeXFMTnc1VElocGRvTFFaN1lta1lWS1llTnBhVENVNkdnNHhyeU5ocWZrM0ZaYk9qYU03QWtfZzVlcnhzd0FMUzRUOHo4eDExdUw0bzBCQ0dFdHVhU3l4VVBlaktNWDZrWS1kMm9PckdaLUJr?oc=5",
+          "query": "금융 은행 증권 보험 정책 한국",
+          "cluster_id": "GN-fc56deddcf0cd580",
           "official_source_available": false,
           "market_bias": "UNDETERMINED",
           "impact_channels": [],
@@ -3485,97 +2591,23 @@
           "is_promotional": false,
           "is_low_information": false,
           "filter_from_market_feed": false,
-          "market_fact_signal": false
-        }
-      ],
-      "ai_analysis": {},
-      "last_updated_at": "2026-12-12T12:44:03+09:00",
-      "importance_score": 7.5,
-      "importance_components": {
-        "independent_source_component": 1,
-        "article_component": 1,
-        "channel_component": 0,
-        "official_source_component": 0,
-        "recency_component": 2,
-        "market_reaction_component": "PENDING"
-      },
-      "market_reaction": {
-        "evidence_state": "PENDING",
-        "event_at": "2026-12-11T09:26:12+00:00",
-        "reason": "이슈 전후 90분/2시간 범위의 10분 시장 스냅샷이 아직 충분하지 않습니다."
-      }
-    },
-    {
-      "issue_id": "GN-406bf7a4f29f580b",
-      "fingerprint": "ISSUE-FP-406bf7a4f29f580b",
-      "event_core_tokens": [
-        "20",
-        "36",
-        "공급에",
-        "로봇",
-        "사이드카",
-        "성공한",
-        "섹터",
-        "양산",
-        "주도주",
-        "치솟은"
-      ],
-      "headline": "\"코스피 5.36% 폭락하고 사이드카 터진 날, 홀로 20% 치솟은 섹터\" 미국 휴머노이드 양산 공급에 성공한 로봇 주도주",
-      "first_seen_at": "2026-12-11T08:25:00Z",
-      "latest_at": "2026-12-11T08:25:00Z",
-      "article_count": 1,
-      "publisher_count": 1,
-      "independent_source_count": 1,
-      "independent_publishers": 1,
-      "reprint_count": 0,
-      "quality_filtered_count": 0,
-      "publishers": [
-        "네이버 프리미엄콘텐츠"
-      ],
-      "official_source_available": false,
-      "state": "RESOLVED",
-      "why_important": "시장 영향 가능성이 있는 뉴스이므로 관련 지수·섹터·수급이 실제로 반응하는지 확인할 필요가 있습니다.",
-      "counterpoint": "기사 수와 동시 가격 움직임만으로 인과를 확정하지 않습니다. 재인용은 독립 근거로 중복 계산하지 않습니다.",
-      "next_variables": [
-        "외국인 수급",
-        "기관 수급"
-      ],
-      "history": [
-        {
-          "at": "2026-12-11T19:33:11+09:00",
-          "state": "NEW",
-          "reason": "독립 출처/기사 수와 현재 수집 결과를 직전 관측과 비교한 상태 변화입니다."
+          "market_fact_signal": true
         },
         {
-          "at": "2026-12-12T12:44:03+09:00",
-          "state": "RESOLVED",
-          "reason": "현재 수집 창에서 새 독립 근거가 추가되지 않아 상태를 낮췄습니다. 사건 자체의 소멸을 단정하는 의미는 아닙니다."
-        }
-      ],
-      "market_bias": "UNDETERMINED",
-      "impact_channels": [],
-      "related_sectors": [],
-      "related_countries": [],
-      "related_markets": [],
-      "related_stocks": [],
-      "topic": "시장일반",
-      "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
-      "articles": [
-        {
-          "id": "NEWS-3b597715dbea13ca",
-          "headline": "\"코스피 5.36% 폭락하고 사이드카 터진 날, 홀로 20% 치솟은 섹터\" 미국 휴머노이드 양산 공급에 성공한 로봇 주도주",
-          "title": "\"코스피 5.36% 폭락하고 사이드카 터진 날, 홀로 20% 치솟은 섹터\" 미국 휴머노이드 양산 공급에 성공한 로봇 주도주 - 네이버 프리미엄콘텐츠",
-          "published_at": "2026-12-11T08:25:00Z",
-          "observed_at": "2026-12-11T10:32:59.871954Z",
-          "retrieved_at": "2026-12-11T10:32:59.871954Z",
-          "source": "네이버 프리미엄콘텐츠",
-          "publisher": "네이버 프리미엄콘텐츠",
+          "id": "NEWS-767b654baab0d258",
+          "headline": "‘실리’ 택한 한투, KDB생명 대신 카디프생명 품는다",
+          "title": "‘실리’ 택한 한투, KDB생명 대신 카디프생명 품는다 - 서울경제",
+          "published_at": "2026-12-11T05:58:39Z",
+          "observed_at": "2026-12-12T03:43:50.467702Z",
+          "retrieved_at": "2026-12-12T03:43:50.467702Z",
+          "source": "서울경제",
+          "publisher": "서울경제",
           "source_type": "SECONDARY",
           "source_id": "google-news-rss",
           "source_kind": "secondary_aggregator",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYmxpMkdmWnRIb0F0X3lXRnhSWXY1WVFQdVNkUDN6S2xTUnEzY2VUbW8zaFNGTUdERnQwOGxQaEROdUZ1Ym1ySnZid3Z6NjhwZzhPYThjcGNnTkp6cnhJMFhoYzhwSG5kNUstX3NlaFE1ZTZzVDliXzhEaDJqRUZidXQ2QmxvMFVtREE?oc=5",
-          "query": "한국 증시 코스피 코스닥 외국인 기관 수급",
-          "cluster_id": "GN-406bf7a4f29f580b",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81VXNiMjY3MXdya3BYWFpNNU9VaWphaldlRXdURXhoY0hYbXFnWFQyNlVPVDdTbDVkZEdZbmZ5WEVTUzZTdXlOZUVaWXVTeUdyVUHSAVNBVV95cUxOSmZURURuZVdIZFFOenh4ZWs1bnNBZHRMMW4yQ1lmXzg3US12aW5yc1ZqSG0zWVF2c3B1aDlOZDFacUZIUl9QOXJkSFBaaFc1b0hvbw?oc=5",
+          "query": "금융 은행 증권 보험 정책 한국",
+          "cluster_id": "GN-fc56deddcf0cd580",
           "official_source_available": false,
           "market_bias": "UNDETERMINED",
           "impact_channels": [],
@@ -3591,14 +2623,45 @@
           "is_low_information": false,
           "filter_from_market_feed": false,
           "market_fact_signal": false
+        },
+        {
+          "id": "NEWS-239826d97f98d759",
+          "headline": "\"KDB생명 접고 카디프 품었다\"…한국투자금융, 생보업 진출",
+          "title": "\"KDB생명 접고 카디프 품었다\"…한국투자금융, 생보업 진출 - 글로벌에픽",
+          "published_at": "2026-12-11T05:54:00Z",
+          "observed_at": "2026-12-12T03:43:50.467702Z",
+          "retrieved_at": "2026-12-12T03:43:50.467702Z",
+          "source": "글로벌에픽",
+          "publisher": "글로벌에픽",
+          "source_type": "SECONDARY",
+          "source_id": "google-news-rss",
+          "source_kind": "secondary_aggregator",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5GdWZOdERRaHlzRTZDZnprTG53cTNRTDNqVVdUM0pwVS10VHBrcndFWVFtZW1ZU1ZBc1M1c0c0RUt4NS00X2pXeFAzMnlwMFR0TThIaGFsbTYzYUdFRHdsR25rRmctaVEtaTcyc19TbEJEdlV4MW1KMFZ4TQ?oc=5",
+          "query": "금융 은행 증권 보험 정책 한국",
+          "cluster_id": "GN-fc56deddcf0cd580",
+          "official_source_available": false,
+          "market_bias": "UNDETERMINED",
+          "impact_channels": [],
+          "related_sectors": [],
+          "related_countries": [],
+          "related_markets": [],
+          "related_stocks": [],
+          "topic": "시장일반",
+          "reason": "방향성은 제목 키워드만으로 확정하지 않고 가격·수급 반응과 공식자료로 추가 검증합니다.",
+          "promotion_score": 0,
+          "content_quality": "EDITORIAL_OR_FACTUAL",
+          "is_promotional": false,
+          "is_low_information": false,
+          "filter_from_market_feed": false,
+          "market_fact_signal": true
         }
       ],
       "ai_analysis": {},
-      "last_updated_at": "2026-12-12T12:44:03+09:00",
-      "importance_score": 7.5,
+      "last_updated_at": "2026-12-13T04:00:32+09:00",
+      "importance_score": 10.5,
       "importance_components": {
         "independent_source_component": 1,
-        "article_component": 1,
+        "article_component": 3,
         "channel_component": 0,
         "official_source_component": 0,
         "recency_component": 2,
@@ -3606,7 +2669,7 @@
       },
       "market_reaction": {
         "evidence_state": "PENDING",
-        "event_at": "2026-12-11T08:25:00+00:00",
+        "event_at": "2026-12-11T05:54:00+00:00",
         "reason": "이슈 전후 90분/2시간 범위의 10분 시장 스냅샷이 아직 충분하지 않습니다."
       }
     }
