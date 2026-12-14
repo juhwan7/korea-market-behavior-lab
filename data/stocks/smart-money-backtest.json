@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-14T08:41:21+09:00",
+  "generated_at": "2026-12-14T20:01:29+09:00",
   "model_status": "SHADOW",
   "validation": {
     "evidence_state": "ESTIMATED",
-    "sample_count": 276,
-    "gross_success_rate": 0.471,
-    "net_success_rate": 0.4529,
-    "avg_gross_directional_return_pct": 0.5779,
-    "avg_net_after_cost_pct": 0.2279,
-    "avg_mfe_pct": 13.1186,
-    "avg_mae_pct": -10.2084,
+    "sample_count": 280,
+    "gross_success_rate": 0.4679,
+    "net_success_rate": 0.45,
+    "avg_gross_directional_return_pct": 0.5761,
+    "avg_net_after_cost_pct": 0.2261,
+    "avg_mfe_pct": 13.2007,
+    "avg_mae_pct": -10.3184,
     "cost_assumption": {
       "evidence_state": "ASSUMPTION",
       "fees_bps": 15.0,
@@ -1276,7 +1276,7 @@
       "benchmark": "KOSPI",
       "backtest": {
         "evidence_state": "ESTIMATED",
-        "sample_count": 23,
+        "sample_count": 24,
         "forward_days": 5,
         "cost_assumption": {
           "evidence_state": "ASSUMPTION",
@@ -1285,13 +1285,13 @@
           "round_trip_total_bps": 35.0
         },
         "overall": {
-          "sample_count": 23,
-          "gross_success_rate": 0.4348,
-          "net_success_rate": 0.3913,
-          "avg_gross_directional_return_pct": -0.566,
-          "avg_net_after_cost_pct": -0.916,
-          "avg_mfe_pct": 7.048,
-          "avg_mae_pct": -7.237,
+          "sample_count": 24,
+          "gross_success_rate": 0.4167,
+          "net_success_rate": 0.375,
+          "avg_gross_directional_return_pct": -0.769,
+          "avg_net_after_cost_pct": -1.119,
+          "avg_mfe_pct": 7.091,
+          "avg_mae_pct": -7.354,
           "worst_mae_pct": -18.048
         },
         "by_state": {
@@ -1316,13 +1316,13 @@
             "worst_mae_pct": -15.589
           },
           "DISTRIBUTION_RISK": {
-            "sample_count": 6,
-            "gross_success_rate": 0.3333,
-            "net_success_rate": 0.3333,
-            "avg_gross_directional_return_pct": -4.218,
-            "avg_net_after_cost_pct": -4.568,
-            "avg_mfe_pct": 5.92,
-            "avg_mae_pct": -9.02,
+            "sample_count": 7,
+            "gross_success_rate": 0.2857,
+            "net_success_rate": 0.2857,
+            "avg_gross_directional_return_pct": -4.393,
+            "avg_net_after_cost_pct": -4.743,
+            "avg_mfe_pct": 6.231,
+            "avg_mae_pct": -9.168,
             "worst_mae_pct": -18.048
           }
         },
@@ -1338,14 +1338,14 @@
             "worst_mae_pct": -15.589
           },
           "SIDEWAYS": {
-            "sample_count": 4,
-            "gross_success_rate": 0.75,
-            "net_success_rate": 0.5,
-            "avg_gross_directional_return_pct": 4.744,
-            "avg_net_after_cost_pct": 4.394,
-            "avg_mfe_pct": 10.124,
-            "avg_mae_pct": -3.078,
-            "worst_mae_pct": -5.96
+            "sample_count": 5,
+            "gross_success_rate": 0.6,
+            "net_success_rate": 0.4,
+            "avg_gross_directional_return_pct": 2.706,
+            "avg_net_after_cost_pct": 2.356,
+            "avg_mfe_pct": 9.718,
+            "avg_mae_pct": -4.473,
+            "worst_mae_pct": -10.052
           },
           "DOWN": {
             "sample_count": 13,
@@ -1657,6 +1657,19 @@
             "mae_pct": -5.307,
             "gross_success": true,
             "net_success": true
+          },
+          {
+            "date": "2026-12-07",
+            "state": "DISTRIBUTION_RISK",
+            "direction": "BEARISH",
+            "regime": "SIDEWAYS",
+            "forward_days": 5,
+            "gross_directional_return_pct": -5.447,
+            "net_after_cost_pct": -5.797,
+            "mfe_pct": 8.095,
+            "mae_pct": -10.052,
+            "gross_success": false,
+            "net_success": false
           }
         ],
         "method_note": "각 과거 시점에서 당시까지의 데이터만 사용해 상태를 재계산한 walk-forward 검증입니다. 성공률은 과거 방향 일치율이며 미래 확률이 아닙니다."
@@ -1668,7 +1681,7 @@
       "benchmark": "KOSPI",
       "backtest": {
         "evidence_state": "ESTIMATED",
-        "sample_count": 20,
+        "sample_count": 21,
         "forward_days": 5,
         "cost_assumption": {
           "evidence_state": "ASSUMPTION",
@@ -1677,13 +1690,13 @@
           "round_trip_total_bps": 35.0
         },
         "overall": {
-          "sample_count": 20,
-          "gross_success_rate": 0.5,
-          "net_success_rate": 0.4,
-          "avg_gross_directional_return_pct": 2.713,
-          "avg_net_after_cost_pct": 2.363,
-          "avg_mfe_pct": 9.291,
-          "avg_mae_pct": -6.466,
+          "sample_count": 21,
+          "gross_success_rate": 0.5238,
+          "net_success_rate": 0.4286,
+          "avg_gross_directional_return_pct": 2.726,
+          "avg_net_after_cost_pct": 2.376,
+          "avg_mfe_pct": 9.429,
+          "avg_mae_pct": -6.578,
           "worst_mae_pct": -13.376
         },
         "by_state": {
@@ -1698,13 +1711,13 @@
             "worst_mae_pct": -11.902
           },
           "BREAKOUT_WITH_DEMAND": {
-            "sample_count": 1,
-            "gross_success_rate": 0.0,
-            "net_success_rate": 0.0,
-            "avg_gross_directional_return_pct": -12.314,
-            "avg_net_after_cost_pct": -12.664,
-            "avg_mfe_pct": 2.972,
-            "avg_mae_pct": -13.376,
+            "sample_count": 2,
+            "gross_success_rate": 0.5,
+            "net_success_rate": 0.5,
+            "avg_gross_directional_return_pct": -4.656,
+            "avg_net_after_cost_pct": -5.006,
+            "avg_mfe_pct": 7.583,
+            "avg_mae_pct": -11.097,
             "worst_mae_pct": -13.376
           },
           "DISTRIBUTION_RISK": {
@@ -1730,14 +1743,14 @@
             "worst_mae_pct": -13.376
           },
           "SIDEWAYS": {
-            "sample_count": 2,
+            "sample_count": 3,
             "gross_success_rate": 1.0,
             "net_success_rate": 1.0,
-            "avg_gross_directional_return_pct": 14.683,
-            "avg_net_after_cost_pct": 14.333,
-            "avg_mfe_pct": 18.192,
-            "avg_mae_pct": -5.253,
-            "worst_mae_pct": -7.522
+            "avg_gross_directional_return_pct": 10.789,
+            "avg_net_after_cost_pct": 10.439,
+            "avg_mfe_pct": 16.193,
+            "avg_mae_pct": -6.442,
+            "worst_mae_pct": -8.818
           },
           "DOWN": {
             "sample_count": 14,
@@ -2010,6 +2023,19 @@
             "mae_pct": 0.858,
             "gross_success": true,
             "net_success": true
+          },
+          {
+            "date": "2026-12-07",
+            "state": "BREAKOUT_WITH_DEMAND",
+            "direction": "BULLISH",
+            "regime": "SIDEWAYS",
+            "forward_days": 5,
+            "gross_directional_return_pct": 3.002,
+            "net_after_cost_pct": 2.652,
+            "mfe_pct": 12.195,
+            "mae_pct": -8.818,
+            "gross_success": true,
+            "net_success": true
           }
         ],
         "method_note": "각 과거 시점에서 당시까지의 데이터만 사용해 상태를 재계산한 walk-forward 검증입니다. 성공률은 과거 방향 일치율이며 미래 확률이 아닙니다."
@@ -2033,10 +2059,10 @@
           "sample_count": 36,
           "gross_success_rate": 0.4167,
           "net_success_rate": 0.4167,
-          "avg_gross_directional_return_pct": -0.913,
-          "avg_net_after_cost_pct": -1.263,
-          "avg_mfe_pct": 18.465,
-          "avg_mae_pct": -15.064,
+          "avg_gross_directional_return_pct": -1.07,
+          "avg_net_after_cost_pct": -1.42,
+          "avg_mfe_pct": 18.356,
+          "avg_mae_pct": -15.426,
           "worst_mae_pct": -42.667
         },
         "by_state": {
@@ -2051,35 +2077,35 @@
             "worst_mae_pct": -9.182
           },
           "BREAKOUT_WITH_DEMAND": {
-            "sample_count": 16,
-            "gross_success_rate": 0.5,
-            "net_success_rate": 0.5,
-            "avg_gross_directional_return_pct": 8.982,
-            "avg_net_after_cost_pct": 8.632,
-            "avg_mfe_pct": 26.713,
-            "avg_mae_pct": -11.444,
+            "sample_count": 17,
+            "gross_success_rate": 0.5294,
+            "net_success_rate": 0.5294,
+            "avg_gross_directional_return_pct": 8.745,
+            "avg_net_after_cost_pct": 8.395,
+            "avg_mfe_pct": 25.724,
+            "avg_mae_pct": -11.778,
             "worst_mae_pct": -29.452
           },
           "DISTRIBUTION_RISK": {
-            "sample_count": 17,
-            "gross_success_rate": 0.2941,
-            "net_success_rate": 0.2941,
-            "avg_gross_directional_return_pct": -12.72,
-            "avg_net_after_cost_pct": -13.07,
-            "avg_mfe_pct": 7.17,
-            "avg_mae_pct": -20.259,
+            "sample_count": 16,
+            "gross_success_rate": 0.25,
+            "net_success_rate": 0.25,
+            "avg_gross_directional_return_pct": -14.178,
+            "avg_net_after_cost_pct": -14.528,
+            "avg_mfe_pct": 6.755,
+            "avg_mae_pct": -21.269,
             "worst_mae_pct": -42.667
           }
         },
         "by_regime": {
           "UP": {
-            "sample_count": 8,
-            "gross_success_rate": 0.75,
-            "net_success_rate": 0.75,
-            "avg_gross_directional_return_pct": 21.781,
-            "avg_net_after_cost_pct": 21.431,
-            "avg_mfe_pct": 32.873,
-            "avg_mae_pct": -8.447,
+            "sample_count": 7,
+            "gross_success_rate": 0.7143,
+            "net_success_rate": 0.7143,
+            "avg_gross_directional_return_pct": 23.376,
+            "avg_net_after_cost_pct": 23.026,
+            "avg_mfe_pct": 35.594,
+            "avg_mae_pct": -9.069,
             "worst_mae_pct": -31.275
           },
           "SIDEWAYS": {
@@ -2093,30 +2119,17 @@
             "worst_mae_pct": -42.667
           },
           "DOWN": {
-            "sample_count": 16,
-            "gross_success_rate": 0.25,
-            "net_success_rate": 0.25,
-            "avg_gross_directional_return_pct": -11.857,
-            "avg_net_after_cost_pct": -12.207,
-            "avg_mfe_pct": 12.296,
-            "avg_mae_pct": -20.038,
+            "sample_count": 17,
+            "gross_success_rate": 0.2941,
+            "net_success_rate": 0.2941,
+            "avg_gross_directional_return_pct": -10.868,
+            "avg_net_after_cost_pct": -11.218,
+            "avg_mfe_pct": 12.155,
+            "avg_mae_pct": -19.866,
             "worst_mae_pct": -37.516
           }
         },
         "events": [
-          {
-            "date": "2026-08-31",
-            "state": "DISTRIBUTION_RISK",
-            "direction": "BEARISH",
-            "regime": "UP",
-            "forward_days": 5,
-            "gross_directional_return_pct": 10.616,
-            "net_after_cost_pct": 10.266,
-            "mfe_pct": 13.823,
-            "mae_pct": -4.091,
-            "gross_success": true,
-            "net_success": true
-          },
           {
             "date": "2026-09-01",
             "state": "DISTRIBUTION_RISK",
@@ -2571,6 +2584,19 @@
             "mae_pct": 2.372,
             "gross_success": true,
             "net_success": true
+          },
+          {
+            "date": "2026-12-07",
+            "state": "BREAKOUT_WITH_DEMAND",
+            "direction": "BULLISH",
+            "regime": "DOWN",
+            "forward_days": 5,
+            "gross_directional_return_pct": 4.95,
+            "net_after_cost_pct": 4.6,
+            "mfe_pct": 9.901,
+            "mae_pct": -17.115,
+            "gross_success": true,
+            "net_success": true
           }
         ],
         "method_note": "각 과거 시점에서 당시까지의 데이터만 사용해 상태를 재계산한 walk-forward 검증입니다. 성공률은 과거 방향 일치율이며 미래 확률이 아닙니다."
@@ -2582,7 +2608,7 @@
       "benchmark": "KOSDAQ",
       "backtest": {
         "evidence_state": "ESTIMATED",
-        "sample_count": 30,
+        "sample_count": 31,
         "forward_days": 5,
         "cost_assumption": {
           "evidence_state": "ASSUMPTION",
@@ -2591,13 +2617,13 @@
           "round_trip_total_bps": 35.0
         },
         "overall": {
-          "sample_count": 30,
-          "gross_success_rate": 0.7,
-          "net_success_rate": 0.7,
-          "avg_gross_directional_return_pct": 11.069,
-          "avg_net_after_cost_pct": 10.719,
-          "avg_mfe_pct": 22.115,
-          "avg_mae_pct": -6.342,
+          "sample_count": 31,
+          "gross_success_rate": 0.6774,
+          "net_success_rate": 0.6774,
+          "avg_gross_directional_return_pct": 9.867,
+          "avg_net_after_cost_pct": 9.517,
+          "avg_mfe_pct": 21.527,
+          "avg_mae_pct": -7.028,
           "worst_mae_pct": -27.83
         },
         "by_state": {
@@ -2622,13 +2648,13 @@
             "worst_mae_pct": -14.838
           },
           "DISTRIBUTION_RISK": {
-            "sample_count": 8,
-            "gross_success_rate": 0.375,
-            "net_success_rate": 0.375,
-            "avg_gross_directional_return_pct": -0.212,
-            "avg_net_after_cost_pct": -0.562,
-            "avg_mfe_pct": 12.54,
-            "avg_mae_pct": -11.054,
+            "sample_count": 9,
+            "gross_success_rate": 0.3333,
+            "net_success_rate": 0.3333,
+            "avg_gross_directional_return_pct": -3.1,
+            "avg_net_after_cost_pct": -3.45,
+            "avg_mfe_pct": 11.579,
+            "avg_mae_pct": -12.892,
             "worst_mae_pct": -27.83
           }
         },
@@ -2654,14 +2680,14 @@
             "worst_mae_pct": -27.83
           },
           "DOWN": {
-            "sample_count": 6,
-            "gross_success_rate": 1.0,
-            "net_success_rate": 1.0,
-            "avg_gross_directional_return_pct": 17.202,
-            "avg_net_after_cost_pct": 16.852,
-            "avg_mfe_pct": 27.515,
-            "avg_mae_pct": -3.823,
-            "worst_mae_pct": -7.519
+            "sample_count": 7,
+            "gross_success_rate": 0.8571,
+            "net_success_rate": 0.8571,
+            "avg_gross_directional_return_pct": 11.001,
+            "avg_net_after_cost_pct": 10.651,
+            "avg_mfe_pct": 24.14,
+            "avg_mae_pct": -7.219,
+            "worst_mae_pct": -27.594
           }
         },
         "events": [
@@ -3054,6 +3080,19 @@
             "mae_pct": -27.83,
             "gross_success": false,
             "net_success": false
+          },
+          {
+            "date": "2026-12-07",
+            "state": "DISTRIBUTION_RISK",
+            "direction": "BEARISH",
+            "regime": "DOWN",
+            "forward_days": 5,
+            "gross_directional_return_pct": -26.202,
+            "net_after_cost_pct": -26.552,
+            "mfe_pct": 3.892,
+            "mae_pct": -27.594,
+            "gross_success": false,
+            "net_success": false
           }
         ],
         "method_note": "각 과거 시점에서 당시까지의 데이터만 사용해 상태를 재계산한 walk-forward 검증입니다. 성공률은 과거 방향 일치율이며 미래 확률이 아닙니다."
@@ -3288,12 +3327,12 @@
         },
         "overall": {
           "sample_count": 26,
-          "gross_success_rate": 0.5385,
-          "net_success_rate": 0.5385,
-          "avg_gross_directional_return_pct": 5.792,
-          "avg_net_after_cost_pct": 5.442,
-          "avg_mfe_pct": 18.203,
-          "avg_mae_pct": -10.342,
+          "gross_success_rate": 0.5,
+          "net_success_rate": 0.5,
+          "avg_gross_directional_return_pct": 5.708,
+          "avg_net_after_cost_pct": 5.358,
+          "avg_mfe_pct": 18.606,
+          "avg_mae_pct": -10.518,
           "worst_mae_pct": -26.381
         },
         "by_state": {
@@ -3308,35 +3347,35 @@
             "worst_mae_pct": 3.922
           },
           "BREAKOUT_WITH_DEMAND": {
-            "sample_count": 10,
-            "gross_success_rate": 0.5,
-            "net_success_rate": 0.5,
-            "avg_gross_directional_return_pct": 13.204,
-            "avg_net_after_cost_pct": 12.854,
-            "avg_mfe_pct": 28.565,
-            "avg_mae_pct": -10.853,
+            "sample_count": 11,
+            "gross_success_rate": 0.4545,
+            "net_success_rate": 0.4545,
+            "avg_gross_directional_return_pct": 11.865,
+            "avg_net_after_cost_pct": 11.515,
+            "avg_mfe_pct": 27.703,
+            "avg_mae_pct": -10.847,
             "worst_mae_pct": -24.704
           },
           "DISTRIBUTION_RISK": {
-            "sample_count": 15,
-            "gross_success_rate": 0.5333,
-            "net_success_rate": 0.5333,
-            "avg_gross_directional_return_pct": -1.43,
-            "avg_net_after_cost_pct": -1.78,
-            "avg_mfe_pct": 8.326,
-            "avg_mae_pct": -10.952,
+            "sample_count": 14,
+            "gross_success_rate": 0.5,
+            "net_success_rate": 0.5,
+            "avg_gross_directional_return_pct": -1.578,
+            "avg_net_after_cost_pct": -1.928,
+            "avg_mfe_pct": 8.306,
+            "avg_mae_pct": -11.29,
             "worst_mae_pct": -26.381
           }
         },
         "by_regime": {
           "UP": {
-            "sample_count": 16,
-            "gross_success_rate": 0.5625,
-            "net_success_rate": 0.5625,
-            "avg_gross_directional_return_pct": 7.72,
-            "avg_net_after_cost_pct": 7.37,
-            "avg_mfe_pct": 22.601,
-            "avg_mae_pct": -12.359,
+            "sample_count": 15,
+            "gross_success_rate": 0.5333,
+            "net_success_rate": 0.5333,
+            "avg_gross_directional_return_pct": 8.192,
+            "avg_net_after_cost_pct": 7.842,
+            "avg_mfe_pct": 23.534,
+            "avg_mae_pct": -12.768,
             "worst_mae_pct": -26.381
           },
           "SIDEWAYS": {
@@ -3350,30 +3389,17 @@
             "worst_mae_pct": -15.848
           },
           "DOWN": {
-            "sample_count": 4,
-            "gross_success_rate": 0.5,
-            "net_success_rate": 0.5,
-            "avg_gross_directional_return_pct": 4.95,
-            "avg_net_after_cost_pct": 4.6,
-            "avg_mfe_pct": 9.797,
-            "avg_mae_pct": -6.965,
-            "worst_mae_pct": -10.141
+            "sample_count": 5,
+            "gross_success_rate": 0.4,
+            "net_success_rate": 0.4,
+            "avg_gross_directional_return_pct": 3.655,
+            "avg_net_after_cost_pct": 3.305,
+            "avg_mfe_pct": 11.655,
+            "avg_mae_pct": -7.731,
+            "worst_mae_pct": -10.796
           }
         },
         "events": [
-          {
-            "date": "2026-08-31",
-            "state": "DISTRIBUTION_RISK",
-            "direction": "BEARISH",
-            "regime": "UP",
-            "forward_days": 5,
-            "gross_directional_return_pct": 0.647,
-            "net_after_cost_pct": 0.297,
-            "mfe_pct": 8.605,
-            "mae_pct": -6.225,
-            "gross_success": true,
-            "net_success": true
-          },
           {
             "date": "2026-09-01",
             "state": "DISTRIBUTION_RISK",
@@ -3698,6 +3724,19 @@
             "mae_pct": 4.762,
             "gross_success": true,
             "net_success": true
+          },
+          {
+            "date": "2026-12-07",
+            "state": "BREAKOUT_WITH_DEMAND",
+            "direction": "BULLISH",
+            "regime": "DOWN",
+            "forward_days": 5,
+            "gross_directional_return_pct": -1.527,
+            "net_after_cost_pct": -1.877,
+            "mfe_pct": 19.084,
+            "mae_pct": -10.796,
+            "gross_success": false,
+            "net_success": false
           }
         ],
         "method_note": "각 과거 시점에서 당시까지의 데이터만 사용해 상태를 재계산한 walk-forward 검증입니다. 성공률은 과거 방향 일치율이며 미래 확률이 아닙니다."
@@ -3709,7 +3748,7 @@
       "benchmark": "KOSDAQ",
       "backtest": {
         "evidence_state": "ESTIMATED",
-        "sample_count": 45,
+        "sample_count": 46,
         "forward_days": 5,
         "cost_assumption": {
           "evidence_state": "ASSUMPTION",
@@ -3718,13 +3757,13 @@
           "round_trip_total_bps": 35.0
         },
         "overall": {
-          "sample_count": 45,
-          "gross_success_rate": 0.5333,
-          "net_success_rate": 0.5333,
-          "avg_gross_directional_return_pct": -1.209,
-          "avg_net_after_cost_pct": -1.559,
-          "avg_mfe_pct": 14.134,
-          "avg_mae_pct": -11.737,
+          "sample_count": 46,
+          "gross_success_rate": 0.5435,
+          "net_success_rate": 0.5435,
+          "avg_gross_directional_return_pct": -0.35,
+          "avg_net_after_cost_pct": -0.7,
+          "avg_mfe_pct": 14.8,
+          "avg_mae_pct": -11.646,
           "worst_mae_pct": -40.188
         },
         "by_state": {
@@ -3739,13 +3778,13 @@
             "worst_mae_pct": -16.85
           },
           "BREAKOUT_WITH_DEMAND": {
-            "sample_count": 23,
-            "gross_success_rate": 0.7391,
-            "net_success_rate": 0.7391,
-            "avg_gross_directional_return_pct": 4.146,
-            "avg_net_after_cost_pct": 3.796,
-            "avg_mfe_pct": 17.838,
-            "avg_mae_pct": -8.309,
+            "sample_count": 24,
+            "gross_success_rate": 0.75,
+            "net_success_rate": 0.75,
+            "avg_gross_directional_return_pct": 5.569,
+            "avg_net_after_cost_pct": 5.219,
+            "avg_mfe_pct": 18.961,
+            "avg_mae_pct": -8.278,
             "worst_mae_pct": -26.424
           },
           "DISTRIBUTION_RISK": {
@@ -3781,13 +3820,13 @@
             "worst_mae_pct": -27.177
           },
           "DOWN": {
-            "sample_count": 18,
-            "gross_success_rate": 0.3889,
-            "net_success_rate": 0.3889,
-            "avg_gross_directional_return_pct": -6.866,
-            "avg_net_after_cost_pct": -7.216,
-            "avg_mfe_pct": 13.668,
-            "avg_mae_pct": -15.748,
+            "sample_count": 19,
+            "gross_success_rate": 0.4211,
+            "net_success_rate": 0.4211,
+            "avg_gross_directional_return_pct": -4.489,
+            "avg_net_after_cost_pct": -4.839,
+            "avg_mfe_pct": 15.305,
+            "avg_mae_pct": -15.318,
             "worst_mae_pct": -40.188
           }
         },
@@ -4376,6 +4415,19 @@
             "mae_pct": -27.177,
             "gross_success": false,
             "net_success": false
+          },
+          {
+            "date": "2026-12-07",
+            "state": "BREAKOUT_WITH_DEMAND",
+            "direction": "BULLISH",
+            "regime": "DOWN",
+            "forward_days": 5,
+            "gross_directional_return_pct": 38.298,
+            "net_after_cost_pct": 37.948,
+            "mfe_pct": 44.785,
+            "mae_pct": -7.577,
+            "gross_success": true,
+            "net_success": true
           }
         ],
         "method_note": "각 과거 시점에서 당시까지의 데이터만 사용해 상태를 재계산한 walk-forward 검증입니다. 성공률은 과거 방향 일치율이며 미래 확률이 아닙니다."
