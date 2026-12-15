@@ -1,126 +1,8 @@
 {
-  "generated_at": "2026-12-14T20:01:42+09:00",
+  "generated_at": "2026-12-15T17:33:13+09:00",
   "retention_days": 7,
-  "count": 13,
+  "count": 12,
   "snapshots": [
-    {
-      "at": "2026-12-08T00:46:06+09:00",
-      "indices": {
-        "KOSPI": {
-          "close": 5223.94,
-          "change_pct": -0.34,
-          "breadth": {},
-          "foreign_net_100m_krw": null
-        },
-        "KOSDAQ": {
-          "close": 707.27,
-          "change_pct": -0.58,
-          "breadth": {},
-          "foreign_net_100m_krw": null
-        },
-        "KPI200": {
-          "close": 807.24,
-          "change_pct": -0.67,
-          "breadth": {},
-          "foreign_net_100m_krw": null
-        }
-      },
-      "program_net_100m_krw": null,
-      "futures": {
-        "close": 806.8,
-        "change_pct": -0.8,
-        "basis": -0.44,
-        "foreign_net_100m_krw": 3219.0,
-        "source_kind": "secondary"
-      },
-      "global": {
-        "NASDAQ100_FUTURES": {
-          "price": 26590.0,
-          "change_pct": -3.0093014772934525
-        },
-        "SP500_FUTURES": {
-          "price": 7255.25,
-          "change_pct": -2.1511177045753396
-        },
-        "SOX": {
-          "price": 8990.169,
-          "change_pct": -4.752143036495446
-        },
-        "VIX": {
-          "price": 22.61,
-          "change_pct": 17.393561786085137
-        },
-        "USD_KRW": {
-          "price": 1313.42,
-          "change_pct": -0.797595129835794
-        },
-        "WTI": {
-          "price": 83.0,
-          "change_pct": -4.586734107368658
-        }
-      },
-      "market_strength": 52.3,
-      "turnover_advance_share": 0.4179
-    },
-    {
-      "at": "2026-12-08T13:42:49+09:00",
-      "indices": {
-        "KOSPI": {
-          "close": 5281.41,
-          "change_pct": 1.1,
-          "breadth": {},
-          "foreign_net_100m_krw": null
-        },
-        "KOSDAQ": {
-          "close": 718.6,
-          "change_pct": 1.6,
-          "breadth": {},
-          "foreign_net_100m_krw": null
-        },
-        "KPI200": {
-          "close": 814.85,
-          "change_pct": 0.94,
-          "breadth": {},
-          "foreign_net_100m_krw": null
-        }
-      },
-      "program_net_100m_krw": null,
-      "futures": {
-        "close": 809.95,
-        "change_pct": 0.39,
-        "basis": -4.9,
-        "foreign_net_100m_krw": 1960.0,
-        "source_kind": "secondary"
-      },
-      "global": {
-        "NASDAQ100_FUTURES": {
-          "price": 26629.25,
-          "change_pct": -2.86613167973737
-        },
-        "SP500_FUTURES": {
-          "price": 7247.5,
-          "change_pct": -2.2556390977443606
-        },
-        "SOX": {
-          "price": 8991.846,
-          "change_pct": -4.734375778045936
-        },
-        "VIX": {
-          "price": 23.26,
-          "change_pct": 20.768431983385252
-        },
-        "USD_KRW": {
-          "price": 1319.08,
-          "change_pct": -0.6327778949588763
-        },
-        "WTI": {
-          "price": 81.2,
-          "change_pct": -6.655937464076322
-        }
-      },
-      "market_strength": 77.0,
-      "turnover_advance_share": 0.7143
-    },
     {
       "at": "2026-12-09T01:00:27+09:00",
       "indices": {
@@ -768,6 +650,65 @@
         }
       },
       "market_strength": 89.5,
+      "turnover_advance_share": 0.8469
+    },
+    {
+      "at": "2026-12-15T17:33:13+09:00",
+      "indices": {
+        "KOSPI": {
+          "close": 5010.04,
+          "change_pct": -2.36,
+          "breadth": {},
+          "foreign_net_100m_krw": null
+        },
+        "KOSDAQ": {
+          "close": 740.52,
+          "change_pct": 0.86,
+          "breadth": {},
+          "foreign_net_100m_krw": null
+        },
+        "KPI200": {
+          "close": 765.87,
+          "change_pct": -2.49,
+          "breadth": {},
+          "foreign_net_100m_krw": null
+        }
+      },
+      "program_net_100m_krw": null,
+      "futures": {
+        "close": 760.2,
+        "change_pct": -2.43,
+        "basis": -5.67,
+        "foreign_net_100m_krw": -280.0,
+        "source_kind": "secondary"
+      },
+      "global": {
+        "NASDAQ100_FUTURES": {
+          "price": 26427.25,
+          "change_pct": 1.5846626945992697
+        },
+        "SP500_FUTURES": {
+          "price": 7097.5,
+          "change_pct": 0.6309371898482915
+        },
+        "SOX": {
+          "price": 8886.083,
+          "change_pct": -1.1762540522806744
+        },
+        "VIX": {
+          "price": 23.62,
+          "change_pct": 13.941148094548966
+        },
+        "USD_KRW": {
+          "price": 1336.18,
+          "change_pct": 1.4363147746079037
+        },
+        "WTI": {
+          "price": 77.62,
+          "change_pct": -5.237455744109379
+        }
+      },
+      "market_strength": 57.1,
       "turnover_advance_share": 0.8469
     }
   ]
