@@ -1,26 +1,20 @@
 {
-  "generated_at": "2026-12-24T06:40:41+09:00",
+  "generated_at": "2026-12-24T10:59:21+09:00",
   "KOSPI200_FUTURES": {
     "status": "CONNECTED_SECONDARY",
     "instrument": "KOSPI200 연결선물 (NAVER FUT)",
-    "close": 790.2,
-    "previous_close": 785.45,
-    "change": 4.75,
-    "change_pct": 0.6,
-    "as_of": "2026-12-23",
+    "close": 801.5,
+    "previous_close": 790.2,
+    "change": 11.3,
+    "change_pct": 1.43,
+    "as_of": "2026-12-24",
     "investor_flow_100m_krw": {
-      "individual": -4.0,
-      "foreign": -5017.0,
-      "institution": 4983.0
+      "individual": 1750.0,
+      "foreign": 770.0,
+      "institution": -2434.0
     },
-    "flow_as_of": "20261223",
+    "flow_as_of": "20261224",
     "history": [
-      {
-        "date": "2026-11-26",
-        "close": 726.75,
-        "change": 2.0,
-        "change_pct": 0.28
-      },
       {
         "date": "2026-11-27",
         "close": 757.15,
@@ -134,6 +128,12 @@
         "close": 790.2,
         "change": 4.75,
         "change_pct": 0.6
+      },
+      {
+        "date": "2026-12-24",
+        "close": 801.5,
+        "change": 11.3,
+        "change_pct": 1.43
       }
     ],
     "open_interest": null,
@@ -141,9 +141,9 @@
     "source_kind": "secondary",
     "source_url": "https://m.stock.naver.com/api/index/FUT/price",
     "note": "무료 공개 보조 데이터입니다. KRX 공식 데이터가 연결되면 공식값을 우선합니다.",
-    "spot_kpi200": 798.56,
-    "basis": -8.36,
-    "basis_pct": -1.047,
+    "spot_kpi200": 808.04,
+    "basis": -6.54,
+    "basis_pct": -0.809,
     "official_status": "USER_ACTION_REQUIRED",
     "official_reason": "KRX_AUTH_KEY required for authoritative KOSPI200 futures feed"
   },
@@ -152,22 +152,22 @@
     "observations": [
       {
         "factor": "futures_vs_spot",
-        "state": "FUTURES_RELATIVELY_WEAK",
-        "value": -0.23,
+        "state": "FUTURES_RELATIVELY_STRONG",
+        "value": 0.24,
         "unit": "percentage_point",
-        "explanation": "KOSPI200 선물의 등락률이 현물 KOSPI200보다 낮습니다. 선물이 상대적으로 약하지만 이것만으로 현물 하락을 예측하지 않습니다."
+        "explanation": "KOSPI200 선물의 등락률이 현물 KOSPI200보다 높습니다. 선물이 상대적으로 강하지만 이것만으로 현물 상승을 예측하지 않습니다."
       },
       {
         "factor": "basis",
         "state": "NEGATIVE_BASIS",
-        "value": -1.047,
+        "value": -0.809,
         "unit": "percent",
         "explanation": "선물이 현물보다 낮은 백워데이션형 베이시스입니다. 헤지·수급·만기 요인을 함께 확인해야 합니다."
       },
       {
         "factor": "us_tech_context",
         "state": "OBSERVED_CONTEXT",
-        "nasdaq100_futures_change_pct": 2.921264652540601,
+        "nasdaq100_futures_change_pct": 2.8080047700678232,
         "sox_change_pct": 4.9235693329619235,
         "explanation": "Nasdaq100 선물은 현재 선행시장, SOX는 최근 미국 현물 세션의 반도체 환경을 보여주는 보조 관측치입니다. 서로 다른 시점의 지표를 같은 실시간 신호처럼 합치지 않습니다."
       }
