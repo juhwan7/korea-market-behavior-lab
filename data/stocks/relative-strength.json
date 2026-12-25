@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T06:14:03+09:00",
+  "generated_at": "2026-12-25T10:30:55+09:00",
   "items": [
     {
       "code": "027360",
@@ -49,8 +49,8 @@
       "method_note": "같은 거래일의 종목·벤치마크 종가 수익률을 1·3·5·20거래일로 비교한 기술적 상대강도입니다. 미래 수익률 확률을 의미하지 않습니다."
     },
     {
-      "code": "053800",
-      "name": "안랩",
+      "code": "263860",
+      "name": "지니언스",
       "benchmark": "KOSDAQ",
       "source_id": "naver-finance-public",
       "source_kind": "secondary",
@@ -58,38 +58,38 @@
       "as_of": "2026-12-24",
       "aligned_days": 80,
       "overall_state": "STRONGER",
-      "weighted_excess_return_pct": 44.5,
+      "weighted_excess_return_pct": 38.65,
       "windows": {
         "1": {
           "start_date": "2026-12-23",
           "end_date": "2026-12-24",
-          "stock_return_pct": 1.99,
+          "stock_return_pct": 13.98,
           "benchmark_return_pct": -0.45,
-          "excess_return_pct": 2.44,
+          "excess_return_pct": 14.43,
           "state": "STRONGER"
         },
         "3": {
           "start_date": "2026-12-21",
           "end_date": "2026-12-24",
-          "stock_return_pct": 7.51,
+          "stock_return_pct": 21.16,
           "benchmark_return_pct": -2.89,
-          "excess_return_pct": 10.4,
+          "excess_return_pct": 24.06,
           "state": "STRONGER"
         },
         "5": {
           "start_date": "2026-12-17",
           "end_date": "2026-12-24",
-          "stock_return_pct": 12.4,
+          "stock_return_pct": 15.92,
           "benchmark_return_pct": -0.84,
-          "excess_return_pct": 13.24,
+          "excess_return_pct": 16.76,
           "state": "STRONGER"
         },
         "20": {
           "start_date": "2026-11-26",
           "end_date": "2026-12-24",
-          "stock_return_pct": 119.23,
+          "stock_return_pct": 87.03,
           "benchmark_return_pct": 12.43,
-          "excess_return_pct": 106.8,
+          "excess_return_pct": 74.6,
           "state": "STRONGER"
         }
       },
@@ -282,42 +282,48 @@
       "method_note": "같은 거래일의 종목·벤치마크 종가 수익률을 1·3·5·20거래일로 비교한 기술적 상대강도입니다. 미래 수익률 확률을 의미하지 않습니다."
     },
     {
-      "code": "273940",
-      "name": "데스틴파워",
+      "code": "100790",
+      "name": "미래에셋벤처투자",
       "benchmark": "KOSDAQ",
       "source_id": "naver-finance-public",
       "source_kind": "secondary",
       "evidence_state": "ESTIMATED",
       "as_of": "2026-12-24",
-      "aligned_days": 3,
-      "overall_state": "SIMILAR",
-      "weighted_excess_return_pct": -0.47,
+      "aligned_days": 80,
+      "overall_state": "STRONGER",
+      "weighted_excess_return_pct": 9.01,
       "windows": {
         "1": {
           "start_date": "2026-12-23",
           "end_date": "2026-12-24",
-          "stock_return_pct": -0.92,
+          "stock_return_pct": 8.1,
           "benchmark_return_pct": -0.45,
-          "excess_return_pct": -0.47,
-          "state": "SIMILAR"
+          "excess_return_pct": 8.55,
+          "state": "STRONGER"
         },
         "3": {
-          "stock_return_pct": null,
-          "benchmark_return_pct": null,
-          "excess_return_pct": null,
-          "state": "UNKNOWN"
+          "start_date": "2026-12-21",
+          "end_date": "2026-12-24",
+          "stock_return_pct": 12.53,
+          "benchmark_return_pct": -2.89,
+          "excess_return_pct": 15.42,
+          "state": "STRONGER"
         },
         "5": {
-          "stock_return_pct": null,
-          "benchmark_return_pct": null,
-          "excess_return_pct": null,
-          "state": "UNKNOWN"
+          "start_date": "2026-12-17",
+          "end_date": "2026-12-24",
+          "stock_return_pct": 4.47,
+          "benchmark_return_pct": -0.84,
+          "excess_return_pct": 5.31,
+          "state": "STRONGER"
         },
         "20": {
-          "stock_return_pct": null,
-          "benchmark_return_pct": null,
-          "excess_return_pct": null,
-          "state": "UNKNOWN"
+          "start_date": "2026-11-26",
+          "end_date": "2026-12-24",
+          "stock_return_pct": 20.73,
+          "benchmark_return_pct": 12.43,
+          "excess_return_pct": 8.3,
+          "state": "STRONGER"
         }
       },
       "method_note": "같은 거래일의 종목·벤치마크 종가 수익률을 1·3·5·20거래일로 비교한 기술적 상대강도입니다. 미래 수익률 확률을 의미하지 않습니다."
