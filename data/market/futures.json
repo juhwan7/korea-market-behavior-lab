@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T05:12:54+09:00",
+  "generated_at": "2026-12-28T09:04:40+09:00",
   "KOSPI200_FUTURES": {
     "status": "CONNECTED_SECONDARY",
     "instrument": "KOSPI200 연결선물 (NAVER FUT)",
@@ -9,11 +9,11 @@
     "change_pct": 0.83,
     "as_of": "2026-12-24",
     "investor_flow_100m_krw": {
-      "individual": 879.0,
-      "foreign": 1280.0,
-      "institution": -2073.0
+      "individual": 0.0,
+      "foreign": 0.0,
+      "institution": 0.0
     },
-    "flow_as_of": "20261224",
+    "flow_as_of": "20261228",
     "history": [
       {
         "date": "2026-11-27",
@@ -141,9 +141,9 @@
     "source_kind": "secondary",
     "source_url": "https://m.stock.naver.com/api/index/FUT/price",
     "note": "무료 공개 보조 데이터입니다. KRX 공식 데이터가 연결되면 공식값을 우선합니다.",
-    "spot_kpi200": 803.61,
-    "basis": -6.86,
-    "basis_pct": -0.854,
+    "spot_kpi200": 791.22,
+    "basis": 5.53,
+    "basis_pct": 0.699,
     "official_status": "USER_ACTION_REQUIRED",
     "official_reason": "KRX_AUTH_KEY required for authoritative KOSPI200 futures feed"
   },
@@ -153,21 +153,21 @@
       {
         "factor": "futures_vs_spot",
         "state": "FUTURES_RELATIVELY_STRONG",
-        "value": 0.2,
+        "value": 2.37,
         "unit": "percentage_point",
         "explanation": "KOSPI200 선물의 등락률이 현물 KOSPI200보다 높습니다. 선물이 상대적으로 강하지만 이것만으로 현물 상승을 예측하지 않습니다."
       },
       {
         "factor": "basis",
-        "state": "NEGATIVE_BASIS",
-        "value": -0.854,
+        "state": "POSITIVE_BASIS",
+        "value": 0.699,
         "unit": "percent",
-        "explanation": "선물이 현물보다 낮은 백워데이션형 베이시스입니다. 헤지·수급·만기 요인을 함께 확인해야 합니다."
+        "explanation": "선물이 현물보다 높은 콘탱고형 베이시스입니다. 배당·금리·잔존만기 영향을 받으므로 강세 신호로 단독 해석하지 않습니다."
       },
       {
         "factor": "us_tech_context",
         "state": "OBSERVED_CONTEXT",
-        "nasdaq100_futures_change_pct": 0.24487623103540057,
+        "nasdaq100_futures_change_pct": -0.1721231479016946,
         "sox_change_pct": -4.290527631058062,
         "explanation": "Nasdaq100 선물은 현재 선행시장, SOX는 최근 미국 현물 세션의 반도체 환경을 보여주는 보조 관측치입니다. 서로 다른 시점의 지표를 같은 실시간 신호처럼 합치지 않습니다."
       }
