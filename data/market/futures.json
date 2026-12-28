@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-28T15:14:55+09:00",
+  "generated_at": "2026-12-29T02:00:00+09:00",
   "KOSPI200_FUTURES": {
     "status": "CONNECTED_SECONDARY",
     "instrument": "KOSPI200 연결선물 (NAVER FUT)",
-    "close": 777.2,
+    "close": 778.7,
     "previous_close": 796.75,
-    "change": -19.55,
-    "change_pct": -2.45,
+    "change": -18.05,
+    "change_pct": -2.27,
     "as_of": "2026-12-28",
     "investor_flow_100m_krw": {
-      "individual": -426.0,
-      "foreign": -1580.0,
-      "institution": 2085.0
+      "individual": 35.0,
+      "foreign": 2386.0,
+      "institution": -2420.0
     },
     "flow_as_of": "20261228",
     "history": [
@@ -131,9 +131,9 @@
       },
       {
         "date": "2026-12-28",
-        "close": 777.2,
-        "change": -19.55,
-        "change_pct": -2.45
+        "close": 778.7,
+        "change": -18.05,
+        "change_pct": -2.27
       }
     ],
     "open_interest": null,
@@ -141,9 +141,9 @@
     "source_kind": "secondary",
     "source_url": "https://m.stock.naver.com/api/index/FUT/price",
     "note": "무료 공개 보조 데이터입니다. KRX 공식 데이터가 연결되면 공식값을 우선합니다.",
-    "spot_kpi200": 785.36,
-    "basis": -8.16,
-    "basis_pct": -1.039,
+    "spot_kpi200": 784.95,
+    "basis": -6.25,
+    "basis_pct": -0.796,
     "official_status": "USER_ACTION_REQUIRED",
     "official_reason": "KRX_AUTH_KEY required for authoritative KOSPI200 futures feed"
   },
@@ -152,23 +152,23 @@
     "observations": [
       {
         "factor": "futures_vs_spot",
-        "state": "FUTURES_RELATIVELY_WEAK",
-        "value": -0.18,
+        "state": "FUTURES_SPOT_ALIGNED",
+        "value": 0.05,
         "unit": "percentage_point",
-        "explanation": "KOSPI200 선물의 등락률이 현물 KOSPI200보다 낮습니다. 선물이 상대적으로 약하지만 이것만으로 현물 하락을 예측하지 않습니다."
+        "explanation": "KOSPI200 선물과 현물의 당일 등락률 차이가 크지 않습니다."
       },
       {
         "factor": "basis",
         "state": "NEGATIVE_BASIS",
-        "value": -1.039,
+        "value": -0.796,
         "unit": "percent",
         "explanation": "선물이 현물보다 낮은 백워데이션형 베이시스입니다. 헤지·수급·만기 요인을 함께 확인해야 합니다."
       },
       {
         "factor": "us_tech_context",
         "state": "OBSERVED_CONTEXT",
-        "nasdaq100_futures_change_pct": 0.8682521706304266,
-        "sox_change_pct": -4.290527631058062,
+        "nasdaq100_futures_change_pct": 0.9410559240683816,
+        "sox_change_pct": -4.86454831618505,
         "explanation": "Nasdaq100 선물은 현재 선행시장, SOX는 최근 미국 현물 세션의 반도체 환경을 보여주는 보조 관측치입니다. 서로 다른 시점의 지표를 같은 실시간 신호처럼 합치지 않습니다."
       }
     ],
