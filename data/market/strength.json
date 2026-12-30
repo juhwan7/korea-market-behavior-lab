@@ -1,84 +1,84 @@
 {
   "evidence_state": "ESTIMATED",
-  "composite": 85.6,
+  "composite": 57.7,
   "coverage": {
     "available": 3,
     "total": 6
   },
   "components": {
-    "price": 81.2,
+    "price": 48.5,
     "breadth": null,
-    "turnover": 100.0,
+    "turnover": 61.7,
     "foreign_flow": null,
     "program": null,
-    "sector_breadth": 75.6
+    "sector_breadth": 62.8
   },
   "size_participation": {
-    "large_proxy": 57.1,
-    "mid_proxy": 46.3,
-    "small_proxy": 40.8
+    "large_proxy": 58.1,
+    "mid_proxy": 60.2,
+    "small_proxy": 55.3
   },
   "index_illusion": [],
   "method_note": "가용한 가격·시장폭·수급·프로그램·거래대금·업종확산 축을 분리해 표시합니다. 규모별 값은 시총순위 프록시로 별도 표시하며 합성점수에 중복 가중하지 않습니다.",
-  "as_of": "2026-12-30T07:22:56+09:00",
+  "as_of": "2026-12-30T11:59:11+09:00",
   "breadth": {
     "KOSPI": {},
     "KOSDAQ": {}
   },
   "turnover_detail": {
-    "generated_at": "2026-12-29T09:59:12+09:00",
-    "collection_status": "REUSED_CLOSED_MARKET",
+    "generated_at": "2026-12-30T11:58:24+09:00",
+    "collection_status": "HEALTHY",
     "markets": {
       "KOSPI": {
         "evidence_state": "ESTIMATED",
-        "stock_count": 809,
-        "excluded_instrument_count": 1695,
+        "stock_count": 808,
+        "excluded_instrument_count": 1696,
         "universe_rule": "ordinary_equity_only_for_stock_analysis; ETF/ETN/SPAC/preferred/REIT/structured excluded",
-        "total_trading_value_krw": 3282115000000.0,
-        "advance_trading_value_krw": 2728087000000.0,
-        "decline_trading_value_krw": 525203000000.0,
-        "flat_trading_value_krw": 28825000000.0,
-        "advance_directional_share": 0.8386,
-        "advance_decline_turnover_ratio": 5.1943,
+        "total_trading_value_krw": 4834156000000.0,
+        "advance_trading_value_krw": 1754058000000.0,
+        "decline_trading_value_krw": 2997037000000.0,
+        "flat_trading_value_krw": 83061000000.0,
+        "advance_directional_share": 0.3692,
+        "advance_decline_turnover_ratio": 0.5853,
         "source_id": "naver-finance-public",
         "source_kind": "secondary",
         "method_note": "상승·하락 종목의 누적 거래대금을 합산한 장중 거래대금 참여도입니다.",
         "size_participation": {
           "evidence_state": "ESTIMATED",
-          "stock_count": 809,
-          "excluded_instrument_count": 1695,
+          "stock_count": 808,
+          "excluded_instrument_count": 1696,
           "universe_rule": "ordinary_equity_only_for_stock_analysis; ETF/ETN/SPAC/preferred/REIT/structured excluded",
           "classification": "market_cap_rank_proxy_top20_mid30_bottom50",
           "segments": {
             "large_proxy": {
               "stock_count": 161,
-              "advance": 78,
-              "decline": 77,
-              "flat": 6,
-              "advance_share": 0.4845,
-              "average_change_pct": 0.174,
-              "market_cap_share": 0.9491,
-              "turnover_share": 0.9386
+              "advance": 88,
+              "decline": 69,
+              "flat": 4,
+              "advance_share": 0.5466,
+              "average_change_pct": 0.435,
+              "market_cap_share": 0.9479,
+              "turnover_share": 0.9115
             },
             "mid_proxy": {
               "stock_count": 243,
-              "advance": 94,
-              "decline": 136,
+              "advance": 139,
+              "decline": 91,
               "flat": 13,
-              "advance_share": 0.3868,
-              "average_change_pct": -0.266,
-              "market_cap_share": 0.041,
-              "turnover_share": 0.0444
+              "advance_share": 0.572,
+              "average_change_pct": 0.315,
+              "market_cap_share": 0.042,
+              "turnover_share": 0.0742
             },
             "small_proxy": {
-              "stock_count": 405,
-              "advance": 140,
-              "decline": 218,
-              "flat": 47,
-              "advance_share": 0.3457,
-              "average_change_pct": -0.469,
-              "market_cap_share": 0.0099,
-              "turnover_share": 0.017
+              "stock_count": 404,
+              "advance": 235,
+              "decline": 125,
+              "flat": 44,
+              "advance_share": 0.5817,
+              "average_change_pct": 0.557,
+              "market_cap_share": 0.0101,
+              "turnover_share": 0.0143
             }
           },
           "source_id": "naver-finance-public",
@@ -91,7 +91,7 @@
             "name": "삼성전자",
             "benchmark": "KOSPI",
             "instrument_type": "COMMON_STOCK_CANDIDATE",
-            "trading_value_krw": 919231000000.0,
+            "trading_value_krw": 859929000000.0,
             "selection_reason": "top_intraday_trading_value_common_stock_validation_sample"
           },
           {
@@ -99,7 +99,7 @@
             "name": "SK하이닉스",
             "benchmark": "KOSPI",
             "instrument_type": "COMMON_STOCK_CANDIDATE",
-            "trading_value_krw": 794237000000.0,
+            "trading_value_krw": 710437000000.0,
             "selection_reason": "top_intraday_trading_value_common_stock_validation_sample"
           },
           {
@@ -107,15 +107,7 @@
             "name": "삼성전기",
             "benchmark": "KOSPI",
             "instrument_type": "COMMON_STOCK_CANDIDATE",
-            "trading_value_krw": 110008000000.0,
-            "selection_reason": "top_intraday_trading_value_common_stock_validation_sample"
-          },
-          {
-            "code": "006400",
-            "name": "삼성SDI",
-            "benchmark": "KOSPI",
-            "instrument_type": "COMMON_STOCK_CANDIDATE",
-            "trading_value_krw": 109807000000.0,
+            "trading_value_krw": 244404000000.0,
             "selection_reason": "top_intraday_trading_value_common_stock_validation_sample"
           },
           {
@@ -123,15 +115,23 @@
             "name": "LG씨엔에스",
             "benchmark": "KOSPI",
             "instrument_type": "COMMON_STOCK_CANDIDATE",
-            "trading_value_krw": 84603000000.0,
+            "trading_value_krw": 145697000000.0,
             "selection_reason": "top_intraday_trading_value_common_stock_validation_sample"
           },
           {
-            "code": "005380",
-            "name": "현대차",
+            "code": "018260",
+            "name": "삼성에스디에스",
             "benchmark": "KOSPI",
             "instrument_type": "COMMON_STOCK_CANDIDATE",
-            "trading_value_krw": 73974000000.0,
+            "trading_value_krw": 122933000000.0,
+            "selection_reason": "top_intraday_trading_value_common_stock_validation_sample"
+          },
+          {
+            "code": "006400",
+            "name": "삼성SDI",
+            "benchmark": "KOSPI",
+            "instrument_type": "COMMON_STOCK_CANDIDATE",
+            "trading_value_krw": 106308000000.0,
             "selection_reason": "top_intraday_trading_value_common_stock_validation_sample"
           }
         ]
@@ -141,12 +141,12 @@
         "stock_count": 1767,
         "excluded_instrument_count": 74,
         "universe_rule": "ordinary_equity_only_for_stock_analysis; ETF/ETN/SPAC/preferred/REIT/structured excluded",
-        "total_trading_value_krw": 3088681000000.0,
-        "advance_trading_value_krw": 2302502000000.0,
-        "decline_trading_value_krw": 757648000000.0,
-        "flat_trading_value_krw": 28531000000.0,
-        "advance_directional_share": 0.7524,
-        "advance_decline_turnover_ratio": 3.039,
+        "total_trading_value_krw": 5047906000000.0,
+        "advance_trading_value_krw": 4041927000000.0,
+        "decline_trading_value_krw": 946148000000.0,
+        "flat_trading_value_krw": 59831000000.0,
+        "advance_directional_share": 0.8103,
+        "advance_decline_turnover_ratio": 4.272,
         "source_id": "naver-finance-public",
         "source_kind": "secondary",
         "method_note": "상승·하락 종목의 누적 거래대금을 합산한 장중 거래대금 참여도입니다.",
@@ -159,33 +159,33 @@
           "segments": {
             "large_proxy": {
               "stock_count": 353,
-              "advance": 232,
-              "decline": 103,
-              "flat": 18,
-              "advance_share": 0.6572,
-              "average_change_pct": 1.036,
-              "market_cap_share": 0.7639,
-              "turnover_share": 0.8032
+              "advance": 217,
+              "decline": 124,
+              "flat": 12,
+              "advance_share": 0.6147,
+              "average_change_pct": 1.519,
+              "market_cap_share": 0.7665,
+              "turnover_share": 0.762
             },
             "mid_proxy": {
               "stock_count": 530,
-              "advance": 286,
-              "decline": 212,
-              "flat": 32,
-              "advance_share": 0.5396,
-              "average_change_pct": 0.503,
-              "market_cap_share": 0.1601,
-              "turnover_share": 0.1801
+              "advance": 335,
+              "decline": 154,
+              "flat": 41,
+              "advance_share": 0.6321,
+              "average_change_pct": 1.328,
+              "market_cap_share": 0.1589,
+              "turnover_share": 0.2136
             },
             "small_proxy": {
               "stock_count": 884,
-              "advance": 416,
-              "decline": 373,
-              "flat": 95,
-              "advance_share": 0.4706,
-              "average_change_pct": 0.197,
-              "market_cap_share": 0.0761,
-              "turnover_share": 0.0167
+              "advance": 464,
+              "decline": 313,
+              "flat": 107,
+              "advance_share": 0.5249,
+              "average_change_pct": 0.75,
+              "market_cap_share": 0.0746,
+              "turnover_share": 0.0244
             }
           },
           "source_id": "naver-finance-public",
@@ -194,19 +194,19 @@
         },
         "top_trading_value_candidates": [
           {
+            "code": "263860",
+            "name": "지니언스",
+            "benchmark": "KOSDAQ",
+            "instrument_type": "COMMON_STOCK_CANDIDATE",
+            "trading_value_krw": 314491000000.0,
+            "selection_reason": "top_intraday_trading_value_common_stock_validation_sample"
+          },
+          {
             "code": "0091L0",
             "name": "엔키화이트햇",
             "benchmark": "KOSDAQ",
             "instrument_type": "COMMON_STOCK_CANDIDATE",
-            "trading_value_krw": 459216000000.0,
-            "selection_reason": "top_intraday_trading_value_common_stock_validation_sample"
-          },
-          {
-            "code": "0158J0",
-            "name": "제논",
-            "benchmark": "KOSDAQ",
-            "instrument_type": "COMMON_STOCK_CANDIDATE",
-            "trading_value_krw": 330917000000.0,
+            "trading_value_krw": 285954000000.0,
             "selection_reason": "top_intraday_trading_value_common_stock_validation_sample"
           },
           {
@@ -214,7 +214,7 @@
             "name": "안랩",
             "benchmark": "KOSDAQ",
             "instrument_type": "COMMON_STOCK_CANDIDATE",
-            "trading_value_krw": 241227000000.0,
+            "trading_value_krw": 268977000000.0,
             "selection_reason": "top_intraday_trading_value_common_stock_validation_sample"
           },
           {
@@ -222,23 +222,23 @@
             "name": "인터엑스",
             "benchmark": "KOSDAQ",
             "instrument_type": "COMMON_STOCK_CANDIDATE",
-            "trading_value_krw": 112945000000.0,
+            "trading_value_krw": 217723000000.0,
             "selection_reason": "top_intraday_trading_value_common_stock_validation_sample"
           },
           {
-            "code": "356680",
-            "name": "엑스게이트",
+            "code": "273940",
+            "name": "데스틴파워",
             "benchmark": "KOSDAQ",
             "instrument_type": "COMMON_STOCK_CANDIDATE",
-            "trading_value_krw": 110860000000.0,
+            "trading_value_krw": 183619000000.0,
             "selection_reason": "top_intraday_trading_value_common_stock_validation_sample"
           },
           {
-            "code": "027360",
-            "name": "아주IB투자",
+            "code": "0012G0",
+            "name": "다비오",
             "benchmark": "KOSDAQ",
             "instrument_type": "COMMON_STOCK_CANDIDATE",
-            "trading_value_krw": 66253000000.0,
+            "trading_value_krw": 160516000000.0,
             "selection_reason": "top_intraday_trading_value_common_stock_validation_sample"
           }
         ]
@@ -246,507 +246,506 @@
     },
     "combined": {
       "evidence_state": "ESTIMATED",
-      "stock_count": 2576,
-      "total_trading_value_krw": 6370796000000.0,
-      "advance_trading_value_krw": 5030589000000.0,
-      "decline_trading_value_krw": 1282851000000.0,
-      "flat_trading_value_krw": 57356000000.0,
-      "advance_directional_share": 0.7968,
-      "advance_decline_turnover_ratio": 3.9214
+      "stock_count": 2575,
+      "total_trading_value_krw": 9882062000000.0,
+      "advance_trading_value_krw": 5795985000000.0,
+      "decline_trading_value_krw": 3943185000000.0,
+      "flat_trading_value_krw": 142892000000.0,
+      "advance_directional_share": 0.5951,
+      "advance_decline_turnover_ratio": 1.4699
     },
     "source_id": "naver-finance-public",
     "source_kind": "secondary",
-    "method_note": "상승·하락 종목별 누적 거래대금을 전 종목 공개 목록에서 합산합니다. 공식 KRX 값과 동일하게 취급하지 않습니다.",
-    "last_checked_at": "2026-12-30T07:22:18+09:00"
+    "method_note": "상승·하락 종목별 누적 거래대금을 전 종목 공개 목록에서 합산합니다. 공식 KRX 값과 동일하게 취급하지 않습니다."
   },
   "sector_breadth_detail": {
-    "generated_at": "2026-12-30T07:22:19+09:00",
+    "generated_at": "2026-12-30T11:58:25+09:00",
     "evidence_state": "ESTIMATED",
     "sector_count": 79,
-    "positive": 59,
-    "negative": 19,
+    "positive": 49,
+    "negative": 29,
     "flat": 1,
-    "positive_directional_share": 0.7564,
-    "average_change_pct": 1.35,
+    "positive_directional_share": 0.6282,
+    "average_change_pct": 0.699,
     "strongest": [
       {
-        "code": "295",
-        "name": "에너지장비및서비스",
-        "change_pct": 12.99
-      },
-      {
-        "code": "284",
-        "name": "우주항공과국방",
-        "change_pct": 7.22
-      },
-      {
-        "code": "286",
-        "name": "생물공학",
-        "change_pct": 6.75
-      },
-      {
-        "code": "306",
-        "name": "전기장비",
-        "change_pct": 6.01
-      },
-      {
-        "code": "283",
-        "name": "전기제품",
-        "change_pct": 5.8
-      },
-      {
-        "code": "272",
-        "name": "화학",
-        "change_pct": 4.57
-      },
-      {
-        "code": "308",
-        "name": "인터넷과카탈로그소매",
-        "change_pct": 4.32
+        "code": "285",
+        "name": "방송과엔터테인먼트",
+        "change_pct": 5.34
       },
       {
         "code": "288",
         "name": "건강관리기술",
-        "change_pct": 4.31
-      }
-    ],
-    "weakest": [
-      {
-        "code": "296",
-        "name": "운송인프라",
-        "change_pct": -2.43
-      },
-      {
-        "code": "310",
-        "name": "광고",
-        "change_pct": -2.1
-      },
-      {
-        "code": "303",
-        "name": "가구",
-        "change_pct": -1.96
-      },
-      {
-        "code": "290",
-        "name": "교육서비스",
-        "change_pct": -1.9
-      },
-      {
-        "code": "309",
-        "name": "음료",
-        "change_pct": -1.89
-      },
-      {
-        "code": "319",
-        "name": "기타금융",
-        "change_pct": -1.85
-      },
-      {
-        "code": "322",
-        "name": "비철금속",
-        "change_pct": -1.66
-      },
-      {
-        "code": "298",
-        "name": "가정용기기와용품",
-        "change_pct": -0.75
-      }
-    ],
-    "sectors": [
-      {
-        "code": "295",
-        "name": "에너지장비및서비스",
-        "change_pct": 12.99
-      },
-      {
-        "code": "284",
-        "name": "우주항공과국방",
-        "change_pct": 7.22
-      },
-      {
-        "code": "286",
-        "name": "생물공학",
-        "change_pct": 6.75
-      },
-      {
-        "code": "306",
-        "name": "전기장비",
-        "change_pct": 6.01
-      },
-      {
-        "code": "283",
-        "name": "전기제품",
-        "change_pct": 5.8
-      },
-      {
-        "code": "272",
-        "name": "화학",
-        "change_pct": 4.57
-      },
-      {
-        "code": "308",
-        "name": "인터넷과카탈로그소매",
-        "change_pct": 4.32
-      },
-      {
-        "code": "288",
-        "name": "건강관리기술",
-        "change_pct": 4.31
-      },
-      {
-        "code": "279",
-        "name": "건설",
-        "change_pct": 3.8
-      },
-      {
-        "code": "265",
-        "name": "판매업체",
-        "change_pct": 3.7
-      },
-      {
-        "code": "262",
-        "name": "생명과학도구및서비스",
-        "change_pct": 3.67
-      },
-      {
-        "code": "299",
-        "name": "기계",
-        "change_pct": 3.55
-      },
-      {
-        "code": "316",
-        "name": "건강관리업체및서비스",
-        "change_pct": 3.37
-      },
-      {
-        "code": "313",
-        "name": "석유와가스",
-        "change_pct": 3.25
-      },
-      {
-        "code": "291",
-        "name": "조선",
-        "change_pct": 3.21
-      },
-      {
-        "code": "338",
-        "name": "사무용전자제품",
-        "change_pct": 2.51
-      },
-      {
-        "code": "269",
-        "name": "디스플레이장비및부품",
-        "change_pct": 2.44
-      },
-      {
-        "code": "321",
-        "name": "증권",
-        "change_pct": 2.39
-      },
-      {
-        "code": "263",
-        "name": "게임엔터테인먼트",
-        "change_pct": 2.16
-      },
-      {
-        "code": "281",
-        "name": "건강관리장비와용품",
-        "change_pct": 2.11
-      },
-      {
-        "code": "292",
-        "name": "핸드셋",
-        "change_pct": 1.96
-      },
-      {
-        "code": "334",
-        "name": "무역회사와판매업체",
-        "change_pct": 1.89
-      },
-      {
-        "code": "270",
-        "name": "자동차부품",
-        "change_pct": 1.78
-      },
-      {
-        "code": "328",
-        "name": "전문소매",
-        "change_pct": 1.72
-      },
-      {
-        "code": "317",
-        "name": "호텔,레스토랑,레저",
-        "change_pct": 1.71
-      },
-      {
-        "code": "305",
-        "name": "항공사",
-        "change_pct": 1.65
-      },
-      {
-        "code": "300",
-        "name": "양방향미디어와서비스",
-        "change_pct": 1.61
-      },
-      {
-        "code": "327",
-        "name": "디스플레이패널",
-        "change_pct": 1.6
-      },
-      {
-        "code": "261",
-        "name": "제약",
-        "change_pct": 1.56
-      },
-      {
-        "code": "304",
-        "name": "철강",
-        "change_pct": 1.49
-      },
-      {
-        "code": "264",
-        "name": "백화점과일반상점",
-        "change_pct": 1.4
-      },
-      {
-        "code": "282",
-        "name": "전자장비와기기",
-        "change_pct": 1.37
-      },
-      {
-        "code": "25",
-        "name": "기타",
-        "change_pct": 1.33
-      },
-      {
-        "code": "326",
-        "name": "항공화물운송과물류",
-        "change_pct": 1.33
-      },
-      {
-        "code": "278",
-        "name": "반도체와반도체장비",
-        "change_pct": 1.31
-      },
-      {
-        "code": "325",
-        "name": "전기유틸리티",
-        "change_pct": 1.26
+        "change_pct": 4.69
       },
       {
         "code": "277",
         "name": "창업투자",
-        "change_pct": 1.12
-      },
-      {
-        "code": "268",
-        "name": "식품",
-        "change_pct": 1.07
-      },
-      {
-        "code": "294",
-        "name": "통신장비",
-        "change_pct": 1.01
-      },
-      {
-        "code": "285",
-        "name": "방송과엔터테인먼트",
-        "change_pct": 0.96
-      },
-      {
-        "code": "301",
-        "name": "은행",
-        "change_pct": 0.96
-      },
-      {
-        "code": "266",
-        "name": "화장품",
-        "change_pct": 0.89
-      },
-      {
-        "code": "297",
-        "name": "가정용품",
-        "change_pct": 0.87
-      },
-      {
-        "code": "273",
-        "name": "자동차",
-        "change_pct": 0.84
-      },
-      {
-        "code": "293",
-        "name": "컴퓨터와주변기기",
-        "change_pct": 0.51
-      },
-      {
-        "code": "318",
-        "name": "종이와목재",
-        "change_pct": 0.49
-      },
-      {
-        "code": "339",
-        "name": "다각화된소비자서비스",
-        "change_pct": 0.48
-      },
-      {
-        "code": "336",
-        "name": "다각화된통신서비스",
-        "change_pct": 0.42
-      },
-      {
-        "code": "324",
-        "name": "상업서비스와공급품",
-        "change_pct": 0.41
-      },
-      {
-        "code": "329",
-        "name": "도로와철도운송",
-        "change_pct": 0.33
-      },
-      {
-        "code": "333",
-        "name": "무선통신서비스",
-        "change_pct": 0.33
-      },
-      {
-        "code": "314",
-        "name": "출판",
-        "change_pct": 0.28
-      },
-      {
-        "code": "275",
-        "name": "담배",
-        "change_pct": 0.25
-      },
-      {
-        "code": "307",
-        "name": "전자제품",
-        "change_pct": 0.23
-      },
-      {
-        "code": "337",
-        "name": "카드",
-        "change_pct": 0.23
-      },
-      {
-        "code": "280",
-        "name": "부동산",
-        "change_pct": 0.19
-      },
-      {
-        "code": "311",
-        "name": "포장재",
-        "change_pct": 0.18
-      },
-      {
-        "code": "276",
-        "name": "복합기업",
-        "change_pct": 0.01
+        "change_pct": 4.51
       },
       {
         "code": "323",
         "name": "해운사",
-        "change_pct": 0.01
+        "change_pct": 4.42
       },
       {
-        "code": "332",
-        "name": "문구류",
-        "change_pct": 0.0
+        "code": "316",
+        "name": "건강관리업체및서비스",
+        "change_pct": 4.22
       },
       {
-        "code": "302",
-        "name": "식품과기본식료품소매",
-        "change_pct": -0.04
+        "code": "334",
+        "name": "무역회사와판매업체",
+        "change_pct": 3.69
       },
       {
-        "code": "271",
-        "name": "레저용장비와제품",
-        "change_pct": -0.07
+        "code": "262",
+        "name": "생명과학도구및서비스",
+        "change_pct": 3.36
       },
       {
-        "code": "312",
-        "name": "가스유틸리티",
-        "change_pct": -0.16
+        "code": "261",
+        "name": "제약",
+        "change_pct": 3.23
+      }
+    ],
+    "weakest": [
+      {
+        "code": "278",
+        "name": "반도체와반도체장비",
+        "change_pct": -3.32
+      },
+      {
+        "code": "282",
+        "name": "전자장비와기기",
+        "change_pct": -2.86
+      },
+      {
+        "code": "276",
+        "name": "복합기업",
+        "change_pct": -2.72
       },
       {
         "code": "330",
         "name": "생명보험",
-        "change_pct": -0.21
+        "change_pct": -2.57
       },
       {
-        "code": "267",
-        "name": "IT서비스",
-        "change_pct": -0.25
+        "code": "279",
+        "name": "건설",
+        "change_pct": -2.46
       },
       {
-        "code": "274",
-        "name": "섬유,의류,신발,호화품",
-        "change_pct": -0.26
+        "code": "306",
+        "name": "전기장비",
+        "change_pct": -1.65
       },
       {
-        "code": "320",
-        "name": "건축제품",
-        "change_pct": -0.42
+        "code": "305",
+        "name": "항공사",
+        "change_pct": -1.64
       },
       {
-        "code": "331",
-        "name": "복합유틸리티",
-        "change_pct": -0.44
+        "code": "325",
+        "name": "전기유틸리티",
+        "change_pct": -1.34
+      }
+    ],
+    "sectors": [
+      {
+        "code": "285",
+        "name": "방송과엔터테인먼트",
+        "change_pct": 5.34
+      },
+      {
+        "code": "288",
+        "name": "건강관리기술",
+        "change_pct": 4.69
+      },
+      {
+        "code": "277",
+        "name": "창업투자",
+        "change_pct": 4.51
+      },
+      {
+        "code": "323",
+        "name": "해운사",
+        "change_pct": 4.42
+      },
+      {
+        "code": "316",
+        "name": "건강관리업체및서비스",
+        "change_pct": 4.22
+      },
+      {
+        "code": "334",
+        "name": "무역회사와판매업체",
+        "change_pct": 3.69
+      },
+      {
+        "code": "262",
+        "name": "생명과학도구및서비스",
+        "change_pct": 3.36
+      },
+      {
+        "code": "261",
+        "name": "제약",
+        "change_pct": 3.23
       },
       {
         "code": "287",
         "name": "소프트웨어",
-        "change_pct": -0.64
+        "change_pct": 2.93
       },
       {
-        "code": "315",
-        "name": "손해보험",
-        "change_pct": -0.73
+        "code": "286",
+        "name": "생물공학",
+        "change_pct": 2.8
       },
       {
-        "code": "289",
-        "name": "건축자재",
-        "change_pct": -0.74
+        "code": "311",
+        "name": "포장재",
+        "change_pct": 2.53
       },
       {
-        "code": "298",
-        "name": "가정용기기와용품",
-        "change_pct": -0.75
+        "code": "304",
+        "name": "철강",
+        "change_pct": 2.48
+      },
+      {
+        "code": "283",
+        "name": "전기제품",
+        "change_pct": 2.35
+      },
+      {
+        "code": "264",
+        "name": "백화점과일반상점",
+        "change_pct": 2.21
+      },
+      {
+        "code": "272",
+        "name": "화학",
+        "change_pct": 2.21
+      },
+      {
+        "code": "267",
+        "name": "IT서비스",
+        "change_pct": 1.83
+      },
+      {
+        "code": "338",
+        "name": "사무용전자제품",
+        "change_pct": 1.76
+      },
+      {
+        "code": "281",
+        "name": "건강관리장비와용품",
+        "change_pct": 1.74
       },
       {
         "code": "322",
         "name": "비철금속",
-        "change_pct": -1.66
+        "change_pct": 1.68
       },
       {
-        "code": "319",
-        "name": "기타금융",
-        "change_pct": -1.85
+        "code": "263",
+        "name": "게임엔터테인먼트",
+        "change_pct": 1.63
+      },
+      {
+        "code": "266",
+        "name": "화장품",
+        "change_pct": 1.62
+      },
+      {
+        "code": "332",
+        "name": "문구류",
+        "change_pct": 1.47
+      },
+      {
+        "code": "317",
+        "name": "호텔,레스토랑,레저",
+        "change_pct": 1.43
+      },
+      {
+        "code": "324",
+        "name": "상업서비스와공급품",
+        "change_pct": 1.36
+      },
+      {
+        "code": "308",
+        "name": "인터넷과카탈로그소매",
+        "change_pct": 1.33
+      },
+      {
+        "code": "300",
+        "name": "양방향미디어와서비스",
+        "change_pct": 1.32
       },
       {
         "code": "309",
         "name": "음료",
-        "change_pct": -1.89
+        "change_pct": 1.22
       },
       {
-        "code": "290",
-        "name": "교육서비스",
-        "change_pct": -1.9
+        "code": "297",
+        "name": "가정용품",
+        "change_pct": 1.2
       },
       {
         "code": "303",
         "name": "가구",
-        "change_pct": -1.96
+        "change_pct": 1.16
+      },
+      {
+        "code": "326",
+        "name": "항공화물운송과물류",
+        "change_pct": 1.02
+      },
+      {
+        "code": "269",
+        "name": "디스플레이장비및부품",
+        "change_pct": 0.92
+      },
+      {
+        "code": "268",
+        "name": "식품",
+        "change_pct": 0.91
+      },
+      {
+        "code": "290",
+        "name": "교육서비스",
+        "change_pct": 0.77
+      },
+      {
+        "code": "329",
+        "name": "도로와철도운송",
+        "change_pct": 0.57
+      },
+      {
+        "code": "274",
+        "name": "섬유,의류,신발,호화품",
+        "change_pct": 0.55
+      },
+      {
+        "code": "291",
+        "name": "조선",
+        "change_pct": 0.54
+      },
+      {
+        "code": "318",
+        "name": "종이와목재",
+        "change_pct": 0.53
+      },
+      {
+        "code": "321",
+        "name": "증권",
+        "change_pct": 0.48
+      },
+      {
+        "code": "339",
+        "name": "다각화된소비자서비스",
+        "change_pct": 0.46
+      },
+      {
+        "code": "280",
+        "name": "부동산",
+        "change_pct": 0.39
+      },
+      {
+        "code": "328",
+        "name": "전문소매",
+        "change_pct": 0.39
+      },
+      {
+        "code": "275",
+        "name": "담배",
+        "change_pct": 0.38
+      },
+      {
+        "code": "327",
+        "name": "디스플레이패널",
+        "change_pct": 0.36
+      },
+      {
+        "code": "265",
+        "name": "판매업체",
+        "change_pct": 0.25
+      },
+      {
+        "code": "298",
+        "name": "가정용기기와용품",
+        "change_pct": 0.24
+      },
+      {
+        "code": "273",
+        "name": "자동차",
+        "change_pct": 0.2
+      },
+      {
+        "code": "302",
+        "name": "식품과기본식료품소매",
+        "change_pct": 0.16
       },
       {
         "code": "310",
         "name": "광고",
-        "change_pct": -2.1
+        "change_pct": 0.11
+      },
+      {
+        "code": "299",
+        "name": "기계",
+        "change_pct": 0.09
+      },
+      {
+        "code": "331",
+        "name": "복합유틸리티",
+        "change_pct": 0.0
       },
       {
         "code": "296",
         "name": "운송인프라",
-        "change_pct": -2.43
+        "change_pct": -0.03
+      },
+      {
+        "code": "271",
+        "name": "레저용장비와제품",
+        "change_pct": -0.04
+      },
+      {
+        "code": "315",
+        "name": "손해보험",
+        "change_pct": -0.04
+      },
+      {
+        "code": "333",
+        "name": "무선통신서비스",
+        "change_pct": -0.04
+      },
+      {
+        "code": "270",
+        "name": "자동차부품",
+        "change_pct": -0.05
+      },
+      {
+        "code": "293",
+        "name": "컴퓨터와주변기기",
+        "change_pct": -0.05
+      },
+      {
+        "code": "314",
+        "name": "출판",
+        "change_pct": -0.07
+      },
+      {
+        "code": "295",
+        "name": "에너지장비및서비스",
+        "change_pct": -0.15
+      },
+      {
+        "code": "337",
+        "name": "카드",
+        "change_pct": -0.22
+      },
+      {
+        "code": "289",
+        "name": "건축자재",
+        "change_pct": -0.24
+      },
+      {
+        "code": "319",
+        "name": "기타금융",
+        "change_pct": -0.27
+      },
+      {
+        "code": "320",
+        "name": "건축제품",
+        "change_pct": -0.27
+      },
+      {
+        "code": "313",
+        "name": "석유와가스",
+        "change_pct": -0.34
+      },
+      {
+        "code": "312",
+        "name": "가스유틸리티",
+        "change_pct": -0.46
+      },
+      {
+        "code": "307",
+        "name": "전자제품",
+        "change_pct": -0.47
+      },
+      {
+        "code": "292",
+        "name": "핸드셋",
+        "change_pct": -0.51
+      },
+      {
+        "code": "25",
+        "name": "기타",
+        "change_pct": -0.6
+      },
+      {
+        "code": "301",
+        "name": "은행",
+        "change_pct": -0.7
+      },
+      {
+        "code": "294",
+        "name": "통신장비",
+        "change_pct": -0.8
+      },
+      {
+        "code": "336",
+        "name": "다각화된통신서비스",
+        "change_pct": -0.84
+      },
+      {
+        "code": "284",
+        "name": "우주항공과국방",
+        "change_pct": -1.05
+      },
+      {
+        "code": "325",
+        "name": "전기유틸리티",
+        "change_pct": -1.34
+      },
+      {
+        "code": "305",
+        "name": "항공사",
+        "change_pct": -1.64
+      },
+      {
+        "code": "306",
+        "name": "전기장비",
+        "change_pct": -1.65
+      },
+      {
+        "code": "279",
+        "name": "건설",
+        "change_pct": -2.46
+      },
+      {
+        "code": "330",
+        "name": "생명보험",
+        "change_pct": -2.57
+      },
+      {
+        "code": "276",
+        "name": "복합기업",
+        "change_pct": -2.72
+      },
+      {
+        "code": "282",
+        "name": "전자장비와기기",
+        "change_pct": -2.86
+      },
+      {
+        "code": "278",
+        "name": "반도체와반도체장비",
+        "change_pct": -3.32
       }
     ],
     "source_id": "naver-finance-public",
