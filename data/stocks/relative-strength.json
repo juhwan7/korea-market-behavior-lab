@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T08:28:14+09:00",
+  "generated_at": "2026-12-31T12:52:35+09:00",
   "items": [
     {
       "code": "480200",
@@ -233,6 +233,53 @@
       "method_note": "같은 거래일의 종목·벤치마크 종가 수익률을 1·3·5·20거래일로 비교한 기술적 상대강도입니다. 미래 수익률 확률을 의미하지 않습니다."
     },
     {
+      "code": "178320",
+      "name": "서진시스템",
+      "benchmark": "KOSDAQ",
+      "source_id": "naver-finance-public",
+      "source_kind": "secondary",
+      "evidence_state": "ESTIMATED",
+      "as_of": "2026-12-30",
+      "aligned_days": 80,
+      "overall_state": "STRONGER",
+      "weighted_excess_return_pct": 17.25,
+      "windows": {
+        "1": {
+          "start_date": "2026-12-29",
+          "end_date": "2026-12-30",
+          "stock_return_pct": 8.11,
+          "benchmark_return_pct": 2.27,
+          "excess_return_pct": 5.84,
+          "state": "STRONGER"
+        },
+        "3": {
+          "start_date": "2026-12-24",
+          "end_date": "2026-12-30",
+          "stock_return_pct": 41.53,
+          "benchmark_return_pct": 5.68,
+          "excess_return_pct": 35.85,
+          "state": "STRONGER"
+        },
+        "5": {
+          "start_date": "2026-12-22",
+          "end_date": "2026-12-30",
+          "stock_return_pct": 35.47,
+          "benchmark_return_pct": 4.68,
+          "excess_return_pct": 30.79,
+          "state": "STRONGER"
+        },
+        "20": {
+          "start_date": "2026-12-01",
+          "end_date": "2026-12-30",
+          "stock_return_pct": 6.29,
+          "benchmark_return_pct": 6.48,
+          "excess_return_pct": -0.18,
+          "state": "SIMILAR"
+        }
+      },
+      "method_note": "같은 거래일의 종목·벤치마크 종가 수익률을 1·3·5·20거래일로 비교한 기술적 상대강도입니다. 미래 수익률 확률을 의미하지 않습니다."
+    },
+    {
       "code": "0091L0",
       "name": "엔키화이트햇",
       "benchmark": "KOSDAQ",
@@ -320,98 +367,6 @@
           "benchmark_return_pct": -2.02,
           "excess_return_pct": 41.41,
           "state": "STRONGER"
-        }
-      },
-      "method_note": "같은 거래일의 종목·벤치마크 종가 수익률을 1·3·5·20거래일로 비교한 기술적 상대강도입니다. 미래 수익률 확률을 의미하지 않습니다."
-    },
-    {
-      "code": "0012G0",
-      "name": "다비오",
-      "benchmark": "KOSDAQ",
-      "source_id": "naver-finance-public",
-      "source_kind": "secondary",
-      "evidence_state": "ESTIMATED",
-      "as_of": "2026-12-30",
-      "aligned_days": 8,
-      "overall_state": "STRONGER",
-      "weighted_excess_return_pct": 12.08,
-      "windows": {
-        "1": {
-          "start_date": "2026-12-29",
-          "end_date": "2026-12-30",
-          "stock_return_pct": 8.93,
-          "benchmark_return_pct": 2.27,
-          "excess_return_pct": 6.66,
-          "state": "STRONGER"
-        },
-        "3": {
-          "start_date": "2026-12-24",
-          "end_date": "2026-12-30",
-          "stock_return_pct": 30.4,
-          "benchmark_return_pct": 5.68,
-          "excess_return_pct": 24.72,
-          "state": "STRONGER"
-        },
-        "5": {
-          "start_date": "2026-12-22",
-          "end_date": "2026-12-30",
-          "stock_return_pct": 10.0,
-          "benchmark_return_pct": 4.68,
-          "excess_return_pct": 5.32,
-          "state": "STRONGER"
-        },
-        "20": {
-          "stock_return_pct": null,
-          "benchmark_return_pct": null,
-          "excess_return_pct": null,
-          "state": "UNKNOWN"
-        }
-      },
-      "method_note": "같은 거래일의 종목·벤치마크 종가 수익률을 1·3·5·20거래일로 비교한 기술적 상대강도입니다. 미래 수익률 확률을 의미하지 않습니다."
-    },
-    {
-      "code": "006400",
-      "name": "삼성SDI",
-      "benchmark": "KOSPI",
-      "source_id": "naver-finance-public",
-      "source_kind": "secondary",
-      "evidence_state": "ESTIMATED",
-      "as_of": "2026-12-30",
-      "aligned_days": 80,
-      "overall_state": "STRONGER",
-      "weighted_excess_return_pct": 5.18,
-      "windows": {
-        "1": {
-          "start_date": "2026-12-29",
-          "end_date": "2026-12-30",
-          "stock_return_pct": 1.07,
-          "benchmark_return_pct": -1.16,
-          "excess_return_pct": 2.23,
-          "state": "STRONGER"
-        },
-        "3": {
-          "start_date": "2026-12-24",
-          "end_date": "2026-12-30",
-          "stock_return_pct": 10.54,
-          "benchmark_return_pct": -1.31,
-          "excess_return_pct": 11.85,
-          "state": "STRONGER"
-        },
-        "5": {
-          "start_date": "2026-12-22",
-          "end_date": "2026-12-30",
-          "stock_return_pct": 7.76,
-          "benchmark_return_pct": 0.08,
-          "excess_return_pct": 7.68,
-          "state": "STRONGER"
-        },
-        "20": {
-          "start_date": "2026-12-01",
-          "end_date": "2026-12-30",
-          "stock_return_pct": -1.67,
-          "benchmark_return_pct": -2.02,
-          "excess_return_pct": 0.35,
-          "state": "SIMILAR"
         }
       },
       "method_note": "같은 거래일의 종목·벤치마크 종가 수익률을 1·3·5·20거래일로 비교한 기술적 상대강도입니다. 미래 수익률 확률을 의미하지 않습니다."
@@ -646,6 +601,53 @@
           "stock_return_pct": -12.21,
           "benchmark_return_pct": -2.02,
           "excess_return_pct": -10.19,
+          "state": "WEAKER"
+        }
+      },
+      "method_note": "같은 거래일의 종목·벤치마크 종가 수익률을 1·3·5·20거래일로 비교한 기술적 상대강도입니다. 미래 수익률 확률을 의미하지 않습니다."
+    },
+    {
+      "code": "402340",
+      "name": "SK스퀘어",
+      "benchmark": "KOSPI",
+      "source_id": "naver-finance-public",
+      "source_kind": "secondary",
+      "evidence_state": "ESTIMATED",
+      "as_of": "2026-12-30",
+      "aligned_days": 80,
+      "overall_state": "WEAKER",
+      "weighted_excess_return_pct": -5.72,
+      "windows": {
+        "1": {
+          "start_date": "2026-12-29",
+          "end_date": "2026-12-30",
+          "stock_return_pct": -3.25,
+          "benchmark_return_pct": -1.16,
+          "excess_return_pct": -2.09,
+          "state": "WEAKER"
+        },
+        "3": {
+          "start_date": "2026-12-24",
+          "end_date": "2026-12-30",
+          "stock_return_pct": -3.79,
+          "benchmark_return_pct": -1.31,
+          "excess_return_pct": -2.48,
+          "state": "WEAKER"
+        },
+        "5": {
+          "start_date": "2026-12-22",
+          "end_date": "2026-12-30",
+          "stock_return_pct": 0.0,
+          "benchmark_return_pct": 0.08,
+          "excess_return_pct": -0.08,
+          "state": "SIMILAR"
+        },
+        "20": {
+          "start_date": "2026-12-01",
+          "end_date": "2026-12-30",
+          "stock_return_pct": -15.64,
+          "benchmark_return_pct": -2.02,
+          "excess_return_pct": -13.62,
           "state": "WEAKER"
         }
       },
