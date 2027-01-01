@@ -10,7 +10,7 @@
       "exchange": "CME",
       "market_state": null,
       "as_of": "2026-12-31T21:59:57Z",
-      "retrieved_at": "2027-01-01T00:27:54.028996Z",
+      "retrieved_at": "2027-01-01T07:31:07.739382Z",
       "source_id": "yahoo-finance-chart",
       "source_kind": "secondary",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NQ=F"
@@ -25,7 +25,7 @@
       "exchange": "CME",
       "market_state": null,
       "as_of": "2026-12-31T21:59:58Z",
-      "retrieved_at": "2027-01-01T00:27:54.083701Z",
+      "retrieved_at": "2027-01-01T07:31:07.801742Z",
       "source_id": "yahoo-finance-chart",
       "source_kind": "secondary",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/ES=F"
@@ -40,7 +40,7 @@
       "exchange": "CBT",
       "market_state": null,
       "as_of": "2026-12-31T21:59:58Z",
-      "retrieved_at": "2027-01-01T00:27:54.132957Z",
+      "retrieved_at": "2027-01-01T07:31:07.860000Z",
       "source_id": "yahoo-finance-chart",
       "source_kind": "secondary",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/YM=F"
@@ -55,7 +55,7 @@
       "exchange": "NIM",
       "market_state": null,
       "as_of": "2026-12-31T22:15:59Z",
-      "retrieved_at": "2027-01-01T00:27:54.207104Z",
+      "retrieved_at": "2027-01-01T07:31:07.963248Z",
       "source_id": "yahoo-finance-chart",
       "source_kind": "secondary",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/^SOX"
@@ -70,7 +70,7 @@
       "exchange": "CXI",
       "market_state": null,
       "as_of": "2026-12-31T21:15:01Z",
-      "retrieved_at": "2027-01-01T00:27:54.288240Z",
+      "retrieved_at": "2027-01-01T07:31:08.048690Z",
       "source_id": "yahoo-finance-chart",
       "source_kind": "secondary",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/^VIX"
@@ -85,22 +85,22 @@
       "exchange": "NYB",
       "market_state": null,
       "as_of": "2026-12-31T23:00:03Z",
-      "retrieved_at": "2027-01-01T00:27:54.379332Z",
+      "retrieved_at": "2027-01-01T07:31:08.139039Z",
       "source_id": "yahoo-finance-chart",
       "source_kind": "secondary",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB"
     },
     "USD_KRW": {
       "symbol": "KRW=X",
-      "price": 1330.31,
+      "price": 1326.8,
       "previous_close": 1333.25,
-      "change": -2.9400000000000546,
-      "change_pct": -0.2205137821113861,
+      "change": -6.4500000000000455,
+      "change_pct": -0.48378023626476996,
       "currency": "KRW",
       "exchange": "CCY",
       "market_state": null,
-      "as_of": "2026-12-31T23:18:56Z",
-      "retrieved_at": "2027-01-01T00:27:54.466025Z",
+      "as_of": "2027-01-01T06:57:51Z",
+      "retrieved_at": "2027-01-01T07:31:08.248508Z",
       "source_id": "yahoo-finance-chart",
       "source_kind": "secondary",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW=X"
@@ -115,7 +115,7 @@
       "exchange": "NYM",
       "market_state": null,
       "as_of": "2026-12-31T21:59:58Z",
-      "retrieved_at": "2027-01-01T00:27:54.527719Z",
+      "retrieved_at": "2027-01-01T07:31:08.304950Z",
       "source_id": "yahoo-finance-chart",
       "source_kind": "secondary",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CL=F"
@@ -130,7 +130,7 @@
       "exchange": "NYM",
       "market_state": null,
       "as_of": "2026-12-31T21:59:50Z",
-      "retrieved_at": "2027-01-01T00:27:54.578910Z",
+      "retrieved_at": "2027-01-01T07:31:08.363397Z",
       "source_id": "yahoo-finance-chart",
       "source_kind": "secondary",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ=F"
@@ -145,17 +145,17 @@
       "exchange": "CMX",
       "market_state": null,
       "as_of": "2026-12-31T21:59:55Z",
-      "retrieved_at": "2027-01-01T00:27:54.632554Z",
+      "retrieved_at": "2027-01-01T07:31:08.426189Z",
       "source_id": "yahoo-finance-chart",
       "source_kind": "secondary",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/GC=F"
     }
   },
   "treasury": {},
-  "as_of": "2027-01-01T09:27:54+09:00",
+  "as_of": "2027-01-01T16:31:08+09:00",
   "interpretation": {
     "evidence_state": "HYPOTHESIS",
-    "label": "RISK_ENVIRONMENT",
+    "label": "MIXED",
     "signals": [
       {
         "factor": "NASDAQ100_FUTURES",
@@ -164,8 +164,8 @@
       },
       {
         "factor": "USD_KRW",
-        "direction": "neutral",
-        "value": -0.2205137821113861
+        "direction": "supportive",
+        "value": -0.48378023626476996
       },
       {
         "factor": "VIX",
@@ -176,7 +176,7 @@
     "note": "글로벌 지표 조합은 한국시장 방향 예측이 아니라 환경 설명용이며 국내 수급·시장폭과 함께 봅니다."
   },
   "bok_official": {
-    "generated_at": "2027-01-01T00:27:54.795337Z",
+    "generated_at": "2027-01-01T07:31:08.448669Z",
     "status": "CONNECTED_PRIMARY",
     "indicators": {
       "USD_KRW": {
@@ -184,7 +184,7 @@
         "as_of_text": "20261231",
         "unit": "원",
         "item_name": "원/미국달러(매매기준율)",
-        "observed_at": "2027-01-01T00:27:54.795337Z",
+        "observed_at": "2027-01-01T07:31:08.448669Z",
         "source_id": "bok-ecos-open-api",
         "source_kind": "primary",
         "source_url": "https://ecos.bok.or.kr/api/StatisticSearch"
@@ -194,7 +194,7 @@
         "as_of_text": "20261231",
         "unit": "연%",
         "item_name": "국고채(3년)",
-        "observed_at": "2027-01-01T00:27:54.795337Z",
+        "observed_at": "2027-01-01T07:31:08.448669Z",
         "source_id": "bok-ecos-open-api",
         "source_kind": "primary",
         "source_url": "https://ecos.bok.or.kr/api/StatisticSearch"
